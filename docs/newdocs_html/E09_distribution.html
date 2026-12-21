@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>E9 Distribution – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./E10_air_pollution.html" rel="next">
+<link href="./E08_revenue_macro_gdp.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E09_distribution.html">E9 Distribution</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-E09-assumptions" id="toc-sec-E09-assumptions" class="nav-link active" data-scroll-target="#sec-E09-assumptions">Implementation assumptions</a></li>
+  <li><a href="#sec-E09-d" id="toc-sec-E09-d" class="nav-link" data-scroll-target="#sec-E09-d">D Distribution</a>
+  <ul class="collapse">
+  <li><a href="#eqi-D1-1" id="toc-eqi-D1-1" class="nav-link" data-scroll-target="#eqi-D1-1">D1.1 Budget shares</a></li>
+  <li><a href="#eqi-D1-2" id="toc-eqi-D1-2" class="nav-link" data-scroll-target="#eqi-D1-2">D1.2 Indirect price change of consumption categories (input-output)</a></li>
+  <li><a href="#eqi-D1-3" id="toc-eqi-D1-3" class="nav-link" data-scroll-target="#eqi-D1-3">D1.3 Price change by fuel from mitigation</a></li>
+  <li><a href="#eqi-D1-4" id="toc-eqi-D1-4" class="nav-link" data-scroll-target="#eqi-D1-4">D1.4 Direct, indirect and total effect</a></li>
+  <li><a href="#eqi-D1-5" id="toc-eqi-D1-5" class="nav-link" data-scroll-target="#eqi-D1-5">D1.5 Revenue recycling, targeted transfer</a></li>
+  <li><a href="#eqi-D1-6" id="toc-eqi-D1-6" class="nav-link" data-scroll-target="#eqi-D1-6">D1.6 Net effect by decile</a></li>
+  </ul></li>
+  <li><a href="#sec-E09-b1" id="toc-sec-E09-b1" class="nav-link" data-scroll-target="#sec-E09-b1">B1 Distribution</a>
+  <ul class="collapse">
+  <li><a href="#eqi-B1-1" id="toc-eqi-B1-1" class="nav-link" data-scroll-target="#eqi-B1-1">B1.1 Input-output data of the country</a></li>
+  <li><a href="#eqi-B1-2" id="toc-eqi-B1-2" class="nav-link" data-scroll-target="#eqi-B1-2">B1.2 Survey to national accounts</a></li>
+  <li><a href="#eqi-B1-3" id="toc-eqi-B1-3" class="nav-link" data-scroll-target="#eqi-B1-3">B1.3 Mitigation-adjusted incidence and deadweight loss</a></li>
+  <li><a href="#eqi-B1-4" id="toc-eqi-B1-4" class="nav-link" data-scroll-target="#eqi-B1-4">B1.4 Cooking-fuel exemption</a></li>
+  <li><a href="#eqi-B1-5" id="toc-eqi-B1-5" class="nav-link" data-scroll-target="#eqi-B1-5">B1.5 Personal income tax cut</a></li>
+  <li><a href="#eqi-B1-6" id="toc-eqi-B1-6" class="nav-link" data-scroll-target="#eqi-B1-6">B1.6 Public investment and current spending</a></li>
+  <li><a href="#eqi-B1-7" id="toc-eqi-B1-7" class="nav-link" data-scroll-target="#eqi-B1-7">B1.7 Gini coefficient</a></li>
+  <li><a href="#eqi-B1-8" id="toc-eqi-B1-8" class="nav-link" data-scroll-target="#eqi-B1-8">B1.8 Price change by production sector</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E09_distribution.html">E9 Distribution</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-E09" class="quarto-section-identifier">E9 Distribution</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The equations of <a href="./09_distribution.html">chapter 9</a>, each in words, with its implementation assumptions, where Excel-AI computes it and the CPAT Python function that implements it (14 equations). The summary: <a href="./S_summary_equations.html#sec-S09">section S9</a>.</em></p>
+<section id="sec-E09-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E09-assumptions">Implementation assumptions</h2>
+<p><em>The assumptions the implementation makes in this part of the model, beyond the equations below (the implementation notes of <a href="./09_distribution.html#sec-notes-09">chapter 9</a> explain them).</em></p>
+<ul>
+<li>Every result is for one year, the analysis year <code>YearDistn</code> (default 2030), against scenario 1; it has eleven values (the basket and deciles 1-10) and most have three samples (overall, urban, rural) (<a href="./E09_distribution.html#eqi-D1-3">D1.3</a>, <a href="./E09_distribution.html#eqi-D1-6">D1.6</a>).</li>
+<li>The household price change of a fuel is the residential after-tax price (electricity: the retail price) relative to scenario 1 in the analysis year (<a href="./E09_distribution.html#eqi-D1-3">D1.3</a>).</li>
+<li>Fuel spending is scenario 1’s spending of the base year, valued at the analysis year’s price changes (issue I76); the spending on coal, gas and other oil includes the power plants’ fuel (M28; Distribution 0.7.3) (<a href="./E09_distribution.html#eqi-D1-3">D1.3</a>, <a href="./E09_distribution.html#eqi-B1-1">B1.1</a>).</li>
+<li>Indirect price changes use GTAP’s total-requirement (Leontief) coefficients times one factor per fuel group; GTAP values are converted with the local GDP deflator (I77); a country without input-output rows reads its GTAP region (<a href="./E09_distribution.html#eqi-D1-2">D1.2</a>, <a href="./E09_distribution.html#eqi-B1-1">B1.1</a>).</li>
+<li>With <code>ScaleGTAP</code> = Yes (the legacy default) the factor spreads CPAT’s extra fuel cost over the group’s total use; with No it is the economy-wide price change, a recorded simplification (<a href="./E09_distribution.html#eqi-D1-2">D1.2</a>, <a href="./E09_distribution.html#eqi-B1-1">B1.1</a>).</li>
+<li>Budget shares are the survey’s decile statistics (mean, median, 25th or 75th percentile) by sample; where a survey has no urban or rural split, those rows read the overall rows (<a href="./E09_distribution.html#eqi-D1-1">D1.1</a>).</li>
+<li>With <code>PEDs</code> = Yes the price factor is <span class="math inline">\(t(1+t)^{\epsilon}\)</span>, using the overall-sample mean elasticities for every sample and statistic (I96); otherwise the effects are Laspeyres (upper-bound) estimates (<a href="./E09_distribution.html#eqi-D1-4">D1.4</a>, <a href="./E09_distribution.html#eqi-D1-6">D1.6</a>).</li>
+<li>The cooking-fuel exemption (<code>ExemptMostCook</code>) uses the country’s main cooking fuel from WHO data; the basket is never exempt (L139); a country without WHO data has no exemption (M26) (<a href="./E09_distribution.html#eqi-B1-4">B1.4</a>).</li>
+<li>With <code>InferredDist</code> = Yes the burden is scaled by <span class="math inline">\(\beta = R / P_D\)</span>, bounded to [0, 1], <span class="math inline">\(R\)</span> the new-policy revenue; otherwise <span class="math inline">\(\beta = 1\)</span>; with <code>DWLs</code> = Yes the deadweight triangle is added in the units of the effect (L144) (<a href="./E09_distribution.html#eqi-B1-3">B1.3</a>).</li>
+<li>The survey is rebased to the scenario’s population and GDP in local currency in the analysis year, with the private consumption share of GDP from WDI in its latest year, or a default where WDI has none (<a href="./E09_distribution.html#eqi-B1-2">B1.2</a>).</li>
+<li>The revenue to recycle is the new-policy revenue (<code>rnew</code>) in local currency, standing for legacy’s carbon-pricing revenue (I80) (<a href="./E09_distribution.html#eqi-D1-5">D1.5</a>).</li>
+<li>The targeted transfer follows legacy: decile 1 is all or nothing, each later decile takes at most 10 points (<code>DecStep</code>), so a decile can receive above 100% (I189); the payout equals the revenue (L147) (<a href="./E09_distribution.html#eqi-D1-5">D1.5</a>).</li>
+<li>Transfer weights: 1 for cash, the sample’s share below the poverty line (with cash only, times 10, at most 100%; I82, I199) or the ASPIRE benefit of the programme by quintile (I81); an ASPIRE programme without data pays 0 (I192) (<a href="./E09_distribution.html#eqi-D1-5">D1.5</a>).</li>
+<li>The recycled amounts are per person of the overall sample, applied to urban and rural consumption; poverty-line transfers pay each sample on its own share below the line (I78) (<a href="./E09_distribution.html#eqi-D1-5">D1.5</a>, <a href="./E09_distribution.html#eqi-B1-5">B1.5</a>, <a href="./E09_distribution.html#eqi-B1-6">B1.6</a>).</li>
+<li>The median flag (more than half of a decile receives) and the zero coverage or percentile test multiply the cash and poverty-line transfers, public investment and current spending, not the ASPIRE transfer (I84, I190, I194) (<a href="./E09_distribution.html#eqi-D1-5">D1.5</a>, <a href="./E09_distribution.html#eqi-B1-6">B1.6</a>).</li>
+<li>The PIT cut is a personal allowance, a proportional compensation or a targeted exemption up to decile <code>DistExcCfDec</code>, on the survey’s PIT-to-GDP ratio times the scenario’s GDP; the targeted exemption is capped by all carbon-pricing revenue (I191) (<a href="./E09_distribution.html#eqi-B1-5">B1.5</a>).</li>
+<li>Public investment reaches households without access to the chosen infrastructure; current spending follows the ASPIRE benefit of the chosen programme by quintile, scaled by each decile’s population, and is 0 when the targeted transfer’s ASPIRE programme has no data (I222) (<a href="./E09_distribution.html#eqi-B1-6">B1.6</a>).</li>
+<li>The compensation shares weight the sample’s effects by the overall sample’s consumption, so the urban and rural shares sum to about the sample’s share of consumption, not 100 (I223).</li>
+<li>The Gini coefficient comes from a quadratic Lorenz curve through the origin fitted to the ten decile points (fixed weights <code>DGiniW</code>), not the trapezoid rule (I79), before and after recycling (<a href="./E09_distribution.html#eqi-B1-7">B1.7</a>).</li>
+<li>Pass-through (<code>PassthroughDist</code>) changes only the production-sector output prices, with the coefficient of the row after its CPAT sector’s in legacy’s table (I224, I83); the 20 largest changes are listed, ties by sheet order (<a href="./E09_distribution.html#eqi-B1-8">B1.8</a>).</li>
+</ul>
+</section>
+<section id="sec-E09-d" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E09-d">D Distribution</h2>
+<p><em>Core equations.</em></p>
+<p>One analysis year <span class="math inline">\(y\)</span>; households <span class="math inline">\(j\)</span>, deciles <span class="math inline">\(d\)</span>, consumption categories <span class="math inline">\(g\)</span>, fuels <span class="math inline">\(f \in g\)</span> (methodology chapter 5).</p>
+<section id="eqi-D1-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-D1-1">D1.1 Budget shares</h3>
+<p><strong>In words.</strong> The share of each fuel and consumption category in household spending, by decile and for the urban and rural samples, from the household survey (the decile mean or median). Budget shares weight the price changes in the direct and indirect effects (<a href="./E09_distribution.html#eqi-D1-4">D1.4</a>).</p>
+<p><span class="math display">\[
+\pi^{g}_{j} = \frac{C^{g}_{j}}{C_j}, \qquad \pi^{dg} = \text{population-weighted mean (or median) of } \pi^{g}_{j} \text{ over } j \in d
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{bsh}_{g,d,s} = \text{HHSurvey } \langle g\rangle\text{\_share of } \texttt{bsh.&lt;bkt|dec&gt;.&lt;s&gt;.&lt;stat&gt;.&lt;q&gt;}
+\]</span></p>
+<p><strong>Over:</strong> fuels and categories <span class="math inline">\(g\)</span> (8 fuels, 14 categories, biomass), deciles <span class="math inline">\(d\)</span> and the basket; samples <span class="math inline">\(s\)</span> overall, urban, rural</p>
+<p><strong>Implementation assumptions:</strong> The survey tables hold the decile statistics; Coded CPAT reads them (QuantilesStatistic: mean or median).</p>
+<p><strong>Excel-AI:</strong> Distribution section 5 (HHSurvey)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, eq-5_1</p>
+</section>
+<section id="eqi-D1-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-D1-2">D1.2 Indirect price change of consumption categories (input-output)</h3>
+<p><strong>In words.</strong> The price change of consumption categories caused by higher energy costs in production: the cost increase of each fuel group relative to its total use is passed through the input-output (Leontief) coefficients to the categories, weighted by household demand. It is the indirect effect households feel through the prices of other goods.</p>
+<p><span class="math display">\[
+\phi_k = \frac{\sum_{f \in k} S_f\, t^{a}_f}{U_k}, \qquad t_g = \sum_k \bar{L}_{g,k}\,\phi_k, \qquad \bar{L}_{g,k} = \frac{\sum_{i \in g} H_i L_{i,k}}{\sum_{i \in g} H_i}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{gfac}_k = \frac{\mathtt{grev}_k}{\mathtt{gtot}_k}, \quad \mathtt{grev}_k = \textstyle\sum_{f \in k} \mathtt{spend}_f\,\mathtt{dpa}_f, \quad \mathtt{dpr}_g = \textstyle\sum_k \mathtt{DLcat}_{g,k}\,\mathtt{gfac}_k
+\]</span></p>
+<p><strong>Over:</strong> fuel groups <span class="math inline">\(k\)</span> (coal, electricity, gas, crude oil, oil products), categories <span class="math inline">\(g\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI uses GTAP’s total-requirement (Leontief) coefficients <span class="math inline">\(L\)</span> directly, weighted by household demand <span class="math inline">\(H\)</span> of the GTAP sectors in each category; the base-year spending <span class="math inline">\(S_f\)</span> on each fuel (pav.sp) at the industrial price change <span class="math inline">\(t^a_f\)</span>, over the group’s total use <span class="math inline">\(U_k\)</span> (<a href="./E09_distribution.html#eqi-B1-1">B1.1</a>). With ScaleGTAP = No, <span class="math inline">\(U_k\)</span> is the spending itself.</p>
+<p><strong>Excel-AI:</strong> Distribution section 3; DistMapping DLcat, DIOTot</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, eq-5_3</p>
+</section>
+<section id="eqi-D1-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-D1-3">D1.3 Price change by fuel from mitigation</h3>
+<p><strong>In words.</strong> The percentage change in each fuel’s price in the analysis year between the policy scenario and the baseline, read from the mitigation results: residential prices for the fuels households buy (the direct effect) and industrial or average prices for the indirect effect (<a href="./E09_distribution.html#eqi-D1-2">D1.2</a>).</p>
+<p><span class="math display">\[
+t_{f} = \frac{p^{P}_{f,y}}{p^{B}_{f,y}} - 1
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{dpr}_{f.res} = \frac{\mathtt{atp.res}_{f,y}}{\mathtt{atp.res}^{B}_{f,y}} - 1 \ (\mathtt{rp.res.ecy} \text{ for electricity}), \qquad \mathtt{dpa}_f = \frac{\mathtt{rpn}_{f,y}}{\mathtt{rpn}^{B}_{f,y}} - 1 \ (\mathtt{rp.ind.ecy})
+\]</span></p>
+<p><strong>Over:</strong> household fuels <span class="math inline">\(f\)</span> (direct effect); fuels by industrial or average price (indirect effect, D1.2)</p>
+<p><strong>Implementation assumptions:</strong> Analysis year <span class="math inline">\(y\)</span> = YearDistn; the baseline is scenario 1.</p>
+<p><strong>Excel-AI:</strong> Distribution section 2 (FromMitigation)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, sec 5.3.1, eq-5_8</p>
+</section>
+<section id="eqi-D1-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-D1-4">D1.4 Direct, indirect and total effect</h3>
+<p><strong>In words.</strong> The loss of each decile in percent of consumption: budget shares times price changes (with a behavioural response when price elasticities are on), for fuels bought directly and for other goods (indirect), scaled by the mitigation-adjusted incidence (<a href="./E09_distribution.html#eqi-B1-3">B1.3</a>). The direct and indirect effects add up to the total effect.</p>
+<p><span class="math display">\[
+p_{d} = -\lambda \sum_{i} \pi^{di}\, t_i\, (1 + t_i)^{\epsilon_{di}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fac}_{i} = \mathtt{dpr}_i\,(1 + \mathtt{dpr}_i)^{\mathtt{eps}_i}, \quad \mathtt{def}_f = -\mathtt{fac}_f\,\mathtt{bsh}_f\,\mathtt{lscale}, \quad \mathtt{ief}_g = -\mathtt{fac}_g\,\mathtt{bsh}_g\,\mathtt{lscale}, \quad \mathtt{tef.tot} = \mathtt{def.tot} + \mathtt{ief.tot}
+\]</span></p>
+<p><strong>Over:</strong> fuels and categories <span class="math inline">\(i\)</span>, deciles <span class="math inline">\(d\)</span>, samples</p>
+<p><strong>Implementation assumptions:</strong> In % of consumption; negative when prices rise (a loss), as the code version and <a href="./E09_distribution.html#eqi-D1-6">D1.6</a>. The elasticity factor applies when PEDs = Yes (behavioural response, eq-5_7); <span class="math inline">\(\lambda\)</span> = lscale (<a href="./E09_distribution.html#eqi-B1-3">B1.3</a>); the cooking fuel is exempt for the poorest deciles where chosen (<a href="./E09_distribution.html#eqi-B1-4">B1.4</a>).</p>
+<p><strong>Excel-AI:</strong> Distribution sections 4 and 6</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, eq-5_2, eq-5_7</p>
+</section>
+<section id="eqi-D1-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-D1-5">D1.5 Revenue recycling, targeted transfer</h3>
+<p><strong>In words.</strong> Revenue recycled as a targeted transfer: the transfer share of the new revenue is divided among recipients, where the share of each decile that receives it depends on the targeted percentile, coverage and leakage, and the weights on poverty-line shares or on the benefits of the chosen social programme. It enters the net effect (<a href="./E09_distribution.html#eqi-D1-6">D1.6</a>).</p>
+<p><span class="math display">\[
+T_{d,s} = T\,r_d\,w_{d,s}\,\phi_{d,s}, \qquad T = \frac{R\,\sigma_{T}}{\sum_d r_d\,w_d\,N_d}, \qquad r_d = \frac{\tau_d\,cov + \max(0, (n_d - \tau_d)\,leak)}{n_d}, \qquad \tau_d = \min\big(P - \textstyle\sum_{d' &lt; d} n_{d'},\ \delta\big)\ \text{if}\ P \ge \textstyle\sum_{d' &lt; d} n_{d'}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{tgt}_{d,s} = \mathtt{tgtamt}\,\mathtt{recv}_d\,\mathtt{tgtw}_{d,s}\,\mathtt{rflag}_{d,s}, \quad \mathtt{tgtamt} = \frac{\mathtt{rtgt}}{\sum_d \mathtt{recv}_d\,\mathtt{tgtw}_d\,\mathtt{pop\_tot\_adj}_d}, \quad \mathtt{rtgt} = \mathtt{rev}\cdot\mathtt{EXPTransfers}
+\]</span></p>
+<p><strong>Over:</strong> deciles <span class="math inline">\(d\)</span></p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(R\)</span> new revenue (rnew <span class="math inline">\(\times\)</span> xr, local currency), <span class="math inline">\(\sigma_T\)</span> the transfer share; <span class="math inline">\(\tau_d\)</span> the targeted share of the decile (tgtsh) as legacy (issue I189): decile 1 all or nothing (<span class="math inline">\(n_1\)</span> if <span class="math inline">\(P \ge n_1\)</span>), later deciles at most <span class="math inline">\(\delta\)</span> = DecStep (10 points), <span class="math inline">\(P\)</span> the targeted percentile; <span class="math inline">\(cov\)</span>, <span class="math inline">\(leak\)</span> the coverage and leakage rates. The weight <span class="math inline">\(w_{d,s}\)</span> is 1, the sample’s poverty-line share (TargetBelow; urban and rural on their own shares, I78) or the ASPIRE programme’s benefit by quintile (TransferType). <span class="math inline">\(\phi_{d,s}\)</span> (rflag) is the median flag of the sample, 0 with no coverage or percentile; 1 for ASPIRE (issues I190, I193, I194). Other recycling options in <a href="./E09_distribution.html#eqi-B1-5">B1.5</a> and <a href="./E09_distribution.html#eqi-B1-6">B1.6</a>.</p>
+<p><strong>Excel-AI:</strong> Distribution section 8</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.targeted_share</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, eq-5_9 to eq-5_12</p>
+</section>
+<section id="eqi-D1-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-D1-6">D1.6 Net effect by decile</h3>
+<p><strong>In words.</strong> The net effect on each decile: the price effect (<a href="./E09_distribution.html#eqi-D1-4">D1.4</a>) plus the gains from recycling (income tax cut, public investment, current spending and targeted transfers) per person, in percent of consumption per person. It is the headline result of the distribution module.</p>
+<p><span class="math display">\[
+net_d = p_d + \frac{PIT_d + (PUI_d + CTS_d)\,\phi_d + T_d}{c_d}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{rec.tot}_d = \frac{\mathtt{pit}_d + (\mathtt{pui}_d + \mathtt{cts}_d)\,\mathtt{rflag}_d + \mathtt{tgt}_d}{\mathtt{cons\_pc\_na}_d}\cdot 100, \qquad \mathtt{net.tot}_d = \mathtt{tef.tot}_d + \mathtt{rec.tot}_d
+\]</span></p>
+<p><strong>Over:</strong> deciles <span class="math inline">\(d\)</span>, samples</p>
+<p><strong>Implementation assumptions:</strong> Per person, in % of consumption per person scaled to national accounts (<a href="./E09_distribution.html#eqi-B1-2">B1.2</a>). Consumption effects are Laspeyres (upper-bound) estimates unless PEDs = Yes.</p>
+<p><strong>Excel-AI:</strong> Distribution section 9</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, sec 5.4</p>
+</section>
+</section>
+<section id="sec-E09-b1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E09-b1">B1 Distribution</h2>
+<p><em>Distribution adjustments.</em></p>
+<section id="eqi-B1-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-B1-1">B1.1 Input-output data of the country</h3>
+<p><strong>In words.</strong> The input-output data of the country: the total use of each fuel group, embedded in the demand and exports of non-fuel sectors plus its own demand (GTAP, at results-year prices), and the Leontief coefficients of each consumption category weighted by household demand. They are the inputs of the indirect price effect (<a href="./E09_distribution.html#eqi-D1-2">D1.2</a>).</p>
+<p><span class="math display">\[
+U_k = \frac{D_{y}}{D_{GTAP}}\Big(\sum_{i \notin fuels} (TD_i + X_i)\,L_{i,k} + TD_k\Big)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{gtot}_k = \mathtt{DIOTot}_k, \qquad \mathtt{DLcat}_{g,k} = \frac{\sum_{i \in g} \mathtt{HHD}_i\,L_{i,k}}{\sum_{i \in g} \mathtt{HHD}_i}
+\]</span></p>
+<p><strong>Over:</strong> fuel groups <span class="math inline">\(k\)</span>, GTAP sectors <span class="math inline">\(i\)</span>, categories <span class="math inline">\(g\)</span></p>
+<p><strong>Implementation assumptions:</strong> Total use of fuel group <span class="math inline">\(k\)</span>: embedded in the total demand <span class="math inline">\(TD\)</span> and exports <span class="math inline">\(X\)</span> of non-fuel sectors plus its own demand, at ResultsYear prices (WEO GDP deflator <span class="math inline">\(D\)</span> over the GTAP year).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> DistMapping</p>
+<p><strong>CPAT Python (module):</strong> <code>cpat_model.distribution.mapping</code></p>
+</section>
+<section id="eqi-B1-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-B1-2">B1.2 Survey to national accounts</h3>
+<p><strong>In words.</strong> Scales the survey to the national accounts: decile population to the scenario’s population, and consumption per person so that total consumption equals private consumption in the national accounts (GDP times its consumption share). Effects and recycling gains are expressed against this consumption.</p>
+<p><span class="math display">\[
+N_{d} = n_{d}\,\frac{POP_y}{\sum n}, \qquad c_d = c^{svy}_d\,\frac{C^{NA}_y}{c^{svy}\,POP_y}, \qquad C^{NA}_y = GDP_y\,\frac{C}{GDP}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{pop\_tot\_adj} = \mathtt{popw}\cdot\mathtt{popadj}, \quad \mathtt{cons\_pc\_na} = \mathtt{cons\_pc\_svy}\cdot\mathtt{consadj}, \quad \mathtt{tot\_cons\_na} = \mathtt{cons\_pc\_na}\cdot\mathtt{pop\_tot\_adj}, \quad \mathtt{nacons} = \mathtt{gdp}\cdot\mathtt{consgdp}/100
+\]</span></p>
+<p><strong>Over:</strong> deciles, samples</p>
+<p><strong>Implementation assumptions:</strong> Population and GDP (local currency) of the scenario in YearDistn; private consumption in % of GDP from WDI (NE.CON.PRVT.ZS) in its latest year.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Distribution section 7</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, eq-5_4, eq-5_5</p>
+</section>
+<section id="eqi-B1-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-B1-3">B1.3 Mitigation-adjusted incidence and deadweight loss</h3>
+<p><strong>In words.</strong> Scales the household burden to the revenue that mitigation actually raises, when chosen: the ratio of that revenue to the burden implied by the price changes, kept between 0 and 1; with deadweight losses on, half of the rest (the deadweight triangle) is added. It is the scale factor of the effects in <a href="./E09_distribution.html#eqi-D1-4">D1.4</a>.</p>
+<p><span class="math display">\[
+\beta = \min\Big(1, \max\big(0, \frac{R}{\sum_d u_d C_d}\big)\Big), \qquad \lambda = \beta + \tfrac{1}{2}(1 - \beta)\ \text{(DWLs)}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{badj} = \min(1, \max(0, \mathtt{rev}/\mathtt{revimpl})), \quad \mathtt{revimpl} = \textstyle\sum_d \mathtt{uloss}_d\,\mathtt{tot\_cons\_na}_d / 100, \quad \mathtt{lscale} = \mathtt{badj} + \mathtt{DWLTri}\,(1 - \mathtt{badj})
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> With InferredDist = Yes the burden is scaled to the revenue mitigation actually raises (<span class="math inline">\(\beta\)</span> = 1 otherwise); with DWLs = Yes the deadweight triangle is added.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Distribution section 6</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, eq-5_6</p>
+</section>
+<section id="eqi-B1-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-B1-4">B1.4 Cooking-fuel exemption</h3>
+<p><strong>In words.</strong> Exempts the poorest deciles, up to the chosen decile, from the price increase of the country’s main cooking fuel, when chosen: their price change of that fuel is set to zero.</p>
+<p><span class="math display">\[
+t_{f^c,d} = 0 \quad \text{for } d \le \bar{d}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fac}_{f,d} = 0 \text{ where } \mathtt{exdec}_d = 1 \text{ and } f = \mathtt{exfuel}
+\]</span></p>
+<p><strong>Over:</strong> deciles <span class="math inline">\(d \le\)</span> ExemptCookDeciles</p>
+<p><strong>Implementation assumptions:</strong> The main cooking fuel of the country (WHO) when ExemptMostCook = Yes.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Distribution sections 1 and 4</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+</section>
+<section id="eqi-B1-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-B1-5">B1.5 Personal income tax cut</h3>
+<p><strong>In words.</strong> The gain per person from recycling revenue through a cut in personal income tax, by decile, in one of three designs: a higher personal allowance, proportional compensation, or a targeted exemption from the bottom deciles upward. It rests on the income tax paid by each decile.</p>
+<p><span class="math display">\[
+PIT_d \in \Big\{\min(\bar{p}, p_d) + \tfrac{\sum_d (\bar{p} - p_d)^{+} N_d}{N},\ \ p_d\,\tfrac{R_{PIT}}{B},\ \ \min\big(p_d, \tfrac{(R_{PIT} - P_{d-1})^{+}}{N_d}\big)\Big\}, \quad p_d = \frac{B\,s_d}{\sum s\,N_d}, \ \bar{p} = \frac{R_{PIT}}{N}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{pit} = \mathtt{pitpa} \mid \mathtt{pitprop} \mid \mathtt{pitte} \ (\mathtt{PITReductionType}), \quad \mathtt{pitbase} = \mathtt{gdp}\cdot\mathtt{pitind}/100
+\]</span></p>
+<p><strong>Over:</strong> deciles <span class="math inline">\(d\)</span></p>
+<p><strong>Implementation assumptions:</strong> Personal allowance, proportional compensation or targeted exemption from the bottom up to decile DistExcCfDec (<span class="math inline">\(P_{d-1}\)</span> the PIT paid by the deciles below). PIT shares <span class="math inline">\(s_d\)</span> by MissingDataReplacement.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Distribution section 8</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+</section>
+<section id="eqi-B1-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-B1-6">B1.6 Public investment and current spending</h3>
+<p><strong>In words.</strong> The gain per person from recycling revenue into public infrastructure investment, shared among those without access to the chosen infrastructure, and into current spending, shared by the benefits of the chosen social programme by quintile.</p>
+<p><span class="math display">\[
+PUI_d = \frac{R_{PUI}\,(1 - a_d)}{\sum_d (1 - a_d) N_d}, \qquad CTS_d = \frac{R_{CTS}\,b_d}{\sum_d b_d N_d}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{pui}_d = \mathtt{puiamt}\,\mathtt{noacc}_d, \quad \mathtt{noacc} = 1 - \mathtt{acs}/100, \qquad \mathtt{cts}_d = \mathtt{ctsamt}\,\mathtt{aspbase}_d
+\]</span></p>
+<p><strong>Over:</strong> deciles <span class="math inline">\(d\)</span>, samples (public investment)</p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(a_d\)</span> access to the infrastructure chosen (PublicInfrastructureInvType); <span class="math inline">\(b_d\)</span> the ASPIRE benefit of the programme chosen (CurrentSpendingType) by quintile, 0 when the targeted transfer is an ASPIRE programme without data for the country (legacy tests the transfer’s data flag: issue I222).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Distribution section 8</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+<p><strong>Methodology:</strong> 05_Distribution, eq-5_13, eq-5_14</p>
+</section>
+<section id="eqi-B1-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-B1-7">B1.7 Gini coefficient</h3>
+<p><strong>In words.</strong> The Gini coefficient of consumption before and after the reform and its recycling, from a quadratic Lorenz curve fitted to the decile shares, and its percent change: a summary of the reform’s effect on inequality.</p>
+<p><span class="math display">\[
+G = 1 - \frac{\sum_d x_d W_d}{\sum_d x_d}, \qquad L(q) = a q^2 + b q \text{ fitted to the cumulative shares}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{gini.g0}, \ \mathtt{gini.gx}, \ \mathtt{gini.gi} \text{ of } \mathtt{tot\_cons\_na}, \ \mathtt{postx}, \ \mathtt{posti}, \quad \mathtt{pct\_gini\_rec} = (\mathtt{gini.gi}/\mathtt{gini.g0} - 1)\cdot 100
+\]</span></p>
+<p><strong>Over:</strong> samples</p>
+<p><strong>Implementation assumptions:</strong> The legacy Gini: a quadratic Lorenz curve through the origin fitted to the ten decile points (least squares), linear in the decile totals <span class="math inline">\(x_d\)</span> (weights <span class="math inline">\(W_d\)</span>, DistMapping DGiniW). Before (postx) and after (posti) recycling.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Distribution section 9; DistMapping DGiniW</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+</section>
+<section id="eqi-B1-8" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-B1-8">B1.8 Price change by production sector</h3>
+<p><strong>In words.</strong> The price change of each production sector from higher energy costs, through the input-output coefficients (with pass-through where chosen), averaged into CPAT sectors by output or household demand; the sectors with the largest changes are listed.</p>
+<p><span class="math display">\[
+t_i = \sum_k L_{i,k}\,\phi_k\ (i \notin fuels), \qquad t^{*}_i = t_i\,\gamma_{s(i)}, \qquad \bar{t}_s = \frac{\sum_{i \in s} Q_i t^{*}_i}{\sum_{i \in s} Q_i}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{dps}_i, \ \mathtt{dpsp}_i = \mathtt{dps}_i\cdot\mathtt{passthrough}_{s(i)}, \ \mathtt{dprk}_i, \ \mathtt{ppic}_s, \ \mathtt{ppici}_s, \ \mathtt{outpriin}_s
+\]</span></p>
+<p><strong>Over:</strong> GTAP sectors <span class="math inline">\(i\)</span>, CPAT sectors <span class="math inline">\(s\)</span> (by output <span class="math inline">\(Q\)</span> or household demand)</p>
+<p><strong>Implementation assumptions:</strong> Pass-through <span class="math inline">\(\gamma\)</span> where PassthroughDist = Yes: as legacy, the coefficient of the row after the CPAT sector’s in legacy’s table (issue I224); the 20 sectors with the largest price change listed (ties by sheet order).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Distribution section 11</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.distribution.incidence.group</code></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./E08_revenue_macro_gdp.html" class="pagination-link" aria-label="E8 Revenue, macro and GDP effects">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">E8 Revenue, macro and GDP effects</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./E10_air_pollution.html" class="pagination-link" aria-label="E10 Air pollution">
+        <span class="nav-page-text">E10 Air pollution</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

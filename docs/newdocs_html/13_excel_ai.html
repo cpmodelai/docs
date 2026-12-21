@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>13&nbsp; Excel-AI integration – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./14_python.html" rel="next">
+<link href="./12_validation.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01_overview.html">Part I: Documentation</a></li><li class="breadcrumb-item"><a href="./13_excel_ai.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-nb-xl-what" id="toc-sec-nb-xl-what" class="nav-link active" data-scroll-target="#sec-nb-xl-what"><span class="header-section-number">13.1</span> What Excel-AI is</a></li>
+  <li><a href="#sec-nb-xl-links" id="toc-sec-nb-xl-links" class="nav-link" data-scroll-target="#sec-nb-xl-links"><span class="header-section-number">13.2</span> How the workbooks link</a></li>
+  <li><a href="#sec-nb-xl-sheets" id="toc-sec-nb-xl-sheets" class="nav-link" data-scroll-target="#sec-nb-xl-sheets"><span class="header-section-number">13.3</span> The mitigation workbook and the chapters of this book</a></li>
+  <li><a href="#sec-nb-xl-codes" id="toc-sec-nb-xl-codes" class="nav-link" data-scroll-target="#sec-nb-xl-codes"><span class="header-section-number">13.4</span> Codes and the codes map</a></li>
+  <li><a href="#sec-nb-xl-formulas" id="toc-sec-nb-xl-formulas" class="nav-link" data-scroll-target="#sec-nb-xl-formulas"><span class="header-section-number">13.5</span> Formula rules</a></li>
+  <li><a href="#sec-nb-xl-build" id="toc-sec-nb-xl-build" class="nav-link" data-scroll-target="#sec-nb-xl-build"><span class="header-section-number">13.6</span> How Excel-AI is built, checked and released</a></li>
+  <li><a href="#sec-nb-xl-data" id="toc-sec-nb-xl-data" class="nav-link" data-scroll-target="#sec-nb-xl-data"><span class="header-section-number">13.7</span> Data editions</a></li>
+  <li><a href="#sec-nb-xl-use" id="toc-sec-nb-xl-use" class="nav-link" data-scroll-target="#sec-nb-xl-use"><span class="header-section-number">13.8</span> How a country team uses it</a></li>
+  <li><a href="#sec-nb-xl-bugs" id="toc-sec-nb-xl-bugs" class="nav-link" data-scroll-target="#sec-nb-xl-bugs"><span class="header-section-number">13.9</span> Bugs, issues and the legacy reference</a></li>
+  <li><a href="#sec-nb-xl-change" id="toc-sec-nb-xl-change" class="nav-link" data-scroll-target="#sec-nb-xl-change"><span class="header-section-number">13.10</span> Changing the model in Excel-AI</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01_overview.html">Part I: Documentation</a></li><li class="breadcrumb-item"><a href="./13_excel_ai.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch13" class="quarto-section-identifier"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The model in Excel: the Excel-AI workbooks, how they link, how they are built, checked and released.</em></p>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+In this chapter
+</div>
+</div>
+<div class="callout-body-container callout-body">
+
+</div>
+</div>
+<p>This chapter describes how the CPAT-AI model is implemented in Excel (Excel-AI): the workbooks and how they link, where each chapter of this book sits in the mitigation workbook, the codes, the formula rules, how the workbooks are built, checked and released, the data they read, how a country team uses them, and how the model is changed. The method itself is in chapters 2-11; this chapter is about the files. Excel-AI’s own rules are in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/NORMS.md"><code>excel_ai/core/NORMS.md</code></a>; agents start at <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/AGENTS.md"><code>excel_ai/core/AGENTS.md</code></a>.</p>
+<section id="sec-nb-xl-what" class="level2" data-number="13.1">
+<h2 data-number="13.1" class="anchored" data-anchor-id="sec-nb-xl-what"><span class="header-section-number">13.1</span> What Excel-AI is</h2>
+<p>Excel-AI is the Excel implementation of CPAT-AI. Its workbooks are written by Python builders (openpyxl), recalculated in LibreOffice and checked against independent Python recomputations, so they are built and checked on Linux without Excel. They replicate legacy CPAT, with its bugs fixed and its issues replicated and tracked (<a href="#sec-nb-xl-bugs" class="quarto-xref"><span>Section 13.9</span></a>). All files are in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/README.md"><code>excel_ai/</code></a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Workbook</th>
+<th>Folder</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mitigation</td>
+<td><code>excel_ai/mitigation/</code></td>
+<td>The core model: policies, prices, power, road transport, energy demand, revenue, emissions, GDP effects, welfare, for one country at a time, years 2022-2041</td>
+</tr>
+<tr class="even">
+<td>Distribution</td>
+<td><code>excel_ai/distribution/</code></td>
+<td>Household effects by decile of a mitigation scenario. Cut from a build of the mitigation workbook (its formulas live in the mitigation builder only)</td>
+</tr>
+<tr class="odd">
+<td>Air pollution</td>
+<td><code>excel_ai/air_pollution/</code></td>
+<td>Health and welfare effects of local air pollution</td>
+</tr>
+<tr class="even">
+<td>Transport co-benefits</td>
+<td><code>excel_ai/transport_cobenefits/</code></td>
+<td>Accident, congestion and road-damage costs of road transport</td>
+</tr>
+<tr class="odd">
+<td>Scenario View</td>
+<td><code>excel_ai/scenario_view/</code></td>
+<td>The legacy Dashboard’s graphs for one stored scenario, read from a StoredResults tab; in the MT as tab <code>OneScenario</code></td>
+</tr>
+<tr class="even">
+<td>Unified CPAT</td>
+<td><code>excel_ai/unified/</code></td>
+<td>The mitigation workbook with Distribution, transport co-benefits (since 1.9.55) and air pollution (since 1.9.57) inside, linked by direct references; built at every full release. The MT activates it; in <code>excel_ai/1. Latest Cpat/</code> it is <code>CPAT_v2.2.6_prebuild.xlsx</code> (nine countries inside, the data file <code>CPAT_data.xlsx</code> beside it; the all-country workbook is <code>excel_ai/unified/releases/CPAT_v&lt;version&gt;.xlsx</code>)</td>
+</tr>
+<tr class="odd">
+<td>CPAT Lite</td>
+<td><code>excel_ai/unified/releases/</code>, <code>excel_ai/1. Latest Cpat/non-english/</code></td>
+<td>The unified workbook with two scenarios, formulas and values to 2035, without the industry module, green investment and the measures (2.2.1). Since 2.2.3 every language file is a Lite (below)</td>
+</tr>
+<tr class="even">
+<td>The MT (Multiscenario Tool, the Master)</td>
+<td><code>excel_ai/1. Latest Cpat/</code></td>
+<td><code>MT_v2.2.6.xlsm</code>: the only workbook with macros. It activates CPAT, loads data, runs many countries and scenarios, and stores and compares the results</td>
+</tr>
+</tbody>
+</table>
+<p>The module workbooks have no macros. Each ships as <code>&lt;Name&gt;_latest.xlsx</code> in its folder, with formulas to 2035 and the values of the full model to 2041, so it opens quickly; the newest release is in the module’s <code>releases/</code> folder as <code>&lt;Name&gt;_v&lt;version&gt;.xlsx</code>. Mitigation, the unified workbook and the MT carry the Excel-AI version (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/mitigation/version.json"><code>excel_ai/mitigation/version.json</code></a>); Distribution, air pollution, transport co-benefits and the Scenario View have their own version lines. <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/CHANGELOG.md"><code>excel_ai/core/CHANGELOG.md</code></a> has one row per release with the version of every module.</p>
+<p><strong>The MT.</strong> Its tabs are <code>Overview</code> (Run scenarios, the lists of countries and scenario IDs, the status; renamed from <code>Dashboard</code> in 2.2.1), <code>Macros</code> (Activate Unified and its settings, Update data and the other macros), <code>Localisation</code>, <code>Scenarios</code> (the master scenario table, IDs <code>BASE</code>, <code>P1</code>-<code>P10</code>, <code>U1</code>, …), <code>StoredResults</code>, <code>Comparison</code>, <code>OneCountry</code>, <code>ManyCountries</code>, <code>OneScenario</code>, <code>Indicators</code> (the rows a run stores) and <code>Control</code>. The macros are in three VBA modules beside it, built into the MT by <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/1.%20Latest%20Cpat/build/build_master.py"><code>excel_ai/1. Latest Cpat/build/build_master.py</code></a>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Module</th>
+<th>Public macros</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>CPATMaster.bas</code></td>
+<td><code>ActivateUnified</code>, <code>CheckNewerMaster</code>, <code>UpdateDataTables</code>, <code>ReduceToCountries</code>, <code>SyncScenarios</code>, <code>RunScenarios</code>, <code>EstimateRunTime</code>, <code>SaveResultsCsv</code></td>
+</tr>
+<tr class="even">
+<td><code>CPATLocale.bas</code></td>
+<td><code>TailorToCountry</code>, <code>ConvertInputs</code>, <code>SpotRate</code>, <code>ApplyLanguage</code></td>
+</tr>
+<tr class="odd">
+<td><code>CPATExpand.bas</code></td>
+<td><code>ExpandAdvancedOutputs</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Batch runs and StoredResults.</strong> <em>Run scenarios</em> runs every country listed with every scenario ID listed, in batches over the live scenario groups of the activated workbook (the baseline once per country; an ETS scenario with its goal seek). Each run is stored as values in <code>StoredResults</code>: one row per country, scenario ID and code stem, years across, with a run index. <code>Comparison</code>, <code>OneCountry</code>, <code>ManyCountries</code> and <code>OneScenario</code> read only the stored runs, through defined names (NORMS 9.7 item 5). <em>Save results to .csv</em> writes the store to a file.</p>
+</section>
+<section id="sec-nb-xl-links" class="level2" data-number="13.2">
+<h2 data-number="13.2" class="anchored" data-anchor-id="sec-nb-xl-links"><span class="header-section-number">13.2</span> How the workbooks link</h2>
+<p><strong>Inputs in, outputs out.</strong> A module is free-standing: once its inputs are filled it calculates with no link to another file (NORMS 9.1). It reads another workbook’s numbers only on its <code>From&lt;Source&gt;</code> tab (values, in the source block’s rows and codes) and writes what others read on its <code>To&lt;Consumer&gt;</code> tab (plain copies, one defined name each, such as <code>OutAP</code>). The source block in Mitigation says in its band which module reads it.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Module</th>
+<th>Reads</th>
+<th>Writes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Distribution</td>
+<td>Mitigation block 11a (defined name <code>ExportDistn</code>)</td>
+<td>Results by decile (<code>&lt;iso&gt;.distn.*</code>)</td>
+</tr>
+<tr class="even">
+<td>Air pollution</td>
+<td>Mitigation section 15 (emissions, fuel use, GDP, population, deflator)</td>
+<td>For Mitigation: the value of averted PM2.5, concentration coefficients, unit costs; for transport co-benefits: VSL and daily earnings</td>
+</tr>
+<tr class="odd">
+<td>Transport co-benefits</td>
+<td>Mitigation section 5 and block 11b (vehicle-km, fuel economy, road fuel use), GDP, population; air pollution’s VSL and earnings</td>
+<td>Per-km costs of accidents, congestion and road damage for Mitigation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Between files.</strong> The MT’s update macros open the activated source and module, copy values <em>by code</em>, stop on any row whose variable does not match, and recalculate (NORMS 9.3). The run order is Mitigation, air pollution, transport co-benefits, Distribution; values are copied, so there is no circular reference between files.</p>
+<p><strong>Inside the unified workbook.</strong> The modules are linked by formula inside one file: the interface tabs are replaced by direct references, resolved by key at build time (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/unified/build/direct_links.py"><code>excel_ai/unified/build/direct_links.py</code></a>). A scenario change reaches Distribution, air pollution and transport co-benefits at the next recalculation, with no update step. The Pigouvian charges read a stored block (the edition’s <code>inputs/pigouvian_store.csv</code>), because a live link would be circular. The standalone Mitigation workbook reads the same store on its tabs <code>FromAP</code> and <code>FromTrans</code>: the air pollution and transport co-benefits results of every country (2.2.3; chapters 10 and 11).</p>
+<p><strong>Data links.</strong> The data tabs are refreshed by Power Query from the data workbook (the edition’s tables in the legacy layout), for the country’s rows or for all countries; the queries are deleted after the load and the tables stay as values.</p>
+<p><strong>The folders people use.</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Folder</th>
+<th>Holds</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>excel_ai/1. Latest Cpat/</code></td>
+<td>The files a user opens, the full version in their names (since 2.2.5): <code>CPAT_v2.2.6_prebuild.xlsx</code> (the unactivated unified workbook, nine countries inside) and <code>MT_v2.2.6.xlsm</code>, with the data file <code>CPAT_data.xlsx</code> (every country, no version in its name), which the CPAT’s <em>Data &gt; Refresh All</em> reads for the countries typed on <code>Control</code>. The MT activates here, in place, and saves <code>CPAT_v2.2.6_&lt;n&gt;s.xlsb</code> (n live scenarios), which git ignores. Beside them: <code>non-english/</code> (the language files), <code>vb-files/</code> (the MT’s VBA modules), <code>build/</code> and <code>checks/</code>. The MT’s <em>Update data</em> reads its own data sources (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/1.%20Latest%20Cpat/README.md">README</a>)</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://github.com/cpmodelai/cpat_ai/blob/dev/tools/publish/ActivateAndPublish.ps1"><code>tools/publish/ActivateAndPublish.ps1</code></a> (Windows and Excel 365) runs the MT’s activation without dialogs, in place in <code>excel_ai/1. Latest Cpat/</code>; nothing is copied to another folder.</p>
+<p><strong>Activation.</strong> <em>Activate Unified</em> opens the <code>.xlsx</code>, copies the 2035 column of every scenario group across to the MT’s <em>Last year</em> (2035-2041; 2035 by default), adds the live scenario groups (two by default since 2.2.2, up to four), applies the formula choice (<em>Mix</em>, the default, <em>All plain</em> or <em>All LAMBDA</em>), recalculates and saves the <code>.xlsb</code>. An <code>.xlsb</code> is a generated file: activate again to rebuild it, never edit it to keep a change, never merge it in git, and never commit Excel’s <code>~$</code> lock files.</p>
+</section>
+<section id="sec-nb-xl-sheets" class="level2" data-number="13.3">
+<h2 data-number="13.3" class="anchored" data-anchor-id="sec-nb-xl-sheets"><span class="header-section-number">13.3</span> The mitigation workbook and the chapters of this book</h2>
+<p>The tabs of the unified workbook, in order, behind divider tabs:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Tabs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>(first)</td>
+<td><code>Overview</code> (renamed from <code>Dashboard</code> on 2026-12-03), <code>User-defined</code> (one scenario on one page), <code>Pre-defined</code> (every scenario, one column each, the rows of legacy MTInputs); the <code>SCENARIOS-&gt;&gt;</code> divider was removed in 2.2.1</td>
+</tr>
+<tr class="even">
+<td><code>OUTPUTS-&gt;&gt;</code></td>
+<td><code>Comparison</code>, <code>Climate</code>, <code>Fiscal</code>, <code>Output Data</code> (every scenario group side by side, one output code per row)</td>
+</tr>
+<tr class="odd">
+<td><code>ADVANCED-&gt;&gt;</code></td>
+<td><code>Control</code> (status, version log, ReadMe, the departures from legacy <code>LegacyDiff</code>, the variable dictionary, the LAMBDAs), <code>Settings</code>, <code>Precalculations</code> (2.2.1: the country, the settings set to the year of interest and the quantities derived from the scenarios; 2.2.4: the global policies in every scenario column and the value in use of every setting), <code>Manual Inputs</code> (legacy’s tab, at the legacy addresses), <code>Mappings</code> (sectors, fuels, input rows, and the data step: the <code>Inputs_*</code> blocks)</td>
+</tr>
+<tr class="even">
+<td><code>CALCS-&gt;&gt;</code></td>
+<td><code>Mitigation</code>, <code>Distribution</code>, <code>Transport</code> (transport co-benefits, the legacy sheet name), <code>AirPollution</code>, <code>TcbCheck</code>, <code>ApCheck</code></td>
+</tr>
+<tr class="odd">
+<td><code>OTHER MODULES-&gt;&gt;</code></td>
+<td><code>PolicyCharts</code>, <code>Locale</code></td>
+</tr>
+<tr class="even">
+<td><code>DATA_MITIGATION-&gt;&gt;</code>, <code>DATA_TRAN-&gt;&gt;</code>, <code>DATA_DISTN-&gt;&gt;</code>, <code>DATA_AIR_POLL-&gt;&gt;</code></td>
+<td>The data tabs in the legacy layout, <code>BaselineCO2</code> and <code>DataChecks</code> among them</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The <code>Mitigation</code> sheet</strong> runs top to bottom in sections numbered 1 to 19. Each scenario is a group of columns with the years 2022-2041 across; group 1 is the baseline, group 2 the policy scenario chosen on the Overview, further groups are added at activation. Every row carries its code parts in columns A:C (variable, fuel, sector); its label, unit and source come from the variable dictionary. Section numbers change between releases, so a row is named by its code, never by its number (NORMS 3d rule 8). The numbers below are those of <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/mitigation/docs/Documentation.md"><code>excel_ai/mitigation/docs/Documentation.md</code></a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chapter</th>
+<th>Mitigation sections</th>
+<th>Other tabs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2 Inputs, scenarios and policies</td>
+<td>1 scenario assumptions; 2 policies (the price signal of each policy, year by year)</td>
+<td><code>User-defined</code>, <code>Pre-defined</code>, <code>Settings</code>, <code>Precalculations</code>, <code>Manual Inputs</code>, <code>Mappings</code></td>
+</tr>
+<tr class="even">
+<td>3 Prices, taxes and subsidies</td>
+<td>3 retail energy prices before and after policies, average prices and price indices</td>
+<td><code>Prices_int</code>, <code>Prices_dom</code></td>
+</tr>
+<tr class="odd">
+<td>4 Energy demand, regulations and feebates</td>
+<td>6-9 fuel use of transport, buildings (with the leakage block), industry and other uses; 10 energy consumption</td>
+<td><code>Balances</code>, <code>EnergyCons</code>, <code>Elasticities</code></td>
+</tr>
+<tr class="even">
+<td>5 Power sector, ETS, CBAM and green investment</td>
+<td>4 power sector; 17 carbon pricing (the new ETS against its cap) and the CBAM products; green spending in the GDP rows of 16</td>
+<td><code>Power</code>, <code>ETS+LTS</code>; <code>Mappings</code> (<code>Inputs_cbam</code>)</td>
+</tr>
+<tr class="odd">
+<td>6 Road transport: the engineer model</td>
+<td>5 road transport (engineer model)</td>
+<td><code>Transport1</code>-<code>Transport3</code>, <code>TransportParams</code>, <code>TransportPaths</code></td>
+</tr>
+<tr class="even">
+<td>7 Emissions, NDCs and co-benefits</td>
+<td>13 CO2; 14 other greenhouse gases and the NDC; 15 local air pollutants; 17 carbon-pricing indicators</td>
+<td><code>GHGs</code>, <code>GHGHist</code>, <code>NDCs</code>, <code>NetZero</code>, <code>EF_GHG</code>, <code>EF_PM</code>, <code>CH4Inputs</code></td>
+</tr>
+<tr class="odd">
+<td>8 Revenue, macro and GDP effects</td>
+<td>1 macro rows; 12 revenues; 16 GDP effects and external balance; 18 inputs from the modules; 19 welfare and externalities</td>
+<td><code>WEO</code>, <code>UNPop</code>, <code>Multipliers</code>; <code>Output Data</code></td>
+</tr>
+<tr class="even">
+<td>9 Distribution</td>
+<td>11a the export to Distribution (<code>ExportDistn</code>)</td>
+<td><code>Distribution</code>; <code>DistMapping</code>, <code>IO_GTAP</code>, <code>HHSurvey</code>, <code>HH_Elast</code>, <code>ASPIRE</code>, <code>WHOCooking</code>, <code>GDPRatios</code></td>
+</tr>
+<tr class="odd">
+<td>10 Air pollution</td>
+<td>15 (its inputs); 18 (Mitigation’s air rows)</td>
+<td><code>AirPollution</code>, <code>ApCheck</code>; the <code>DATA_AIR_POLL</code> tabs</td>
+</tr>
+<tr class="even">
+<td>11 Transport co-benefits</td>
+<td>5 and 11b (its inputs); 18</td>
+<td><code>Transport</code>, <code>TcbCheck</code>; <code>TcbParams</code>, <code>TcbTransport1</code>, <code>Tran_Elast</code></td>
+</tr>
+</tbody>
+</table>
+<p>Part III gives the Excel-AI location of every equation.</p>
+</section>
+<section id="sec-nb-xl-codes" class="level2" data-number="13.4">
+<h2 data-number="13.4" class="anchored" data-anchor-id="sec-nb-xl-codes"><span class="header-section-number">13.4</span> Codes and the codes map</h2>
+<p>Every input, variable and output has one code, shared by Excel-AI, CPAT Python and the MT. A full output code is <code>&lt;iso&gt;.&lt;module&gt;.&lt;variable&gt;.&lt;sector&gt;.&lt;fuel&gt;[.&lt;other&gt;].&lt;scenario&gt;</code>: for example <code>egy.mit.co2.tot.tot.2</code> is Egypt’s total CO2 from fuel combustion in scenario 2. Inputs carry the legacy MTInputs names (<code>NameOfParameter</code>, such as <code>CPLevelTarget</code>) in legacy units, the same in Excel and Python (NORMS 4).</p>
+<p>The codes map <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/CPAT-AI_CodesMap_latest.xlsx"><code>excel_ai/core/CPAT-AI_CodesMap_latest.xlsx</code></a> is written at each release by <code>excel_ai/mitigation/docs/make_codesmap.py</code> and kept up to date with every code change. Its main tabs:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tab</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Inputs</code></td>
+<td>Every input row of the scenario table: its row, label, unit, name, legacy name, the register code of any change, and its Python key</td>
+</tr>
+<tr class="even">
+<td><code>Outputs</code>, <code>MitigationCodes</code></td>
+<td>Every output code with its section, parts, name and unit</td>
+</tr>
+<tr class="odd">
+<td><code>Protocol</code>, <code>Positions</code></td>
+<td>The code protocol and the position of each dimension</td>
+</tr>
+<tr class="even">
+<td><code>FuelType</code>, <code>Sector</code>, <code>Pollutant</code>, <code>CountryCode</code>, …</td>
+<td>The vocabularies; <code>CodeRenames</code> and <code>Crosswalk</code> map older and legacy codes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The code protocol</strong> (tab <code>Protocol</code>, rules C0-C11) in short: lower-case letters, digits and underscores, tokens separated by full stops (C1); the grammar above (C2); the country in ISO3 lower case and the module (<code>mit</code>, <code>distn</code>, <code>air</code>) first (C3); a legacy variable name wherever legacy computes the same quantity (C4, C11); <code>tot</code> for a total over members, <code>all</code> for a slot the variable does not break down (C5); one closed vocabulary per slot (C6); no model letter (C7); the scenario number last (C8); data tabs keep the legacy keys (C9); a code appears once in a sheet’s code column (C10). The quick check enforces the protocol on the workbook.</p>
+</section>
+<section id="sec-nb-xl-formulas" class="level2" data-number="13.5">
+<h2 data-number="13.5" class="anchored" data-anchor-id="sec-nb-xl-formulas"><span class="header-section-number">13.5</span> Formula rules</h2>
+<p>The rules are in NORMS sections 3 to 3l; the main ones:</p>
+<ul>
+<li><strong>One formula per block.</strong> Every row of a variable has the same relative (R1C1) formula in each column block; the base-year column has its own formula and every later year column one identical formula, so a column can be copied or dragged to the right. Exceptions are listed in the checks, never added by loosening them.</li>
+<li><strong>LAMBDA.</strong> Scenario group 1 holds plain formulas; the other groups call the named LAMBDA of each row. No cell calls a LAMBDA that branches (IF, IFERROR, …): Excel evaluates every argument of a LAMBDA call, which created circular references LibreOffice did not see, so the builders write such calls as plain formulas (NORMS 3l).</li>
+<li><strong>Short formulas.</strong> Target 90 characters, hard limit 115, sheet qualifiers not counted.</li>
+<li><strong>Nothing hard-coded.</strong> No typed constants or countries in formulas, guarded divisions, no volatile functions; names that cannot be read as cell references (NORMS 3b, 3d).</li>
+<li><strong>Files.</strong> Repeated formulas are stored as shared formulas, so files open faster; every file passes <code>excel_ai/core/tools/excel_lint.py</code>, so Excel opens it without a repair prompt.</li>
+</ul>
+</section>
+<section id="sec-nb-xl-build" class="level2" data-number="13.6">
+<h2 data-number="13.6" class="anchored" data-anchor-id="sec-nb-xl-build"><span class="header-section-number">13.6</span> How Excel-AI is built, checked and released</h2>
+<p><strong>Builders.</strong> Each workbook is written by scripts in its <code>build/</code> folder; nobody edits a workbook by hand. A full release builds them in this order (NORMS 5b0):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Order</th>
+<th>Builder</th>
+<th>Writes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><code>excel_ai/mitigation/build/build.py</code> (<code>QUICK=1</code>: a quick build with no batch)</td>
+<td><code>releases/CPAT-AI-Mitigation_v&lt;version&gt;.xlsx</code>, <code>CPAT-AI-Mitigation_latest.xlsx</code></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><code>excel_ai/distribution/build/build_distribution.py</code> (when Distribution changes)</td>
+<td>the distribution module</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><code>excel_ai/unified/build/build_unified.py</code> (with <code>ap_unify.py</code>, <code>tcb_unify.py</code>, <code>direct_links.py</code>; <code>CPAT_LITE=1</code> for CPAT Lite, with <code>CPAT_LANG=fr</code>, <code>ar</code>, <code>es</code> or <code>ru</code> for the language files)</td>
+<td>the unified workbook, <code>1. Latest Cpat/CPAT_v&lt;version&gt;_prebuild.xlsx</code> and <code>CPAT_data.xlsx</code>; the Lites</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><code>excel_ai/1. Latest Cpat/build/build_master.py</code></td>
+<td><code>MT_v&lt;version&gt;.xlsm</code></td>
+</tr>
+</tbody>
+</table>
+<p>The air pollution, transport co-benefits and Scenario View modules have their own builders (<code>build_ap.py</code>, <code>build_tcb.py</code>, <code>build_scenario_view.py</code>). Every script first imports <code>excel_ai/core/tools/xlpaths.py</code>. <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/tools/build/overnight.py"><code>tools/build/overnight.py</code></a> rebuilds what changed and runs the checks mapped to it; with <code>--full</code> it rebuilds every module and runs the full weekly tier. Each <code>releases/</code> folder keeps the newest release only (<code>excel_ai/core/tools/release.py</code>); older versions are in the git history. A released workbook is never edited: the next version is built.</p>
+<p><strong>Checks.</strong> One command, <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/tools/run_checks.py"><code>excel_ai/core/tools/run_checks.py</code></a>, in two tiers:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tier</th>
+<th>Time</th>
+<th>Covers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>daily</code></td>
+<td>about 15-20 minutes</td>
+<td>a quick build; structure, names, formulas and copy-pastability (<code>check_quick</code>); values against the independent Python recomputation; the view tabs; the branching-LAMBDA lint; Coded CPAT’s tests</td>
+</tr>
+<tr class="even">
+<td><code>weekly</code></td>
+<td>hours</td>
+<td>the built releases: every module, the unified workbook, the MT’s macros (<code>check_master</code> in four parts), the activated workbook for every country, all-country runs, legacy comparisons, data checks</td>
+</tr>
+</tbody>
+</table>
+<p><code>run_checks.py list</code> prints every check; <code>--only</code> runs a few. The results go to <code>excel_ai/core/checks/run_checks_&lt;tier&gt;_report.md</code>. The checks recalculate in LibreOffice, which needs much memory: one heavy LibreOffice job runs at a time, and a failure is checked first for the machine, then for the check, and only then for the model (NORMS 3f). The one test in Excel itself is the smoke test at each release: activate in Excel 365, recalculate fully, and see no circular reference for any country of the edition.</p>
+<p><strong>Releases</strong> (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/RELEASING.md"><code>RELEASING.md</code></a>, marked a proposal; <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/CONTRIBUTING_SHORT.md"><code>CONTRIBUTING_SHORT.md</code></a>). Work reaches <code>dev</code> by pull request. A release is a pull request from <code>dev</code> into <code>main</code> after a freeze, with the weekly checks green, the Coded CPAT comparison passing, the same Excel-AI version in both implementations, both changelogs updated, the Excel smoke test and a full rebuild; then a tag <code>v&lt;Excel-AI version&gt;</code> and a GitHub Release. Adjustments of a release go through <code>release_&lt;major&gt;_&lt;minor&gt;</code>.</p>
+</section>
+<section id="sec-nb-xl-data" class="level2" data-number="13.7">
+<h2 data-number="13.7" class="anchored" data-anchor-id="sec-nb-xl-data"><span class="header-section-number">13.7</span> Data editions</h2>
+<p>All data are in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/data/README.md"><code>data/</code></a>, as editions registered in <code>data/editions.csv</code>. In each edition <code>tidy/</code> (one CSV per table) is the source of truth; the legacy layout Excel-AI reads (<code>legacy_xlsx/CPAT_data.xlsx</code>) is written from it.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Edition</th>
+<th>Where</th>
+<th>Use in Excel-AI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Main</code></td>
+<td><code>data/Main</code></td>
+<td>The default edition: the full real (proprietary) data of every country, legacy 468b’s tables with the energy balances of the 54 Enerdata countries from legacy 1.0pre_470 (in the repository since 2026-12-10). Excel-AI builds and checks read it</td>
+</tr>
+<tr class="even">
+<td><code>Default</code></td>
+<td><code>data/Default</code></td>
+<td>The public edition, used by the deployed Shiny app; with <code>Open</code>, the only editions for anything published outside the repository</td>
+</tr>
+<tr class="odd">
+<td><code>Open</code></td>
+<td><code>data/Open</code></td>
+<td>New in 2.2.3: open data only (no proprietary value and nothing derived from one), for the Shinylive export of the Coded app (<code>coded/deploy/make_shinylive.py</code>). Not built into workbooks</td>
+</tr>
+<tr class="even">
+<td><code>EMM</code></td>
+<td><code>data/EMM</code></td>
+<td>New in 2.2.3: <code>Main</code> restricted to Egypt, Morocco and Mexico, so it can be shared with them. Not built into workbooks</td>
+</tr>
+</tbody>
+</table>
+<p><code>SelectedCountries1</code> was removed on 2026-12-07 and <code>MainNoEnerdata</code> on 2026-12-10.</p>
+<p>Six tables are proprietary: Balances, EnergyCons, Prices_dom, IO_GTAP, HHSurvey and Tran_Scatter. A workbook ships every data table as values; <em>Update data</em> reloads them by Power Query. Two tables of stored model values sit in each edition’s <code>inputs/</code>: <code>baseline_co2.csv</code> (the baseline values every scenario reads, tab <code>BaselineCO2</code>) and <code>pigouvian_store.csv</code> (the Pigouvian charges of every country); both are computed by CPAT Python (<a href="14_python.html#sec-nb-py-excel" class="quarto-xref"><span>Section 14.6</span></a>).</p>
+<p><strong>Data checks and the data behind the results</strong> (2.2.5). Tab <code>DataChecks</code> holds the edition’s checks of every country, written by the build from <code>data/&lt;edition&gt;/data_checks.csv</code> (<code>data/scripts/check_edition_data.py</code>: the energy balance present and its totals adding up, prices above 0 and no negative VAT, WEO GDP in both units, population, the household consumption share, the household survey, ASPIRE, cooking fuels, IO_GTAP or its region, road transport data, ETS semi-elasticities, the national social cost of carbon, the GHG inventory) and <code>balance_checks.csv</code> (<code>data/scripts/check_balances.py</code>: sub-sectors empty or a usual fuel missing). Block 17 of the <code>Overview</code>’s data reads the chosen country’s line (PASS, FLAG with the reason, or n/a), with two live checks (the stored baseline CO2, the calibration factor <code>EFCalib</code>); row 3 of the view counts the flags and names the energy balance’s sub-sectors flagged. The titles of the current-situation tiles link to the chosen country’s first row on the data tab behind each (block 7b), the band’s right end to <em>Update data</em> on <code>Control</code>, and on <code>User-defined</code> the titles of the subsidy table (B1-B3) and of the use of revenues (F1, the fiscal multipliers) link to <code>Prices_dom</code> and <code>Inputs_mult</code>. <em>Update data</em> refreshes the linked tabs only: <code>Control</code> says that every other data tab, the derived tables and <code>DataChecks</code> keep the build’s edition, so linked tabs loaded from another source make a mixed run.</p>
+</section>
+<section id="sec-nb-xl-use" class="level2" data-number="13.8">
+<h2 data-number="13.8" class="anchored" data-anchor-id="sec-nb-xl-use"><span class="header-section-number">13.8</span> How a country team uses it</h2>
+<p>Deck 2 in <code>docs/presentations/</code> (<code>02_CPAT-AI_CountryWork_latest.pptx</code>) is the user guide for country work. In short:</p>
+<ol type="1">
+<li><strong>Get the files</strong> from <code>excel_ai/1. Latest Cpat/</code>. For one country and a few scenarios, <code>CPAT_v2.2.6_prebuild.xlsx</code> alone is enough: a country not inside is loaded by typing its code in <em>Countries to load</em> on <code>Control</code> and pressing <em>Data &gt; Refresh All</em>.</li>
+<li><strong>Activate.</strong> Open <code>MT_v2.2.6.xlsm</code> in Excel 365 with macros on and press <em>Activate Unified</em> on tab <code>Macros</code>. Work in the <code>.xlsb</code> it saves; calculation is automatic.</li>
+<li><strong>Tailor to the country.</strong> The MT’s <em>Tailor to country</em> sets the main country, the language, the local currency for display and input, and the unit of each excise line; the model still computes in USD. Languages: English (reviewed), Spanish, French, Russian and Arabic (drafts; <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/data/inputs/ui_languages.csv"><code>data/inputs/ui_languages.csv</code></a>). Since 2.2.3 the language files are CPAT Lites in <code>non-english/</code>, <code>CPAT-Lite_v&lt;version&gt;_&lt;LANG&gt;</code> (marked draft) (French, opening on Senegal; Arabic, Egypt, with the CBAM module and the measures; Spanish, Mexico; Russian, Kazakhstan): two scenarios, formulas and values to 2035, pre-activated, with the data of the countries speaking the language, and marked draft until the language is reviewed. The English Lite holds Egypt, Liberia, Morocco, Mexico, Senegal, Sierra Leone, Tajikistan, Uganda and Indonesia. The language Lites are built at main x.y.0 builds (<code>tools/build/overnight.py</code>, or with its option <code>--languages</code>), and at the 2.2.3 build for the first Spanish and Russian ones. <em>Reduce to countries</em> keeps only the data rows of the chosen countries and the regional rows they fall back to.</li>
+<li><strong>Define a scenario</strong> on <code>User-defined</code>, one page in sections A-F, generated from <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/mitigation/policy_ui/ui_spec.py"><code>excel_ai/mitigation/policy_ui/ui_spec.py</code></a>: A carbon tax, its exemptions, the ETS (with the EU border charge on CBAM exports) and the ETS and feebates by sector; B subsidy reform, price controls, excises and VAT; C power capacity, power purchase agreements and guarantees; D road transport instruments by vehicle class; E non-energy emissions, efficiency regulations and the methane fee; F the use of revenues, transfers, green spending, the charging-station subsidy and the measures (F5). The pre-defined scenarios are the columns of <code>Pre-defined</code>; model settings are on <code>Settings</code>, apart from the policy inputs.</li>
+<li><strong>Read the results</strong> live on <code>Overview</code>, <code>Comparison</code>, <code>Climate</code>, <code>Fiscal</code> and <code>Output Data</code>.</li>
+<li><strong>Run many countries and scenarios</strong> from the MT’s <code>Overview</code>: list the countries and the scenario IDs, <em>Update data</em>, <em>Run scenarios</em>; then <code>Comparison</code>, <code>OneCountry</code>, <code>ManyCountries</code> and <code>OneScenario</code> on the stored runs.</li>
+</ol>
+<p>A workbook holding data that may not be shared stays on the user’s drive.</p>
+</section>
+<section id="sec-nb-xl-bugs" class="level2" data-number="13.9">
+<h2 data-number="13.9" class="anchored" data-anchor-id="sec-nb-xl-bugs"><span class="header-section-number">13.9</span> Bugs, issues and the legacy reference</h2>
+<p>Legacy CPAT is the reference for both implementations: since 2026-11-17 the workbook <code>CPAT 1.0pre_468b</code>, read-only. Since 2.2.0 the full workbook is outside the working tree (a local copy through <code>CPAT_LEGACY_468B</code>); the repository keeps <code>data/legacy/CPAT 1.0pre_468b - NoPropData.xlsb</code> and <code>CPAT 1.0pre_468 - NoPropData.xlsb</code>, whose six proprietary tabs hold their keys only. Legacy 1.0pre_470 and 1.0pre_457 with their data, and the Multiscenario Tool 1.358 of the Egypt study, are in the private repository <code>cpat_other</code> (<code>CPAT_LEGACY_DIR</code>); legacy 470’s defaults are the settings scenario L470, and the energy balances of the Enerdata countries in <code>Main</code> come from it. The changes from 468 are in <code>excel_ai/bugs_and_legacy/legacy_468b_changes.md</code>.</p>
+<p><strong>The rule: never replicate a legacy bug; always replicate a legacy issue, and track it</strong> (NORMS 0). Data problems are issues.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Code</th>
+<th>Kind</th>
+<th>What the model does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>L</td>
+<td>Legacy bug</td>
+<td>Fixed, with a cell-level fix plan for legacy</td>
+</tr>
+<tr class="even">
+<td>M</td>
+<td>Prototype bug</td>
+<td>Fixed and recorded</td>
+</tr>
+<tr class="odd">
+<td>DOC</td>
+<td>Error in the methodology documentation</td>
+<td>Corrected</td>
+</tr>
+<tr class="even">
+<td>MId, MIm</td>
+<td>Major issue, data or methodology</td>
+<td>Replicated and tracked</td>
+</tr>
+<tr class="odd">
+<td>I</td>
+<td>Issue</td>
+<td>Replicated and tracked</td>
+</tr>
+<tr class="even">
+<td>LD</td>
+<td>Departure from legacy decided by the team</td>
+<td>Kept by decision, listed in <code>LegacyDiff</code></td>
+</tr>
+<tr class="odd">
+<td>U</td>
+<td>Upgrade beyond legacy</td>
+<td>Tracked</td>
+</tr>
+</tbody>
+</table>
+<p>One register, <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/bugs_and_legacy/register"><code>excel_ai/bugs_and_legacy/register/</code></a>, generates every list at each release: <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/BUGS.md"><code>excel_ai/core/BUGS.md</code></a> and <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/ISSUES.md"><code>ISSUES.md</code></a> (with the current counts), the tracker <code>Tracking_Legacy_Bugs_v&lt;version&gt;.xlsx</code> (the master list), the bug book <code>Legacy_CPAT_Bugs_v&lt;version&gt;.docx</code>, the differences <code>Legacy_CPAT_Differences_v&lt;version&gt;.docx</code>, and the cell-plan documents <code>cell_plans/CellPlans_&lt;n&gt;_&lt;Group&gt;_v&lt;version&gt;.docx</code>, whose groups give this book its chapter structure.</p>
+</section>
+<section id="sec-nb-xl-change" class="level2" data-number="13.10">
+<h2 data-number="13.10" class="anchored" data-anchor-id="sec-nb-xl-change"><span class="header-section-number">13.10</span> Changing the model in Excel-AI</h2>
+<ol type="1">
+<li><strong>Start</strong> from <code>dev</code> on a branch <code>feature/excel-&lt;topic&gt;</code> or <code>fix/excel-&lt;topic&gt;</code>. Read <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/TODO.md"><code>excel_ai/core/TODO.md</code></a> and the end of <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/CAVEATS.md"><code>excel_ai/core/CAVEATS.md</code></a>.</li>
+<li><strong>Change the builder, not the workbook.</strong> A formula of Distribution is changed in the mitigation builder. A row that another module reads is renamed or moved only together with that module’s builder and check (NORMS 9.3 item 3).</li>
+<li><strong>Check the design in Python</strong> against an independent calculation (and legacy’s values) before encoding it; a new row group adds its recomputation to <code>check_full</code>.</li>
+<li><strong>Classify every difference from legacy</strong> as a bug, an issue, a departure or an upgrade, and register it.</li>
+<li><strong>Give new rows codes</strong> under the protocol; the codes map is regenerated.</li>
+<li><strong>Build and test only what the change needs:</strong> a quick build and <code>check_quick</code>, then <code>run_checks.py --only</code> the checks it touches; the weekly tier before a release.</li>
+<li><strong>Keep CPAT Python in step:</strong> the same change, with the same codes and equation ids, so both carry the same Excel-AI version at the release (<a href="14_python.html#sec-nb-py-change" class="quarto-xref"><span>Section 14.9</span></a>).</li>
+<li><strong>Record it:</strong> a <code>CAVEATS.md</code> entry, the version-log row and the TODO update; a <code>CHANGELOG.md</code> row at the release.</li>
+</ol>
+<p><strong>The documentation is part of the model.</strong> A change to the model changes its documentation in the same pull request: the equation in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/cpat_documentation/equations/equations.yaml"><code>coded/cpat_documentation/equations/equations.yaml</code></a>, the chapter text in its source book or in <code>docs/newdocs/src/</code>, and the implementation notes of the chapter. A methodology describes the current method only; the history goes to the version notes and <code>CAVEATS.md</code> (NORMS 7).</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./12_validation.html" class="pagination-link" aria-label="Validation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./14_python.html" class="pagination-link" aria-label="CPAT Python integration">
+        <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

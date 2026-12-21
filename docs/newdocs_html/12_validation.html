@@ -1,0 +1,3140 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>12&nbsp; Validation – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./13_excel_ai.html" rel="next">
+<link href="./11_transport_cobenefits.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01_overview.html">Part I: Documentation</a></li><li class="breadcrumb-item"><a href="./12_validation.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#validation-of-the-mitigation-model" id="toc-validation-of-the-mitigation-model" class="nav-link active" data-scroll-target="#validation-of-the-mitigation-model"><span class="header-section-number">12.1</span> Validation of the mitigation model</a>
+  <ul class="collapse">
+  <li><a href="#overview" id="toc-overview" class="nav-link" data-scroll-target="#overview"><span class="header-section-number">12.1.1</span> Overview</a></li>
+  <li><a href="#panel-estimation-of-energy-demand" id="toc-panel-estimation-of-energy-demand" class="nav-link" data-scroll-target="#panel-estimation-of-energy-demand"><span class="header-section-number">12.1.2</span> Panel estimation of energy demand</a></li>
+  <li><a href="#model-comparisons" id="toc-model-comparisons" class="nav-link" data-scroll-target="#model-comparisons"><span class="header-section-number">12.1.3</span> Model comparisons</a></li>
+  <li><a href="#ex-post-studies" id="toc-ex-post-studies" class="nav-link" data-scroll-target="#ex-post-studies"><span class="header-section-number">12.1.4</span> Ex-post studies</a></li>
+  <li><a href="#hindcasting" id="toc-hindcasting" class="nav-link" data-scroll-target="#hindcasting"><span class="header-section-number">12.1.5</span> Hindcasting</a></li>
+  <li><a href="#parameter-sensitivity-analysis" id="toc-parameter-sensitivity-analysis" class="nav-link" data-scroll-target="#parameter-sensitivity-analysis"><span class="header-section-number">12.1.6</span> Parameter Sensitivity Analysis</a></li>
+  </ul></li>
+  <li><a href="#sec-ApprendixH" id="toc-sec-ApprendixH" class="nav-link" data-scroll-target="#sec-ApprendixH"><span class="header-section-number">12.2</span> Validation with the EPM model</a>
+  <ul class="collapse">
+  <li><a href="#electricity-demand-comparison-1" id="toc-electricity-demand-comparison-1" class="nav-link" data-scroll-target="#electricity-demand-comparison-1"><span class="header-section-number">12.2.1</span> Electricity Demand Comparison</a></li>
+  <li><a href="#electricity-generation-by-fuel-type-1" id="toc-electricity-generation-by-fuel-type-1" class="nav-link" data-scroll-target="#electricity-generation-by-fuel-type-1"><span class="header-section-number">12.2.2</span> Electricity Generation By Fuel Type</a></li>
+  <li><a href="#new-investments-by-fuel-type-1" id="toc-new-investments-by-fuel-type-1" class="nav-link" data-scroll-target="#new-investments-by-fuel-type-1"><span class="header-section-number">12.2.3</span> New Investments By Fuel Type</a></li>
+  </ul></li>
+  <li><a href="#sec-nb-validation" id="toc-sec-nb-validation" class="nav-link" data-scroll-target="#sec-nb-validation"><span class="header-section-number">12.3</span> How CPAT-AI is validated</a>
+  <ul class="collapse">
+  <li><a href="#independent-recomputation" id="toc-independent-recomputation" class="nav-link" data-scroll-target="#independent-recomputation"><span class="header-section-number">12.3.1</span> Independent recomputation</a></li>
+  <li><a href="#two-tiers-of-checks" id="toc-two-tiers-of-checks" class="nav-link" data-scroll-target="#two-tiers-of-checks"><span class="header-section-number">12.3.2</span> Two tiers of checks</a></li>
+  <li><a href="#excel-ai-and-cpat-python" id="toc-excel-ai-and-cpat-python" class="nav-link" data-scroll-target="#excel-ai-and-cpat-python"><span class="header-section-number">12.3.3</span> Excel-AI and CPAT Python</a></li>
+  <li><a href="#legacy-cpat-and-the-reference-versions" id="toc-legacy-cpat-and-the-reference-versions" class="nav-link" data-scroll-target="#legacy-cpat-and-the-reference-versions"><span class="header-section-number">12.3.4</span> Legacy CPAT and the reference versions</a></li>
+  </ul></li>
+  <li><a href="#sec-nb-registers" id="toc-sec-nb-registers" class="nav-link" data-scroll-target="#sec-nb-registers"><span class="header-section-number">12.4</span> The bug and issue registers</a></li>
+  <li><a href="#sec-notes-12" id="toc-sec-notes-12" class="nav-link" data-scroll-target="#sec-notes-12"><span class="header-section-number">12.5</span> Implementation notes</a>
+  <ul class="collapse">
+  <li><a href="#excel-ai" id="toc-excel-ai" class="nav-link" data-scroll-target="#excel-ai"><span class="header-section-number">12.5.1</span> Excel-AI</a></li>
+  <li><a href="#cpat-python" id="toc-cpat-python" class="nav-link" data-scroll-target="#cpat-python"><span class="header-section-number">12.5.2</span> CPAT Python</a></li>
+  <li><a href="#adjustments-to-the-methodology-and-decisions" id="toc-adjustments-to-the-methodology-and-decisions" class="nav-link" data-scroll-target="#adjustments-to-the-methodology-and-decisions"><span class="header-section-number">12.5.3</span> Adjustments to the methodology and decisions</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01_overview.html">Part I: Documentation</a></li><li class="breadcrumb-item"><a href="./12_validation.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch12" class="quarto-section-identifier"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>How the model has been tested: the panel estimation of energy demand, the comparisons with other models, the ex-post studies, hindcasting and the sensitivity analysis; and how CPAT-AI is checked.</em></p>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+In this chapter
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Contents, in order:</strong></p>
+<ol type="1">
+<li>the <strong>methodology</strong> (2023, corrected) in the sections below</li>
+<li><a href="#sec-notes-12">the <strong>implementation notes</strong></a>: Excel-AI, CPAT Python and the adjustments to the methodology</li>
+</ol>
+</div>
+</div>
+<section id="validation-of-the-mitigation-model" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="validation-of-the-mitigation-model"><span class="header-section-number">12.1</span> Validation of the mitigation model</h2>
+<section id="overview" class="level3" data-number="12.1.1">
+<h3 data-number="12.1.1" class="anchored" data-anchor-id="overview"><span class="header-section-number">12.1.1</span> Overview</h3>
+<p><strong>It is important to note that the validation exercise differs from the calibration</strong>. While the calibration performed for some variables throughout the mitigation module prevents the model from deviating from observed data (i.e.&nbsp;for 2019 to 2021), particularly in the context of COVID-19, the validation analysis covers a broader time horizon and aims to explore how the mitigation module performs against other models or to compare it against the literature. The analysis also includes sense-checking and parameter sensitivity analysis of the parameters defined in the mitigation module. The validation is organized as follows:</p>
+<ol type="1">
+<li><p><strong>Elasticities estimations</strong>. As CPAT is mainly driven by elasticities with respect to prices and economic activity, an econometric analysis is carried out to compare the elasticities used in CPAT and those obtained from an empirical analysis.</p></li>
+<li><p><strong>Comparison of CPAT against other models</strong>.</p></li>
+<li><p><strong>Ex-post studies</strong>. This section presents the literature’s estimates of the effectiveness of carbon pricing with respect to emissions and compares them to the CPAT results.</p></li>
+<li><p><strong>Hindcasting</strong>. The hindcasting exercise aims at testing CPAT’s forecasts against observed data. It searches to evaluate the performance of the used assumptions when trying to reproduce historical information.</p></li>
+<li><p><strong>Parameter Sensitivity Analysis</strong>. The analysis explores the sensitivity of a set of selected parameters.</p></li>
+</ol>
+<p>Before deep diving into the validation analysis, a first step in the validation process is performed to ensure that CPAT produces reliable data, especially for the data fed into the rest of the validation analysis. To further validate CPAT and check its functionality for all countries the T and Tt scenarios have been created in the Multiscenario Tool to test 826 parameters used in CPAT. The T-scenarios use average power models and show how CPAT behaves under different carbon taxation and how these parameters change. There are six testing scenarios:</p>
+<ol type="1">
+<li><strong>T0-T6</strong>, when T0 has no carbon tax;</li>
+<li><strong>T1</strong> (small carbon tax scenario) introduces 12$ carbon tax with 20$ target carbon tax;</li>
+<li><strong>T3</strong> (medium carbon tax scenario) introduces 36$ carbon tax with 60$ target carbon tax;</li>
+<li><strong>T6</strong> (high carbon tax) introduces 120$ carbon tax with 200$ target carbon tax; and</li>
+<li><strong>The T2, T4 and T5</strong> introduce intermediate rates for comparison.</li>
+</ol>
+<p>In addition to these scenarios, the scenarios denoted Tt (i.e.&nbsp;T0t-T6t) use engineer model instead of Average power models and hold the same assumptions and carbon tax rates as the T scenarios described above (i.e.&nbsp;T0-T6). In order to test CPAT, the following steps were performed:</p>
+<ol type="1">
+<li><p><strong>Settings</strong>. The T0-T6 use average model, while T0t – T6t scenarios use engineer model.</p></li>
+<li><p><strong>Model runs</strong>. The MT is run using the same defaults.</p></li>
+<li><p><strong>Data</strong>. The database is then compiled, retaining CPAT’s output on 826 parameters for 218 countries.</p></li>
+</ol>
+<p><strong>The scenarios aim to provide data for further Parameter Sensitivity, hindcasting and comparison analysis, as well as signal any problems with country specific results</strong>, i.e.&nbsp;due to the poor data quality. Based on the outcomes, we classify countries into working and ones which produce spurious results. The Table on Countries coverage presented in the User Guide results from this testing.</p>
+</section>
+<section id="panel-estimation-of-energy-demand" class="level3" data-number="12.1.2">
+<h3 data-number="12.1.2" class="anchored" data-anchor-id="panel-estimation-of-energy-demand"><span class="header-section-number">12.1.2</span> Panel estimation of energy demand</h3>
+<section id="introduction" class="level4">
+<h4 class="anchored" data-anchor-id="introduction">Introduction</h4>
+<p>This section describes the results from the estimation of some of the fuel demand equations incorporated in CPAT. The aim is to</p>
+<ul>
+<li>Deliver an empirical view of the elasticities with respect to price and economic activity;</li>
+<li>Establish the size and direction of any linear trend in fuel consumption; and</li>
+<li>Reflect on the difference between the value of the elasticities and trends estimated in this study and those currently used in CPAT.</li>
+</ul>
+<p>Elasticities describe the percentage change in a dependent variable in response to a percentage change in an independent (driving) variable. As an example, a price elasticity equal to -0.3 implies that a 100% increase in the price delivers a 30% reduction in fuel consumption. In the case of models using data undergoing a logarithm transformation, the elasticity with respect to a given variable is simply the estimated coefficient on that variable.</p>
+</section>
+<section id="methodology" class="level4">
+<h4 class="anchored" data-anchor-id="methodology">Methodology</h4>
+<p>The approach used here reflects underlying CPAT model and database structure in relation to:</p>
+<ul>
+<li><p><strong>Frequency of data and timespan</strong>. In the estimation we used annual data ranging between 2000 and 2018, i.e.&nbsp;the dataset currently incorporated in CPAT. This is a panel dataset in which information for a set of fuels consumed in a set of sectors (and their driving variables) is observed across time and countries (here taken as the unit dimension of the panel).</p></li>
+<li><p><strong>Driving factors</strong>. Consumption of a fuel in a specific sector is assumed to be a function of fuel price (in that sector) and of the overall level of economic activity (as measured by the GDP), with both variables expressed in real terms.</p></li>
+<li><p><strong>Static functional form</strong>. The whole impact of a change in a driving variable, say, price, unfolds within the year covered by that observation. This means that last year’s prices have no impact on this year’s and future consumption.</p></li>
+<li><p><strong>Sectorial disaggregation</strong>. Results are reported based on the disaggregation underlying the current set of elasticities in CPAT (industrial, service, residential and transport) but data are available for a number of industrial subsectors and transport modes (as shown in Appendix B - Energy balances, <a href="04_energy_demand.html#fig-SectorsCPAT" class="quarto-xref">Figure&nbsp;<span>4.13</span></a>) which are used in the estimation. This implies that we are able to produce estimates for the elasticities of a fuel consumed in any industrial subsector, so that the range of these estimates for the industrial sector as a whole is indicated as with a boxplot in <a href="#fig-compaarisonElasticities" class="quarto-xref">Figure&nbsp;<span>12.1</span></a> and <a href="#fig-ComparisonIncomeElast" class="quarto-xref">Figure&nbsp;<span>12.2</span></a>.</p></li>
+<li><p><strong>Fuel disaggregation</strong>. Results are reported based on the fuels underlying the current set of elasticities in CPAT (coal, electricity, natural gas, other oil products, biomass, diesel and gasoline). In the case of other oil products, we are able to rely on two fuels in the estimation: kerosene and lpg.</p></li>
+</ul>
+<p>We estimated the fuel demand below for each combination of sector and fuel for which estimation was deemed relevant and feasible:</p>
+<p><span class="math inline">\(\begin{matrix} \text{ln\:f}c_{\text{it}} = \alpha_{i} + \beta_{1}\text{\:ln\:}y_{\text{it}} + \beta_{2}\text{\:ln\:}p_{\text{it}} + \beta_{3}\text{\:t} + \epsilon_{\text{it}} \\ \end{matrix},\)</span></p>
+<p>where <span class="math inline">\(fc_{\text{it}}\)</span> indicates the consumption of a specific fuel at time <em>t</em> in country <em>i</em> in a specific sector, <span class="math inline">\(p_{\text{it}}\)</span> indicates the price for that fuel and <span class="math inline">\(y_{\text{it}}\)</span> the overall level of GDP in the country. There are no indices in relation to the sector and the fuel in the equation as estimation is conducted for each combination of fuels and sectors. The individual effects <span class="math inline">\(\alpha_{i}\)</span> reflect constant (across time) factors which affect fuel consumption in a specific sector in a specific country given the value of the independent variables in the model. An example for these factors could be energy efficiency policies affecting fuel consumption regardless of the level of economic activity and price. Finally, <span class="math inline">\(t\)</span> is a linear time trend. We also introduced a time effect <span class="math inline">\(\lambda_{t}\)</span> but it was never found to be statistically significant when a linear trend was also included.</p>
+<p>In terms of relevance, we excluded sectors for which the CPAT dataset contained data covering less than 0.5 GTOE while in terms of feasibility we required a minimum of about 300 observations for a sector-fuel combination to be included in the analysis. As a consequence, the number of units (countyries) used in the analysis varied from more than 150 in the case of gasoline used for road transport to 13 in the case of coal used for non-energy use or otherwise not included in other industrial subsectors.</p>
+<section id="adopted-estimators" class="level5">
+<h5 class="anchored" data-anchor-id="adopted-estimators">Adopted estimators</h5>
+<p>The following estimators were implemented: 1) the between estimator (BE); 2) the pooled OLS estimator (POLS) and; 3) the Common Correlated Effects Mean Group (CMG) estimator of <span class="citation" data-cites="Pesaran2006">M. Hashem Pesaran (<a href="references.html#ref-Pesaran2006" role="doc-biblioref">2006</a>)</span>. The results from the Between and Pooled OLS estimator are reported only for those cases when they produce consistent estimates, ie. when regressors are not correlated with individual effects as assessed by the Hausman test. The choice of these estimators was motivated by the aim of assessing the long-term impact of driving factors on fuel consumption - despite the use of a static functional form in CPAT - and evidence of Cross-Sectional Dependence (i.e.&nbsp;correlation across the units in a panel dataset).</p>
+<p>More precisely, the choice of adopting these estimators is motivated by the following considerations:</p>
+<ul>
+<li><p>The BE produces consistent estimates of long-run coefficients for a panel with adequate number of observations across time and units (in our case countries) as formally discussed in <span class="citation" data-cites="Pesaran1995b">M. Hashem Pesaran and Smith (<a href="references.html#ref-Pesaran1995b" role="doc-biblioref">1995</a>)</span>. It also produced the best estimate of long-run price coefficient for gasoline in the Monte Carlo simulation discussed in <span class="citation" data-cites="Baltagi1984b">Baltagi and Griffin (<a href="references.html#ref-Baltagi1984b" role="doc-biblioref">1984</a>)</span>, although estimates from POLS were not markedly different.</p></li>
+<li><p>The POLS produced the most robust forecasts (assessed based on the RMSE) in the Monte Carlo study in <span class="citation" data-cites="Baltagi1984b">Baltagi and Griffin (<a href="references.html#ref-Baltagi1984b" role="doc-biblioref">1984</a>)</span>. In the same study, the BE produced very similar results, although with (slightly) higher errors.</p></li>
+<li><p>The CMG estimator produces unbiased estimates when cross-sectional dependence (CSD), which was assessed based on the test in <span class="citation" data-cites="Pesaran2015">M. Hashem Pesaran (<a href="references.html#ref-Pesaran2015" role="doc-biblioref">2015</a>)</span>, is correlated to included regressors in the model. We used robust standard errors (<span class="citation" data-cites="BeckKatz1995">Beck and Katz (<a href="references.html#ref-BeckKatz1995" role="doc-biblioref">1995</a>)</span>;<span class="citation" data-cites="DriscollKraay1998">Driscoll and Kraay (<a href="references.html#ref-DriscollKraay1998" role="doc-biblioref">1998</a>)</span>) to take into account cross-sectional dependence but this is a valid approach only if the unobserved factors responsible for correlation across units are not correlated to variables in the model, in our case fuel price and GDP. Although the CMG estimator is robust to any form of Cross-Sectional Dependence, the extent to which it captures long-term impact of driving variables in a static model is not clear.</p></li>
+</ul>
+<p>Two versions of the equation above are implemented in the case of the POLS and CMG estimators: one with a global linear trend, one with a trend allowed to vary across countries. Considering the number of estimates we obtain we report only those which were statistically significant at the 10% level and conform to economic theory, e.g.&nbsp;positive elasticity on economic activity and negative on the fuel price.</p>
+</section>
+<section id="data" class="level5">
+<h5 class="anchored" data-anchor-id="data">Data</h5>
+<p>Data used in this study reflects the dataset underlying CPAT. This means using:</p>
+<ul>
+<li>fuel consumption data from IEA energy balances;</li>
+<li>nominal GDP data from the IMF World Economic Outlook (WEO) database converted into real terms by using the Consumer Price Index (CPI) also from IMF’s WEO;</li>
+<li>nominal fuel prices data from IMF’s database, also converted into real terms by using the CPI index.</li>
+</ul>
+<p>All the variables were converted into logarithms before the estimation.</p>
+</section>
+</section>
+<section id="results" class="level4">
+<h4 class="anchored" data-anchor-id="results">Results</h4>
+<section id="price-elasticities" class="level5">
+<h5 class="anchored" data-anchor-id="price-elasticities">Price elasticities</h5>
+<p><a href="#fig-compaarisonElasticities" class="quarto-xref">Figure&nbsp;<span>12.1</span></a> compares the estimates of price elasticities obtained here with those used in CPAT for the transport (quadrant A), residential (quadrant B), industrial (C) and service sector (D). Estimated elasticities are similar to those used in CPAT in the case of the:</p>
+<ul>
+<li><p>residential sector, with the exception of electricity for which we estimated -0.1 - considerably lower than the -0.4 value used in CPAT;</p></li>
+<li><p>industrial sector, with the of exception of diesel for which CPAT uses the high value of -1.1.</p></li>
+</ul>
+<p>Difference between the elasticity in CPAT (-0.61) and the value estimated here (-0.19) for gasoline in the transport sector might be related to the fact that only the estimate from the CMG estimator can be used in the comparison with CPAT. Low estimates for price elasticities of gasoline in road transport are however very established in the literature. A recent survey, <span class="citation" data-cites="MiguelGalindo2015">Miguel Galindo et al. (<a href="references.html#ref-MiguelGalindo2015" role="doc-biblioref">2015</a>)</span>, indicated -0.10 and -0.30 for short- and long-term elasticities, respectively, with our estimate (-0.19) falling right in the middle of this range.</p>
+<p>The difference between elasticities estimated here and those used in CPAT is noticeable in the case of the Service sector. CPAT postulates fuel consumption being more price responsive than demand in industrial sector while our estimates point at elasticities being similar to those estimated in the residential sector. Assuming that there is considerable overlap between fuel uses in the service sector and in households (space heating, air conditioning and everyday electrical appliances), our findings of similar elasticities in the service and the residential sector seem plausible. Considering the difference between our estimates and CPAT and the growing importance of the service sector globally, this is a topic which should be explored further in the next iteration of CPAT.</p>
+<div id="fig-compaarisonElasticities" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-compaarisonElasticities-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image46.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-compaarisonElasticities-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.1: Comparison between price elasticities used in CPAT and those estimated in this study for transport ( A), residential (B), industrial (C) and service (D) sectors. The red triangles indicate an estimate obtained from one of the adopted estimators, while the blue triangles indicate the value of the elasticity used in CPAT. The boxplot in subplot C indicates the range of the estimates obtained for the industrial subsectors included in the study.
+</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑37 Comparison between price elasticities used in CPAT and those estimated in this study for transport ( A), residential (B), industrial (C) and service (D) sectors. The red triangles indicate an estimate obtained from one of the adopted estimators, while the blue triangles indicate the value of the elasticity used in CPAT. The boxplot in subplot C indicates the range of the estimates obtained for the industrial subsectors included in the study. -->
+</section>
+<section id="elasticities-with-respect-to-economic-activity" class="level5">
+<h5 class="anchored" data-anchor-id="elasticities-with-respect-to-economic-activity">Elasticities with respect to economic activity</h5>
+<p><a href="#fig-ComparisonIncomeElast" class="quarto-xref">Figure&nbsp;<span>12.2</span></a> compares the estimates of the elasticities with respect to economic activity with the values used in CPAT for the transport (quadrant A), residential (quadrant B), industrial (C) and the service sector (D). Estimated elasticities are similar to those in CPAT in the case of the:</p>
+<ul>
+<li><p>residential sector, with the exception of electricity for which we estimated a relatively low (0.16) value compared to the value (0.65) used in CPAT;</p></li>
+<li><p>industrial sector, with the of exception of natural gas for which CPAT uses a value of 0.81 while estimates here range between 0.33 and 0.56.</p></li>
+</ul>
+<p>Differences still emerge in the transport (quadrant A) and in the service sector (quadrant D). With regard to the former, our estimates (ranging between 0.31 and 0.53 across fuels) are close to the results from the meta-analysis in <span class="citation" data-cites="MiguelGalindo2015">Miguel Galindo et al. (<a href="references.html#ref-MiguelGalindo2015" role="doc-biblioref">2015</a>)</span> indicating short- and long-run income elasticities equal to 0.26 and 0.46, respectively. CPAT is currently using the higher value of 0.57 for gasoline and 0.65 for other oil products. With regard to the service sector, CPAT incorporates a stark difference between elasticities for biomass and diesel (with values up to 0.41) and those for electricity and natural gas (with elasticity as high as 0.9). In contrast, our estimates are more homogeneous across fuels with values at most as high as 0.7.</p>
+<div id="fig-ComparisonIncomeElast" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ComparisonIncomeElast-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image47.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ComparisonIncomeElast-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.2: Comparison between income elasticities used in CPAT and those estimated in this study for Transport (A), Residential (B), Industrial (C) and Service (D) sectors. The red triangles indicate an estimate obtained from one of the adopted estimators, while the blue triangles indicate the value of the elasticity used in CPAT. The boxplot in subplot C indicates the range of the estimates obtained for the industrial subsectors included in the study.
+</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑38: Comparison between income elasticities used in CPAT and those estimated in this study for Transport (A), Residential (B), Industrial (C) and Service (D) sectors. The red triangles indicate an estimate obtained from one of the adopted estimators, while the blue triangles indicate the value of the elasticity used in CPAT. The boxplot in subplot C indicates the range of the estimates obtained for the industrial subsectors included in the study. -->
+</section>
+<section id="linear-trend" class="level5">
+<h5 class="anchored" data-anchor-id="linear-trend">Linear trend</h5>
+<p>CPAT includes a term called “annual autonomous improvement in efficiency” which conveys the annual percentage reductions in fuel consumption due to increasing energy efficiency. The intensity of this factor is stronger in the case of transport (average of about -0.5% across fuels) compared to the other sectors for which average for each fuel varies between -0.27 and -0.06%</p>
+<p>Our estimate of a global linear trend for the sector-fuel combinations included in this study presents quite a different picture, as a negative trend in consumption could be estimated only for coal and other oil products. In the case of biomass, electricity and natural gas the trend is positive. In the case of diesel and gasoline consumption in the transport sector, not reported in <a href="#fig-CompImprovEff" class="quarto-xref">Figure&nbsp;<span>12.3</span></a>, the estimated models pointed out at non-statistically significant linear trend.</p>
+<div id="fig-CompImprovEff" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-CompImprovEff-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image48.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-CompImprovEff-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.3: Comparison between the assumed annual autonomous improvement in efficiency in CPAT and the global linear trend estimated in this study. The red triangles indicate the average of the estimates from the models allowing for a global linear trend.
+</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑39: Comparison between the assumed annual autonomous improvement in efficiency in CPAT and the global linear trend estimated in this study. The red triangles indicate the average of the estimates from the models allowing for a global linear trend. -->
+</section>
+</section>
+<section id="conclusions-and-areas-for-improvement" class="level4">
+<h4 class="anchored" data-anchor-id="conclusions-and-areas-for-improvement">Conclusions and areas for improvement</h4>
+<p>The empirical validation pointed out that the elasticities with respect to price and economic activity in CPAT tend to be on the same ballpark as those estimated here, with some exceptions mainly related to road transport and the service sector.</p>
+<p>This exercise pointed out that estimated global linear trends are considerably different from the assumed impact of energy efficiency used in CPAT. With hindsight, this is not surprising, as estimated global linear trends include the impact of energy efficiency but also changing preferences for a specific fuel or the impact of changing sector decomposition. As an example, one would expect a positive linear trend in the case of biofuels in the transport sector due to the impact of policies facilitating substitution away from fossil fuels to renewable sources. CPAT might benefit from continuing to disentangle the perceived impact of energy efficiency (as currently done) especially if that coefficient could be linked to explicit policymaking.</p>
+<p>This empirical validation has provided an opportunity for a thorough assessment of CPAT and how econometric analysis may inform values used in the model. This resulted in a number of considerations that will be explored in the next iteration of model development. In particular, CPAT is likely to benefit from including:</p>
+<ul>
+<li><p>Elasticities estimated on an extensive dataset spanning about 4 decades which has been recently put together. Although this is a key development allowing the implementing of more sophisticated approaches and functional forms described below, as a first step, it seems helpful to focus on the estimators considered in this note.</p></li>
+<li><p>A more focused measure of economic activity. The use of GDP to measures economic activity for each sector included in CPAT is not supported by best practice in the energy literature and involves the risk of producing unstable estimates, and therefore forecasts. As an example, if the share of a sector’s economic activity in the whole economy changes in a specific direction, CPAT would under- or over-forecast fuel consumption in that sector. As historical data for more focused economic activity indicators are available for all sectors in CPAT, one would need to assess whether one could obtain forecast time series which are needed by the model to make this approach feasible.</p></li>
+<li><p>A more explicit treatment of long-run estimates. CPAT can incorporate the long-run / short-run distinction explicitly through an Error Correction Model (ECM) specification which is included in the macro-economic model of the World Bank or - perhaps more simply</p>
+<ul>
+<li>maintain its current specification but include two sets of elasticities, one for long-run and the other for short-run forecasts, with the timing of the switch between the two informed by empirical evidence.</li>
+</ul></li>
+<li><p>A more explicit analysis of the impact of cross-price elasticities. This is a very important factor for a model assessing consumption for each fuel like CPAT. Systematic approaches to fuel substitution bring their own set of challenges (seee <span class="citation" data-cites="Agnolucci2020">Agnolucci and De Lipsis (<a href="references.html#ref-Agnolucci2020" role="doc-biblioref">2020</a>)</span>), to the extent that a simpler ad-hoc method may be preferable at least as a starting point, perhaps focused only on the substitution of specific fuels in specific sectors.</p></li>
+<li><p>Exploring feedback mechanisms between the variables incorporated in the model and their possible endogeneity. This does not seem a considerable concern considering the variables currently used in CPAT but may deserve its own empirical exploration if more focused indicators of economic activity (as consequence of point 2 and more likely to be endogenous) are used in the model.</p></li>
+<li><p>Assessing the extent to which elasticities vary across sectors and countries. The current version of CPAT includes the possibility of differentiating elasticities with respect to price and economic activity based on whether a sector is in a country belonging to the Lower Income, Lower Middle Income and Upper Middle-Income group on one side, and High-Income Country. The next phase of model development should thoroughly explore this possible source of heterogeneity alongside other sources, e.g.&nbsp;the possibility of allowing heterogeneous responses across industrial subsectors.</p></li>
+<li><p>Trying to disentangle the impact of energy efficiency from changing preferences for a specific fuel, either through variables related to explicit policymaking or incorporating evidence from specific policy events</p></li>
+</ul>
+</section>
+<section id="references" class="level4">
+<h4 class="anchored" data-anchor-id="references">References</h4>
+<ol type="1">
+<li>Agnolcucci, P. &amp; de Lipsis, V. (2020). Fuel Demand across UK Industrial Subsectors. <em>The Energy Journal</em>, 41, pp.65-86</li>
+<li>Baltagi, B. &amp; Griffin, J. M. (1984). Short and Long Run Effects in Pooled Models, <em>International Economic Review</em>, 25, pp.631-45</li>
+<li>Beck. N &amp; Katz, J. N. (1995) What to do (and not to do) with Time-Series Cross-Section Data. <em>The American Political Science Review</em>, 89, pp.&nbsp;634-647</li>
+<li>Driscoll, J. &amp; Kraay, A. (1998). Consistent Covariance Matrix Estimation With Spatially Dependent Panel Data, <em>The Review of Economics and Statistics</em>, 80, pp.&nbsp;549-560</li>
+<li>Galindo, L. M., Samaniego, J., Alatorre, J. E., Carbonell, J. F. and Reyes, O. (2015). Meta-analysis of the income and price elasticities of gasoline demand, <em>CEPAL review</em>, 117, pp.7-24</li>
+<li>Pesaran, M. H., (2006) Estimation and Inference in Large Heterogeneous Panels with a Multifactor Error Structure, <em>Econometrica</em>, 74,pp.&nbsp;967-1012</li>
+<li>Pesaran, M. H. (2015). Testing Weak Cross-Sectional Dependence in Large Panels, <em>Econometric Reviews</em>, 34, 1089-1117</li>
+<li>Pesaran, M. H., and Smith R. (1995). Estimating long-run relationships from dynamic heterogeneous panels, Journal of Econometrics, 68, pp.&nbsp;79-113</li>
+</ol>
+</section>
+</section>
+<section id="model-comparisons" class="level3" data-number="12.1.3">
+<h3 data-number="12.1.3" class="anchored" data-anchor-id="model-comparisons"><span class="header-section-number">12.1.3</span> Model comparisons</h3>
+<p>Over the current section, we will compare CPAT results and projections with other models over a selection of indicators. We will therefore:</p>
+<ol type="1">
+<li>Compare CPAT’s baseline results against Enerdata and the IEA;<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></li>
+<li>Assess the sensitivity to carbon price against the Enerdata POLES model;</li>
+<li>Put the two together: compare CPAT time trend for different carbon prices vs alternative models.</li>
+<li>Explore the power sector results compated against selected results from EPM</li>
+</ol>
+<section id="baseline-validation" class="level4">
+<h4 class="anchored" data-anchor-id="baseline-validation">Baseline validation</h4>
+<p>This section is dedicated to the assessment of the CPAT baseline results. The latter is observed and compared with other models/sources through time series. We use two sources for comparison. The first and main source used is the Stated Policies (STEPS) scenario of the IEA World Energy Outlook 2021, extracted from RFF’s Global Energy Outlook 2022 database. The second source used for comparison is Enerdata’s long-term Marginal Abatement Cost Curves (MACC).</p>
+<p>In both cases, the comparison is established based on specific indicators available in the different datasets (from Enerdata and from the IEA). We will therefore challenge both Average and Engineer models of CPAT.</p>
+<section id="comparison-with-the-steps-scenario-of-the-iea" class="level5">
+<h5 class="anchored" data-anchor-id="comparison-with-the-steps-scenario-of-the-iea">Comparison with the STEPS scenario of the IEA</h5>
+<p>The IEA’s STEPS scenario reflects current policy settings based on a sector-by-sector assessment of the specific policies that are in place, as well as those that have been announced by governments around the world.</p>
+<p>Data for solar has been added manually from the IEA WEO 2021 as it was not included originally in the RFF dataset.</p>
+<p>We only have 3 points of data from the IEA: 2019, 2020, and 2030. The indicators selected are: Total CO2 emissions, Primary energy consumption by fuel, and Electricity generation by fuel.</p>
+<p>Overall, the comparison shows comparable results between CPAT and the IEA STEPS scenario. Indeed the figures below suggest outcomes of same order of magnitude for the observed year (i.e.&nbsp;2019, 2020 and 2021) and long-term projections are similar (see <a href="#fig-WorldEnEmissionsComp" class="quarto-xref">Figure&nbsp;<span>12.4</span></a>).</p>
+<div id="fig-WorldEnEmissionsComp" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-WorldEnEmissionsComp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image49.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-WorldEnEmissionsComp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.4: World energy related CO2 emissions comparison
+</figcaption>
+</figure>
+</div>
+<p>Note that it is not possible to observe the inflection point in 2022 in the IEA projection, as data point for the year 2022 is not available. As defined by RFF, Primary energy consumption displays the estimated energy content of fuels consumed prior to any conversion process.</p>
+<div id="fig-WorldPrimaryEnComp" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-WorldPrimaryEnComp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image50.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-WorldPrimaryEnComp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.5: World primary energy consumption comparison
+</figcaption>
+</figure>
+</div>
+<p>Oil in CPAT is the aggregation of Diesel, Gasoline, LPG, Kerosene, and Other Oil Products. A different aggregation could explain the difference observed in order of magnitude for Oil.</p>
+<div id="fig-WorldPrimaryEnCompFuel" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-WorldPrimaryEnCompFuel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image51.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-WorldPrimaryEnCompFuel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.6: World primary energy consumption comparison by fuel
+</figcaption>
+</figure>
+</div>
+<p>In Europe and Eurasia, discrepancies are mainly driven by the results of Russia (see <a href="#fig-RegionalElectricComp" class="quarto-xref">Figure&nbsp;<span>12.7</span></a>). It is important to note that there is no data for Solar Electricity Generation per country in the RFF-GEO dataset for the IEA STEPS scenario. Strong divergence should be noted between the two models on the nuclear generation.</p>
+<div id="fig-RegionalElectricComp" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-RegionalElectricComp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image52.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-RegionalElectricComp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.7: Regional electricity generation comparison
+</figcaption>
+</figure>
+</div>
+<div id="fig-ElectGenFuelCompWorld" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectGenFuelCompWorld-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image53.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectGenFuelCompWorld-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.8: Electricity generation comparison by fuel in World
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="carbon-price-sensitivity" class="level4">
+<h4 class="anchored" data-anchor-id="carbon-price-sensitivity">Carbon Price Sensitivity</h4>
+<p>The sensitivity analysis is the observation of the evolution of the emissions depending on the carbon tax level. We will use the data from Enerdata in order to establish the analysis. We are taking into account both Average and Engineer models of CPAT. The graphs are indexed on the baseline scenario, as a 100% of emissions.</p>
+<p>We will only consider 3 indicators: Total CO2 emissions, Energy related CO2 emissions - Power sector, and GHG emissions, exc. LULUCF. The focus is at the world level, for the year 2030. We see good alignment between the two models for all three indicators and both CPAT power model choices (average or engineer).</p>
+<p>Note here we abstract for any differences in baseline. See the previous and next sections for that topic.</p>
+<div id="fig-TotCO2Em" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-TotCO2Em-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image54.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-TotCO2Em-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.9: Total CO2 emissions
+</figcaption>
+</figure>
+</div>
+<div id="fig-TotCO2EmPower" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-TotCO2EmPower-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image55.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-TotCO2EmPower-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.10: Energy related CO2 emissions - Power sector
+</figcaption>
+</figure>
+</div>
+<!-- \*\*\ -->
+<!-- \*\* -->
+<div id="fig-TotGHGexcLULUCF" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-TotGHGexcLULUCF-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image56.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-TotGHGexcLULUCF-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.11: Total GHG emissions, exc. LULUCF
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="comparison-with-enerdatas-long-term-enerbase-scenario" class="level4">
+<h4 class="anchored" data-anchor-id="comparison-with-enerdatas-long-term-enerbase-scenario">Comparison with Enerdata’s long-term Enerbase scenario</h4>
+<p><em>It should be noted that Enerdata’s scenarios were formed before the Covid crisis.</em></p>
+<p>This comparison is based on different carbon tax scenarios (including the baseline scenario), target for 2030: 0 USD/tCO2, 20 USD/tCO2, 40 USD/tCO2, 60 USD/tCO2, 80 USD/tCO2, 100 USD/tCO2, and 120 USD/tCO2. These scenarios are computed using the average and the engineer models of CPAT in order to add another layer of comparison. Enerdata presents CO2 MACC, which is going to be used as an equivalent to the target carbon tax. There are 3 points of data: 2025, 2030 and 2035.</p>
+<p>We consider 5 indicators: Total CO2 emissions, Energy related CO2 emissions - Power sector - Industry - Buildings - Transportation, and GHG emissions, exc. LULUCF.</p>
+<p>Results show comparable results, with both models having similar slops. Enerdata’s outcomes are, however, higher and aligned with pre-covid results of CPAT, suggesting that the COVID-19 adjustment implemented in CPAT may explain the difference. In addition, it is worth mentioning that CPAT is calibrated on IEA’s data in the year 2019 to 2021, and IEA’s assumptions are less conservative than Enerdata when it comes to the share of coal power plant in the future.</p>
+<div id="fig-TotCO2allScena" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-TotCO2allScena-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image57.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-TotCO2allScena-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.12: Total CO2 emissions, all scenarios
+</figcaption>
+</figure>
+</div>
+<div id="fig-TotCO2_2030_0scen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-TotCO2_2030_0scen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image58.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-TotCO2_2030_0scen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.13: Total CO2 emissions, 0 USD/tCO2 in 2030 scenario
+</figcaption>
+</figure>
+</div>
+<div id="fig-TotCO2_2030_100scen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-TotCO2_2030_100scen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image59.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-TotCO2_2030_100scen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.14: Total CO2 emissions, 100 USD/tCO2 in 2030 scenario
+</figcaption>
+</figure>
+</div>
+<p>Overall, CPAT’s results are similar to Enerdata’s results. With a few exceptions, the figures below report a similar order of magnitude and comparable directions. In this comparison, the average power model of CPAT provides closer estimates to Enerdata’s scenarios.</p>
+<div id="fig-EnergyRelatedCO2Electricity" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-EnergyRelatedCO2Electricity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image60.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-EnergyRelatedCO2Electricity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.15: Energy related CO2 emissions - Electricity, all scenarios
+</figcaption>
+</figure>
+</div>
+<div id="fig-EnergyCO2Elect_0_scen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-EnergyCO2Elect_0_scen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image61.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-EnergyCO2Elect_0_scen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.16: Energy related CO2 emissions - Electricity, 0 USD/tCO2 in 2030 scenario
+</figcaption>
+</figure>
+</div>
+<div id="fig-EnergyCO2Elect_100_scen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-EnergyCO2Elect_100_scen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image62.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-EnergyCO2Elect_100_scen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.17: Energy related CO2 emissions - Electricity, 100 USD/tCO2 in 2030 scenario
+</figcaption>
+</figure>
+</div>
+<p>The figures below compare CPAT’s <strong>GHG emissions (exc. LULUCF)</strong> against Enerdata’s results. Similarly, outcomes are very close worldwide, although some discrepancies are observed in some regions.</p>
+<div id="fig-GHGexcLULUCF_all" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-GHGexcLULUCF_all-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image63.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-GHGexcLULUCF_all-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.18: GHG excl LULUCF emissions, all sectors
+</figcaption>
+</figure>
+</div>
+<div id="fig-GHGexcLULUCF_0USD" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-GHGexcLULUCF_0USD-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image64.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-GHGexcLULUCF_0USD-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.19: GHG excl LULUCF emissions, 0 USD/tCO2 in 2030 scenario
+</figcaption>
+</figure>
+</div>
+<div id="fig-GHGexcLULUCF_100USD" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-GHGexcLULUCF_100USD-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image65.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-GHGexcLULUCF_100USD-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.20: GHG excl LULUCF emissions, 100 USD/tCO2 in 2030 scenario
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="power-sector-comparison-vs.-epm" class="level4">
+<h4 class="anchored" data-anchor-id="power-sector-comparison-vs.-epm">Power sector comparison vs.&nbsp;EPM</h4>
+<p>The power sector validation is made using the World Bank’s EPM model. The World Bank’s Electricity Planning Model (EPM) is a long-term, multi-year, multi-zone capacity expansion and dispatch model. The objective of the model is to minimize the sum of fixed (including annualized capital costs) and variable generation costs (discounted for time) for all zones and all years considered, subject to:</p>
+<ul>
+<li>Demand equals the sum of generation and non-served energy</li>
+<li>Available capacity is existing capacity plus new capacity minus retired capacity</li>
+<li>Generation does not exceed the max and min output limits of the units</li>
+<li>Generation is constrained by ramping limits</li>
+<li>Spinning reserves are committed every hour to compensate forecasting errors</li>
+<li>renewable generation constrained by wind and solar hourly availability</li>
+<li>Excess energy can be stored in storage units to be released later or traded between the other zones</li>
+<li>Transmission network topology and transmission line thermal limits</li>
+</ul>
+<p>The model is an abstract representation of the real power systems with certain limitations. EPM is used mostly to perform least cost expansion plans as well as dispatch analyses.</p>
+<section id="objectives" class="level5">
+<h5 class="anchored" data-anchor-id="objectives">Objectives</h5>
+<p>The main objective of this analysis is to validate the accuracy of the CPAT results by comparing them with selected results from the EPM model, for different countries. The following outputs are compared:</p>
+<ul>
+<li><p>Electricity Demand</p></li>
+<li><p>Electricity Generation</p></li>
+<li><p>New Investments</p></li>
+</ul>
+</section>
+<section id="methodology-1" class="level5">
+<h5 class="anchored" data-anchor-id="methodology-1">Methodology</h5>
+<p>The EPM model presents several different scenarios per country. Each scenario is defined by a 2030 carbon budget, most of the time defined as a 40% emission reduction relative to the BAU scenario. However, while the carbon budget is an input for the EPM model, it is an output for CPAT. Therefore, we used a goal seek in order to define a 2030 target carbon price in CPAT, which brought us to $40 t/CO2. This is an only approximately equivalent comparison: exact matching was difficult.</p>
+<p><strong>We use the Engineer model of CPAT for the entire comparison.</strong></p>
+</section>
+<section id="caveats" class="level5">
+<h5 class="anchored" data-anchor-id="caveats">Caveats</h5>
+<p>Please note the following caveats on the approach followed:</p>
+<ul>
+<li>EPM has a constraint in emissions and look to 2040 (80% emission reduction relative to BAU on average), but we work with 2030. In other words, we use a proportional ratio to set the target goal seek.</li>
+</ul>
+<!-- end list -->
+<ul>
+<li><p>The fuel classification in CPAT does not exactly match the EPM ones. Therefore EPM “Fuel oil” will be considered as CPAT “Other oil products” (“Oil” in the legend), EPM “Onshore wind” and “Offshore wind” will be considered as CPAT “Wind”, and EPM “Geothermal” as CPAT “Other RE”. Storage is invested in CPAT but not reported so we do not compare it here.</p></li>
+<li><p>CPAT’s New Investments (MW) are considered spreaded in time, which explains their continuous aspect.</p></li>
+</ul>
+</section>
+<section id="comparison" class="level5">
+<h5 class="anchored" data-anchor-id="comparison">Comparison</h5>
+<p>The comparison in terms on types of fuels in the energy mix and the order of magnitude of the shares reflect similar results. It is worth noting that the EPM model shows a higher share of wind in the electricity generation for some countries (e.g.&nbsp;Vietnam).</p>
+<p>It is however more complicated to establish parallels in the case of developing countries, as EPM can suggest discontinuous generation/investments.</p>
+</section>
+<section id="graphs" class="level5">
+<h5 class="anchored" data-anchor-id="graphs">Graphs</h5>
+<p>The following pages show, for a number of mostly African countries available in the EPM dataset, comparisons for the larger countries between CPAT and EPM of:</p>
+<ol type="1">
+<li><p>Overall electricity demand.</p></li>
+<li><p>Electricity generation by generation type.</p></li>
+<li><p>New investment by fuel type.</p></li>
+</ol>
+<p>Comparison for a bigger set of countries, including smaller countries than previously, are available in the Appendix H (<a href="#sec-ApprendixH" class="quarto-xref"><span>Section 12.2</span></a>).</p>
+</section>
+<section id="electricity-demand-comparison" class="level5">
+<h5 class="anchored" data-anchor-id="electricity-demand-comparison">Electricity Demand Comparison</h5>
+<div id="fig-ElectricityDemand_i" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectricityDemand_i-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image66.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectricityDemand_i-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.21: Electricity demand in Egypt, Iraq,South Africa, Turkey, Ukraine, and Vietnam
+</figcaption>
+</figure>
+</div>
+<blockquote class="blockquote">
+<div id="fig-ElectricityDemand_ii" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectricityDemand_ii-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image67.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectricityDemand_ii-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.22: Electricity demand in Angola, Cote d’Ivoire, Ghana, Jordan, Morocco, Mozambique, Nigeria and Zambia
+</figcaption>
+</figure>
+</div>
+</blockquote>
+</section>
+<section id="electricity-generation-by-fuel-type" class="level5">
+<h5 class="anchored" data-anchor-id="electricity-generation-by-fuel-type">Electricity Generation By Fuel Type</h5>
+<div id="fig-ElecGen_i" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElecGen_i-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image68.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElecGen_i-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.23: Electricity Generation By Fuel Type in Egypt, Iraq, South Africa, Turkey, Vietnam
+</figcaption>
+</figure>
+</div>
+<div id="fig-ElecGen_ii" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElecGen_ii-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image69.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElecGen_ii-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.24: Electricity Generation By Fuel Type in Ghana, Jordan, Morocco, Mozambique, Nigeria, Ukraine, Zambia
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="new-investments-by-fuel-type" class="level5">
+<h5 class="anchored" data-anchor-id="new-investments-by-fuel-type">New Investments By Fuel Type</h5>
+<div id="fig-NewInv_i" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-NewInv_i-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image70.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NewInv_i-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.25: New Investments By Fuel Type Egypt, South Africa, Turkey and Vietnam
+</figcaption>
+</figure>
+</div>
+<div id="fig-NewInv_ii" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-NewInv_ii-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image71.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NewInv_ii-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.26: New Investments By Fuel Type in Iraq, Morocco, Mozambique, and Ukraine
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+</section>
+<section id="ex-post-studies" class="level3" data-number="12.1.4">
+<h3 data-number="12.1.4" class="anchored" data-anchor-id="ex-post-studies"><span class="header-section-number">12.1.4</span> Ex-post studies</h3>
+<section id="how-effective-is-the-carbon-pricing-really-a-literature-review" class="level4">
+<h4 class="anchored" data-anchor-id="how-effective-is-the-carbon-pricing-really-a-literature-review">How effective is the carbon pricing, really? A literature review</h4>
+<p>Despite voluminous literature on the carbon tax, few empirical works have investigated the effectiveness of a carbon tax and ETS in reducing emissions. <a href="#fig-CPlitReview" class="quarto-xref">Figure&nbsp;<span>12.27</span></a> provides a first attempt to compare the estimates according to three different methods employed in the literature, that is counterfactual scenario and the estimation of semi-elasticity. It is worth noting that this comparison might be imperfect as under a counterfactual scenario some estimates have been annualized based on the policy implementation window, similarly to <span class="citation" data-cites="Green_2021">Green (<a href="references.html#ref-Green_2021" role="doc-biblioref">2021</a>)</span>. Moreover, <a href="#fig-CPlitReview" class="quarto-xref">Figure&nbsp;<span>12.27</span></a> reports both short- and long-term estimates.</p>
+<p>Two main key findings stand out from ex-post quantitative assessments of carbon pricing policies since 1990.</p>
+<p>First, experience with carbon pricing and hence the empirical evidence is primarily from developed and emerging economies. In particular, studies assessing the effectiveness of a carbon tax focus on OECD countries or Northern European countries, which implemented a carbon tax earlier and for which time series data are available. Only few recent studies evaluate ex-post estimates of the effects of carbon tax on CO2 emissions across the world. At the national level, particular emphasis is placed on British Columbia, Sweden and the United-Kingdom. With respect to the assessment of the ETS, the focus is, not surprisingly, on the EU, China, Germany and the United States.</p>
+<p>Second, the estimates for overall emission reductions from carbon pricing are minimal to modest, falling in the range of 0 – 2 percent per annum, with significant variations across sectors, but also across countries (<span class="citation" data-cites="Green_2021">Green (<a href="references.html#ref-Green_2021" role="doc-biblioref">2021</a>)</span>).</p>
+<p>Nonetheless, several caveats have to be factored in before drawing conclusion:</p>
+<ul>
+<li><p><strong>Carbon prices so far have had low coverage, low prices, or both</strong>. The sample size as well as the time horizon might still be too restricted to accurately examine the effect of a carbon pricing instrument. In this respect, empirical results acknowledge that the effects of taxes on emission reductions largely depend on the comprehensiveness of the instrument design and the level of the carbon tax (see <span class="citation" data-cites="Metcalf2019">Metcalf (<a href="references.html#ref-Metcalf2019" role="doc-biblioref">2019</a>)</span>).</p></li>
+<li><p><strong>The carbon price appears to have a non-linear effect</strong>, indicating that its effect becomes stronger above a certain threshold (<span class="citation" data-cites="aydin2018reducing">Aydin and Esen (<a href="references.html#ref-aydin2018reducing" role="doc-biblioref">2018</a>)</span>). For instance, emissions reductions attributable to the EU ETS during the second phase (2008-2012) are greater than during the first stage (2005-2007). In the first phase, allowances were freely allocated. In the second phase, the cap was tightened and prices higher.</p></li>
+<li><p><strong>Control variables introduced in empirical studies may poorly capture the effect of the instrument alone</strong>. At the same time, isolating the effect of the carbon pricing instrument from other policies - which are not always considered as environmental policy measures - may lead to insignificant results. However, evaluating a carbon pricing instrument in conjunction with other instruments can lead to effectiveness (see, for example, <span class="citation" data-cites="Shmelev2018">Shmelev and Speck (<a href="references.html#ref-Shmelev2018" role="doc-biblioref">2018</a>)</span>, who find that a carbon tax is effective when evaluated with a set of policies).</p></li>
+<li><p><strong>The effects of rational ignorance may kick in and eliminate any impact</strong>. Given the transaction costs of investing in low-carbon technologies, agents may not be responsive to a price signal set below a certain threshold.</p></li>
+<li><p><strong>When it comes to the ETS, generalized free allocation can mitigate incentives</strong> (e.g., through the creation of resource rents and barriers to entry). In addition, as more and more emissions are covered by ETSs (such as in China or in the EU) uncertainty on future prices may blunt the responsiveness of agents.</p></li>
+</ul>
+<div id="fig-CPlitReview" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-CPlitReview-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image72.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-CPlitReview-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.27: Effects of carbon pricing instruments on average annual emission reductions: A literature review
+</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑40: Effects of carbon pricing instruments on average annual emission reductions: A literature review. -->
+<p>Study estimates are adjusted to derive annual emission reduction effects of the carbon tax and the ETS to make estimates comparable. ST = Short-Term semi-elasticity; LT = Long-term semi-elasticity; CA-BC = British Columbia (Canada). The numbers correspond to the following studies:</p>
+<ol type="1">
+<li>Rivers, N., &amp; Schaufele, B. (2015). Salience of carbon taxes in the gasoline market. Journal of Environmental Economics and Management, 74, 23–36. https://doi.org/10.1016/j.jeem.2015.07.002</li>
+<li>Pretis, F. (2020). Does a carbon tax reduce CO2 emissions? Evidence from British Columbia. https://ssrn.com/abstract=3329512</li>
+<li>Metcalf, G. E. (2019). On the Economics of a Carbon Tax for the United States.</li>
+<li>Best, R., Burke, P. J., &amp; Jotzo, F. (2020). Carbon Pricing Efficacy: Cross-Country Evidence. Environmental and Resource Economics, 77(1), 69–94. https://doi.org/10.1007/s10640-020-00436-x</li>
+<li>Kohlscheen, E., &amp; Moessner, R. (2021). Effects of Carbon Pricing and Other Climate Policies on CO2 Emissions. October.</li>
+<li>Sen, S., &amp; Vollebergh, H. (2018). The effectiveness of taxing the carbon content of energy consumption. Journal of Environmental Economics and Management, 92, 74–99. https://doi.org/10.1016/j.jeem.2018.08.017</li>
+<li>Hájek, M., Zimmermannová, J., Helman, K., &amp; Rozenský, L. (2019). Analysis of carbon tax efficiency in energy industries of selected EU countries. Energy Policy, 134. https://doi.org/10.1016/j.enpol.2019.110955</li>
+<li>Rafaty, R., Dolphin, G., &amp; Pretis, F. (2020). Carbon Pricing and the Elasticity of CO2 Emissions. Institute for New Economic Thinking Working Paper Series, 1–84. https://doi.org/10.36687/inetwp140</li>
+<li>Andersen, M. S. (2010). Surveys and Perspectives Integrating Environment and Society Europe’s experience with carbon-energy taxation. 10, 11. Lin, B., &amp; Li, X. (2011). The effect of carbon tax on per capita CO2 emissions. Energy Policy, 39(9), 5137–5146. https://doi.org/10.1016/j.enpol.2011.05.050</li>
+<li>Dussaux, D. (2020). The joint effects of energy prices and carbon taxes on environmental and economic performance: Evidence from the French manufacturing sector. OECD Environment Working Papers, N° 154, Éditions OCDE. https://doi.org/10.1787/b84b1b7d-en</li>
+<li>Shmelev, S. E., &amp; Speck, S. U. (2018). Green fiscal reform in Sweden: Econometric assessment of the carbon and energy taxation scheme. In Renewable and Sustainable Energy Reviews (Vol. 90, pp.&nbsp;969–981). Elsevier Ltd.&nbsp;https://doi.org/10.1016/j.rser.2018.03.032</li>
+<li>Andersson, J. J. (2019). Carbon taxes and Co2 emissions: Sweden as a case study. American Economic Journal: Economic Policy, 11(4), 1–30. https://doi.org/10.1257/pol.20170144</li>
+<li>Leroutier, M. (2019). Carbon Pricing and Power Sector Decarbonisation: Evidence from the UK. www.faere.fr</li>
+<li>Abrell, J., Kosch, M., &amp; Rausch, S. (2019). How Effective Was the UK Carbon Tax?-A Machine Learning Approach to Policy Evaluation. https://ssrn.com/abstract=3373705;</li>
+<li>Bretschger, L., Grieg, E., Zurich, E. (2020). CER-ETH-Center of Economic Research at ETH Zurich Exiting the fossil world: The effects of fuel taxation in the UK Exiting the fossil world: The effects of fuel taxation in the UK. 18, 19, 20, 21. Fernando S 2019 The environmental effectiveness of carbon taxes: a case study of the nordic experience The 1st Int. Research Conf. on Carbon Pricing (New Delhi, India: World Bank) 349–68</li>
+<li>Elgie, S., &amp; McClay, J. (2013). Policy Commentary/Commentaire BC’s carbon tax shift is working well after four years (attention Ottawa). Canadian Public Policy, 39(Supplement 2), S1-S10.</li>
+<li>Anderson, B., &amp; Di Maria, C. (2011). Abatement and Allocation in the Pilot Phase of the EU ETS. Environmental and Resource Economics, 48(1), 83-103.</li>
+<li>Arimura, T. H., &amp; Abe, T. (2021). The impact of the Tokyo emissions trading scheme on office buildings: what factor contributed to the emission reduction?. Environmental Economics and Policy Studies, 23(3), 517-533.</li>
+<li>Bel, G., &amp; Joseph, S. (2015). Emission abatement: Untangling the impacts of the EU ETS and the economic crisis. Energy Economics, 49, 531–539. doi: 10.1016/j.eneco.2015.03.014</li>
+<li>Bayer, P., &amp; Aklin, M. (2020). The European Union emissions trading system reduced CO2 emissions despite low prices. Proceedings of the National Academy of Sciences, 117(16), 8804-8812.</li>
+<li>Dechezlêpretre A, Nachtigall D and Venmans F 2018 The Joint Impact of the EU-ETS on Carbon Emissions and Economic Performance (ECO/WKP(2018)63). OECD</li>
+<li>Egenhofer C, Georgiev A, Alessi M and Fujiwara N 2011 The EU emissions trading system and climate policy towards 2050: real incentives to reduce emissions and drive innovation?’</li>
+<li>Ellerman, A. D., &amp; Buchner, B. K. (2008). Over-allocation or abatement? A preliminary analysis of the EU ETS based on the 2005–06 emissions data. Environmental and Resource Economics, 41(2), 267-287.</li>
+<li>Gloaguen, O., &amp; Alberola, E. (2013). Assessing the factors behind CO 2 emissions changes over the phases 1 and 2 of the EU ETS: an econometric analysis. CDC Climat Research-Working Paper No.&nbsp;2013-15 (No.&nbsp;INIS-FR–14-0304). CDC Climat.</li>
+<li>Jaraite-Kažukauske, J., &amp; Di Maria, C. (2016). Did the EU ETS make a difference? An empirical assessment using Lithuanian firm-level data. The Energy Journal, 37(1).</li>
+<li>Murray, B. C., &amp; Maniloff, P. T. (2015). Why have greenhouse emissions in RGGI states declined? An econometric attribution to economic, energy market, and policy factors. Energy Economics, 51, 581-589.</li>
+<li>Petrick, S., &amp; Wagner, U. J. (2014). The impact of carbon trading on industry: Evidence from German manufacturing firms. Available at SSRN 2389800.</li>
+<li>Wagner, U. J., Muûls, M., Martin, R., &amp; Colmer, J. (2014, June). The causal effects of the European Union Emissions Trading Scheme: evidence from French manufacturing plants. In Fifth World Congress of Environmental and Resources Economists, Instanbul, Turkey.</li>
+<li>Wakabayashi, M., &amp; Kimura, O. (2018). The impact of the Tokyo Metropolitan Emissions Trading Scheme on reducing greenhouse gas emissions: findings from a facility-based study. Climate Policy, 18(8), 1028-1043.</li>
+<li>Wen, H. X., Chen, Z. R., &amp; Nie, P. Y. (2021). Environmental and economic performance of China’s ETS pilots: New evidence from an expanded synthetic control method. Energy Reports, 7, 2999-3010.</li>
+<li>Cui, J., Chunhua, W., Junjie, Z. Yang, Z. (2021). The effectiveness of China’s regional carbon market pilots in reducing firm emissions. Proceedings of the National Academy of Sciences, Vol. 118 | No.&nbsp;52.</li>
+<li>Cao, J., Ho, M. S., Ma, R., &amp; Teng, F. (2021). When carbon emission trading meets a regulated industry: Evidence from the electricity sector of China. Journal of Public Economics, 200, 104470.</li>
+<li>Green, J. F. (2021). Does carbon pricing reduce emissions? A review of ex-post analyses. Environmental Research Letters, 16(4). https://doi.org/10.1088/1748-9326/abdae9</li>
+<li>Metcalf, G. E. (2021). Carbon Taxes in Theory and Practice, Annual Review of Resource Economics 2021 13:1, 245-265</li>
+</ol>
+</section>
+<section id="how-does-cpat-compare-to-the-literature" class="level4">
+<h4 class="anchored" data-anchor-id="how-does-cpat-compare-to-the-literature">How does CPAT compare to the literature?</h4>
+<p>In order to compare CPAT’s semi-elasticity of CO2 emissions against the literature, the following settings are used:</p>
+<ul>
+<li><p>Due to low carbon prices, we employ a low step function, that is <strong>$10 per ton of CO2</strong>. Such a step function is comparable to studies estimating semi-elasticities.</p></li>
+<li><p>The model is run for all countries for which data are available and factors in the total CO2 emissions of <strong>171 countries</strong>.</p></li>
+<li><p>As CPAT is forward-looking, it covers the period <strong>2019-2035</strong>.</p></li>
+<li><p>As most of studies analyzed their results against a counterfactual scenario, CO2 emission changes in CPAT are compared to the baseline scenario. The estimation of the short- and long- term semi-elasticities is calculated as follows:</p></li>
+</ul>
+<!-- end list -->
+<ul>
+<li>The total CO2 emissions in ton/CO2 are retrieved from CPAT under the baseline and policy scenarios over the period 2019-2035.</li>
+<li>Annual changes are thus computed between the baseline and the policy scenarios.</li>
+<li><strong>Short-term semi-elasticities</strong> are arbitrarily calculated as an average of the annual changes over the period 2019-2023.</li>
+<li><strong>Long-term semi-elasticities</strong> are estimated as an average of the annual changes over the entire period (i.e.&nbsp;from 2019 to 2035).</li>
+</ul>
+<!-- end list -->
+<ol start="5" type="1">
+<li>Finally, CPAT holds the advantage to compare C02 emission changes <strong>across sectors (i.e.&nbsp;industry, power, residential and transport)</strong>.</li>
+</ol>
+<p>The table below (<a href="#tbl-stltelast" class="quarto-xref">Table&nbsp;<span>12.1</span></a>) presents the results. Long-term semi-elasticities are greater than short-term ones, indicating that changes that are not possible in a short period of time are more realistic over a longer time period. When looking into the range of CPAT’s estimates across all sectors, results are comparable with those of the literature (see <a href="#fig-CPlitReview" class="quarto-xref">Figure&nbsp;<span>12.27</span></a> above). At the sector level, the power sector records the highest decrease on the long run, which is consistent with <span class="citation" data-cites="Rafatya2020">Rafatya, Dolphin, and Pretis (<a href="references.html#ref-Rafatya2020" role="doc-biblioref">2020</a>)</span> <a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>.</p>
+<div id="tbl-stltelast" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-stltelast-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12.1: Short- and long-term semi-elasticities of CO2 emission in CPAT
+</figcaption>
+<div aria-describedby="tbl-stltelast-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 40%">
+<col style="width: 39%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><blockquote class="blockquote">
+<p><strong>Sector</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Short-term semi-elasticities</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Long-term semi-elasticities</strong></p>
+</blockquote></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>All sectors</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-2.4%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-6.2%</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>Industry</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-2.7%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-6.2%</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Power sector</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-2.3%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-8.4%</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>Residential</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-2.2%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-4.9%</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Transport</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-0.9%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-2.0%</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-RefExPostStudies" class="level4">
+<h4 class="anchored" data-anchor-id="sec-RefExPostStudies">References</h4>
+<p>1. Rivers, N., &amp; Schaufele, B. (2015). Salience of carbon taxes in the gasoline market. Journal of Environmental Economics and Management, 74, 23–36. <a href="https://doi.org/10.1016/j.jeem.2015.07.002" class="uri">https://doi.org/10.1016/j.jeem.2015.07.002</a></p>
+<p>2. Metcalf, G. E. (2019). On the Economics of a Carbon Tax for the United States.</p>
+<p>3. Best, R., Burke, P. J., &amp; Jotzo, F. (2020). Carbon Pricing Efficacy: Cross-Country Evidence. Environmental and Resource Economics, 77(1), 69–94. <a href="https://doi.org/10.1007/s10640-020-00436-x" class="uri">https://doi.org/10.1007/s10640-020-00436-x</a></p>
+<p>4. Kohlscheen, E., &amp; Moessner, R. (2021). Effects of Carbon Pricing and Other Climate Policies on CO2 Emissions. October.</p>
+<p>5. Hájek, M., Zimmermannová, J., Helman, K., &amp; Rozenský, L. (2019). Analysis of carbon tax efficiency in energy industries of selected EU countries. Energy Policy, 134. <a href="https://doi.org/10.1016/j.enpol.2019.110955" class="uri">https://doi.org/10.1016/j.enpol.2019.110955</a></p>
+<p>5a. Hájek, M., Zimmermannová, J., &amp; Helman, K. (2021). Environmental efficiency of economic instruments in transport in EU countries. Transportation Research Part D: Transport and Environment, Volume 100, November 2021, 103054.</p>
+<p>6. Rafaty, R., Dolphin, G., &amp; Pretis, F. (2020). Carbon Pricing and the Elasticity of CO2 Emissions. Institute for New Economic Thinking Working Paper Series, 1–84. <a href="https://doi.org/10.36687/inetwp140" class="uri">https://doi.org/10.36687/inetwp140</a></p>
+<p>7. Lin, B., &amp; Li, X. (2011). The effect of carbon tax on per capita CO2 emissions. Energy Policy, 39(9), 5137–5146. <a href="https://doi.org/10.1016/j.enpol.2011.05.050" class="uri">https://doi.org/10.1016/j.enpol.2011.05.050</a></p>
+<p>8. Dussaux, D. (2020). The joint effects of energy prices and carbon taxes on environmental and economic performance: Evidence from the French manufacturing sector. OECD Environment Working Papers, N° 154, Éditions OCDE. <a href="https://doi.org/10.1787/b84b1b7d-en" class="uri">https://doi.org/10.1787/b84b1b7d-en</a></p>
+<p>9. Shmelev, S. E., &amp; Speck, S. U. (2018). Green fiscal reform in Sweden: Econometric assessment of the carbon and energy taxation scheme. In Renewable and Sustainable Energy Reviews (Vol. 90, pp.&nbsp;969–981). Elsevier Ltd.&nbsp;<a href="https://doi.org/10.1016/j.rser.2018.03.032" class="uri">https://doi.org/10.1016/j.rser.2018.03.032</a></p>
+<p>10. Andersen, M. S. (2010). Surveys and Perspectives Integrating Environment and Society Europe’s experience with carbon-energy taxation.</p>
+<p>11. Abrell, J., Kosch, M., &amp; Rausch, S. (2019). How Effective Was the UK Carbon Tax?-A Machine Learning Approach to Policy Evaluation. <a href="https://ssrn.com/abstract=3373705" class="uri">https://ssrn.com/abstract=3373705</a></p>
+<p>12. Elgie, S., &amp; McClay, J. (2013). Policy Commentary/Commentaire BC’s carbon tax shift is working well after four years (attention Ottawa). Canadian Public Policy, 39(Supplement 2), S1-S10.</p>
+<p>13. Weigt, Hannes; Delarue, Erik; Ellerman, Denny</p>
+<p>14. Anderson, B., &amp; Di Maria, C. (2011). Abatement and Allocation in the Pilot Phase of the EU ETS. Environmental and Resource Economics, 48(1), 83-103.</p>
+<p>15. Weigt, H, Delarue, E., &amp; Ellerman, D. (2012). CO2 Abatement from Renewable Energy Injections in the German Electricity Sector: Does a CO2 Price Help?. MIT CEEPR, CEEPR Working Papers; 2012-003.</p>
+<p>16. Arimura, T. H., &amp; Abe, T. (2021). The impact of the Tokyo emissions trading scheme on office buildings: what factor contributed to the emission reduction?. Environmental Economics and Policy Studies, 23(3), 517-533.</p>
+<p>17. Sadayuki, T., &amp; Arimura, T. H. (2021). Do regional emission trading schemes lead to carbon leakage within firms? Evidence from Japan. Energy Economics, 104, 105664.</p>
+<p>18. Bel, G., &amp; Joseph, S. (2015). Emission abatement: Untangling the impacts of the EU ETS and the economic crisis. Energy Economics, 49, 531–539. doi: 10.1016/j.eneco.2015.03.014</p>
+<p>19. Bayer, P., &amp; Aklin, M. (2020). The European Union emissions trading system reduced CO2 emissions despite low prices. Proceedings of the National Academy of Sciences, 117(16), 8804-8812.</p>
+<p>20. Dechezlêpretre A, Nachtigall D and Venmans F 2018 The Joint Impact of the EU-ETS on Carbon Emissions and Economic Performance (ECO/WKP(2018)63). OECD.</p>
+<p>21. Egenhofer C, Georgiev A, Alessi M and Fujiwara N 2011 The EU emissions trading system and climate policy towards 2050: real incentives to reduce emissions and drive innovation?’</p>
+<p>22. Ellerman, A. D., &amp; Buchner, B. K. (2008). Over-allocation or abatement? A preliminary analysis of the EU ETS based on the 2005–06 emissions data. Environmental and Resource Economics, 41(2), 267-287.</p>
+<p>23. Gloaguen, O., &amp; Alberola, E. (2013). Assessing the factors behind CO 2 emissions changes over the phases 1 and 2 of the EU ETS: an econometric analysis. CDC Climat Research-Working Paper No.&nbsp;2013-15 (No.&nbsp;INIS-FR–14-0304). CDC Climat.</p>
+<p>24. Jaraite-Kažukauske, J., &amp; Di Maria, C. (2016). Did the EU ETS make a difference? An empirical assessment using Lithuanian firm-level data. The Energy Journal, 37(1).</p>
+<p>25. Murray, B. C., &amp; Maniloff, P. T. (2015). Why have greenhouse emissions in RGGI states declined? An econometric attribution to economic, energy market, and policy factors. Energy Economics, 51, 581-589.</p>
+<p>26. Wagner, U. J., Muûls, M., Martin, R., &amp; Colmer, J. (2014, June). The causal effects of the European Union Emissions Trading Scheme: evidence from French manufacturing plants. In Fifth World Congress of Environmental and Resources Economists, Instanbul, Turkey.</p>
+<p>27. Wakabayashi, M., &amp; Kimura, O. (2018). The impact of the Tokyo Metropolitan Emissions Trading Scheme on reducing greenhouse gas emissions: findings from a facility-based study. Climate Policy, 18(8), 1028-1043.</p>
+<p>28. Wen, H. X., Chen, Z. R., &amp; Nie, P. Y. (2021). Environmental and economic performance of China’s ETS pilots: New evidence from an expanded synthetic control method. Energy Reports, 7, 2999-3010.</p>
+<p>29. Cui, J., Chunhua, W., Junjie, Z. Yang, Z. (2021). The effectiveness of China’s regional carbon market pilots in reducing firm emissions. Proceedings of the National Academy of Sciences, Vol. 118 | No.&nbsp;52.</p>
+<p>30. Cao, J., Ho, M. S., Ma, R., &amp; Teng, F. (2021). When carbon emission trading meets a regulated industry: Evidence from the electricity sector of China. Journal of Public Economics, 200, 104470.</p>
+<p>31. Germeshausen, R. (2020). The European Union Emissions Trading Scheme and Fuel Efficiency of Fossil Fuel Power Plants in Germany. Journal of the Association of Environmental and Resource Economists Volume 7, Number 4.</p>
+<p>32. Xiang, D., &amp; Lawley, C. (2019). The impact of British Columbia’s carbon tax on residential natural gas consumption. Energy Economics, 80, 206-218.</p>
+<p>33. Huang, Ling, and Yishu Zhou. 2019. Carbon prices and Fuel switching: A Quasi-experiment in Electricity markets. Environmental and Resource Economics 74: 53-98.</p>
+<p>34. Sen, S., &amp; Vollebergh, H. (2018). The effectiveness of taxing the carbon content of energy consumption. Journal of Environmental Economics and Management, 92, 74–99. <a href="https://doi.org/10.1016/j.jeem.2018.08.017" class="uri">https://doi.org/10.1016/j.jeem.2018.08.017</a></p>
+<p>35. Green, J. F. (2021). Does carbon pricing reduce emissions? A review of ex-post analyses. Environmental Research Letters, forthcoming.</p>
+</section>
+</section>
+<section id="hindcasting" class="level3" data-number="12.1.5">
+<h3 data-number="12.1.5" class="anchored" data-anchor-id="hindcasting"><span class="header-section-number">12.1.5</span> Hindcasting</h3>
+<section id="objectives-1" class="level4">
+<h4 class="anchored" data-anchor-id="objectives-1">Objectives</h4>
+<p>The hindcasting exercise aims at testing CPAT’s forecasts against observed data. It searches to evaluate the performance of the used assumptions when trying to reproduce historical information. In short, the process assumes an historical point in time as its base year, and projects all relevant variables. Key indicators are selected and their projections are compared to real/observed data.</p>
+</section>
+<section id="methodology-2" class="level4">
+<h4 class="anchored" data-anchor-id="methodology-2">Methodology</h4>
+<p>The current results were obtained using a hindcastable version of CPAT (CPAT 1.0pre_043) with the help of the Multiscenario tool (MT v219). This is an out-of-sample forecasting exercise that simulates data from the year 2000 onward. The analysis uses CPAT methods to forecasts domestic prices, energy consumption and resulting emissions. Observed international prices for the forecasted period were fed as inputs to the simulation.</p>
+<p>At the first stage, the focus is set on the forecasts of emissions; in particular, on GHG emissions (excl. LULUCF) and on energy-related CO2 emissions. The scenarios are run using six countries as test samples:</p>
+<ul>
+<li>Australia (AUS)</li>
+<li>Brazil (BRA)</li>
+<li>China (CHN)</li>
+<li>South Africa (ZAF)</li>
+<li>United Kingdom (GBR)</li>
+<li>United States (USA)</li>
+</ul>
+<p><strong>No Policy interventions were modeled</strong>, so the results correspond to the ‘Baseline’ output of the model.</p>
+<p>The hindcasting exercise relies on an adapted version of CPAT and the MT files, where the first year of calculations is set to an historical point in time. All relevant data tables (e.g.&nbsp;energy consumption and domestic energy prices) are provided for that same base year. The exercise focuses on testing emissions projections, and hence not all features of CPAT are used.</p>
+<p>The analysis covers annual data from 2000 to 2017, and assumes that consumption of a fuel in a given sector is a function of sector-specific fuel prices and overall level of economic activity, as measure by the GDP. Default settings and no-policy interventions are used for simulations.</p>
+<p>The exercise consists of projecting key modeled variables and comparing those simulations with observed information. The checks are done on a country level basis, with a subset of those being presented here as a sample of results. Results are presented by means of figures, and tables of key statistics, namely the Root Mean Square error (RMSE) and its normalized version.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+</section>
+<section id="comparing-projected-emissions-across-selected-countries" class="level4">
+<h4 class="anchored" data-anchor-id="comparing-projected-emissions-across-selected-countries">Comparing projected emissions across selected countries</h4>
+<p>For the selection of countries, CPAT has been able to capture the global trend in emissions. However, there are periods where the volatility of projections is larger than that of observed data, and where local trends, and in particular levels, are not properly captured. For a fixed set of elasticities, this gaps with respect to observed historical information can result from projected prices showing higher volatility than observed ones. This is explored in a subsequent stage.</p>
+<section id="ghg-excl.-lulucf" class="level5">
+<h5 class="anchored" data-anchor-id="ghg-excl.-lulucf">GHG (excl. LULUCF)</h5>
+<p>CPAT shows a good performance on projecting the trend of emissions in most tested countries. A deeper look at the vertical axis’ scale of each plot will show periods of increasing gaps between projected and observed emissions. For a given set of price elasticities of demand, this could be explained by an inverse gap in projected versus observed domestic prices.</p>
+<div id="fig-GHGExclLULUCF" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-GHGExclLULUCF-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image73.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-GHGExclLULUCF-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.28: Total GHG (mt.CO2e) excluding LULUCF
+</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑41: Total GHG (mt.CO2e) excluding LULUCF -->
+<!-- Table 3‑10 RMSE and Normalized RMSE . Total GHG Excluding LULUCF. Selected Countries -->
+<div id="tbl-RMSEandNRMSE" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-RMSEandNRMSE-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12.2: RMSE and Normalized RMSE, selected Countries
+</figcaption>
+<div aria-describedby="tbl-RMSEandNRMSE-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 40%">
+<col style="width: 23%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><blockquote class="blockquote">
+<p><strong>Country</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>RMSE</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Normalized RMSE</strong></p>
+</blockquote></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Australia</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>25.9641</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.0505</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>Brazil</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>278.5110</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.2551</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>China</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>9021.2421</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.9151</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>United Kingdom</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>207.1026</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.3285</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>United States of America</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>672.3218</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.0966</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>South Africa</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>73.7134</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.1383</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="co2-energy-related" class="level5">
+<h5 class="anchored" data-anchor-id="co2-energy-related">CO2 (energy-related)</h5>
+<p>The previous conclusions extends to the CO2 energy-related emissions. This data, however, should be considered with care as the observed emissions series exclude some years and a linear trend has been assumed to interpolate data for these periods (see for instance, 2007-2014).</p>
+<div id="fig-TotEnCO2em" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-TotEnCO2em-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image74.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-TotEnCO2em-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.29: Total energy-related CO2 emissions (mt.CO2e)
+</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑42: Total energy-related CO2 emissions (mt.CO2e) -->
+<!-- Table 3‑11 RMSE and Normalized RMSE. Total energy-related CO2 emissions. Selected Countries -->
+<div id="tbl-RMSEandNRMSE2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-RMSEandNRMSE2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12.3: RMSE and Normalized RMSE, selected Countries
+</figcaption>
+<div aria-describedby="tbl-RMSEandNRMSE2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 40%">
+<col style="width: 23%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><blockquote class="blockquote">
+<p><strong>Country</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>RMSE</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Normalized RMSE</strong></p>
+</blockquote></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Australia</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>35.8338</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.1011</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>Brazil</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>127.3467</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.3635</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>China</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>8687.0478</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1.3373</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>United Kingdom</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>155.2571</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.3231</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>United States of America</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>637.0707</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.1179</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>South Africa</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>85.9752</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.2142</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="a-potential-source-of-discrepancies-in-model-price-forecasts" class="level4">
+<h4 class="anchored" data-anchor-id="a-potential-source-of-discrepancies-in-model-price-forecasts">A potential source of discrepancies: In-model price forecasts</h4>
+<p>CPAT is an elasticity-based model where Emissions depend on fossil fuel consumptions, which in turn depend on fuel prices. It follows that, given the negative price elasticity of demand, an over-estimation (under-estimation) of prices with respect to the ones observed in reality, may lead to an under-estimation (over-estimation) of energy consumption, and hence emissions. The case of China, is a clear example of this. Projected prices are below observed historical ones. Since elasticities were computed based on historical prices, this results in higher hindcasted emissions than observed.</p>
+<p>It should be noted, however, that the case of the UK escapes this explanation. The hindcasting tool projects lower emissions despite the lower modeled domestic prices. This gap in projected emissions would be amplified if considering in the model the policies that the UK implemented in the mid 2010s. These discrepancies remain for further analysis.</p>
+<p>The tracking of historical information by the simulations may also be improved when setting short and long-term elasticities to model the energy consumption behavior. The current exercise only considers the former, and leaves the latter for further research.</p>
+<p>As an additional remark, by construction, CPAT domestic prices for fossil fuels track international market prices for these fuels, and are adjusted with the help of an historical factor. The factor helps tame the volatility. However, for some countries, domestic observed prices remain smoother than projected ones. This may follow as well from policies like existing price regulations, not modeled in the current runs, and also left for further research.</p>
+<section id="coal-prices-historical-vs-cpat" class="level5">
+<h5 class="anchored" data-anchor-id="coal-prices-historical-vs-cpat">Coal prices (historical vs CPAT)</h5>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="met/03/media/image75.png" class="img-fluid figure-img"></p>
+<figcaption>Domestic retail prices of coal used in the power sector</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑43: Domestic retail prices of coal used in the power sector -->
+<!-- Table 3‑12 RMSE and Normalized RMSE. Domestic retail prices of coal used in power. Selected Countries. -->
+<table class="caption-top table">
+<caption>RMSE and Normalized RMSE, selected Countries.</caption>
+<colgroup>
+<col style="width: 40%">
+<col style="width: 23%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><blockquote class="blockquote">
+<p><strong>Country</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>RMSE</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Normalized RMSE</strong></p>
+</blockquote></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Australia</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>35.8338</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.1011</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>Brazil</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>127.3467</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.3635</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>China</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>8687.0478</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1.3373</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>United Kingdom</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>155.2571</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.3231</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>United States of America</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>637.0707</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.1179</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>South Africa</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>85.9752</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0.2142</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="coal-prices-projected-historical-domestic-and-international" class="level5">
+<h5 class="anchored" data-anchor-id="coal-prices-projected-historical-domestic-and-international">Coal prices (projected, historical domestic and international)</h5>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="met/03/media/image76.png" class="img-fluid figure-img"></p>
+<figcaption>Historical retail prices of coal (domestic and international)</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑44: Historical retail prices of coal (domestic and international) -->
+</section>
+<section id="all-countries" class="level5">
+<h5 class="anchored" data-anchor-id="all-countries">All countries</h5>
+<p>When considering the coal prices used for the power sector in all countries, it can be seen that CPAT forecasts are, on average, above observed prices. The set of figures below, shows this through the distribution of the relative difference (Projections/Observed), and its concentration under the value of “1”.</p>
+<p>A subset of years is taken as a reference, but the behavior is consistent for all years. This reinforces the idea that a second set of price elasticities of demand based on price projections may be needed.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="met/03/media/image77.png" class="img-fluid figure-img"></p>
+<figcaption>Coal prices, relative differences: CPAT projection/Observed domestic prices</figcaption>
+</figure>
+</div>
+<!-- Figure 3‑45: Coal prices, relative differences: $CPAT projection$ / $Observed domestic prices$ -->
+</section>
+</section>
+<section id="conclusions-and-additional-analysis-needed" class="level4">
+<h4 class="anchored" data-anchor-id="conclusions-and-additional-analysis-needed">Conclusions and additional analysis needed</h4>
+<p>The hindcasting exercise was focused on projecting emissions (GHG and energy-related CO2). It consists of a partial hindcasting, as the international prices used as inputs correspond to the outturn of prices (observed), instead of projections of prices dating from before the base year selected. It can, hence, serve to better study how the forecasting of domestic prices takes place once the true values of some inputs are known.</p>
+<p>For the countries analyzed, CPAT generally shows a good performance capturing the historical trends of the respective variables. In most cases, however, the volatility of observed data is not replicated with CPAT projections. Moreover, depending on the country, CPAT’s projections appear to be persistently under (over) estimating values with respect to historical ones. While this may result from the implementation of policies that were not modeled in the exercise, it can also result from discrepancies in price forecasting, and may be subject to additional country-specific adjustments.</p>
+</section>
+</section>
+<section id="parameter-sensitivity-analysis" class="level3" data-number="12.1.6">
+<h3 data-number="12.1.6" class="anchored" data-anchor-id="parameter-sensitivity-analysis"><span class="header-section-number">12.1.6</span> Parameter Sensitivity Analysis</h3>
+<section id="objectives-2" class="level4">
+<h4 class="anchored" data-anchor-id="objectives-2">Objectives</h4>
+<p>The parameter sensitivity analysis explores the sensitivity of a set of selected parameters with regard to:</p>
+<ul>
+<li>The power sector assumptions;</li>
+<li>Macroeconomic adjustments;</li>
+<li>Elasticity adjustments; and</li>
+<li>Price source adjustments.</li>
+</ul>
+<p>The analysis aims to propose a classification of the sensitivity of the parameters, i.e.&nbsp;how CPAT behaves when changing the default parameters, and more especially how the change in parameters affects the emissions’ reductions.</p>
+</section>
+<section id="methodology-3" class="level4">
+<h4 class="anchored" data-anchor-id="methodology-3">Methodology</h4>
+<p>In order to test the sensitivity of the parameters, the following steps were performed:</p>
+<ul>
+<li><p><strong>Settings</strong>. Default parameters are used for G20 countries and for a carbon tax increasing from 10$ to 75$.</p></li>
+<li><p><strong>Model run</strong>. The MT is run using the same defaults but changing one parameter only.</p></li>
+<li><p><strong>Data</strong>. The database is then compiled, retaining CPAT’s output on emissions for G20 countries.</p></li>
+<li><p><strong>Computation</strong>.</p>
+<ol type="1">
+<li>Change in Emissions: Carbon Tax $75 in 2030 vs Baseline</li>
+<li>Relative change (i.e.&nbsp;to the default parameter) in percentage points (pp). The difference between the change of CO2 emissions recorded under the default setting and the change in CO2 emissions under the other options is computed in order to analyse how each option is sensitive to the baseline parameter.</li>
+</ol></li>
+<li><p><strong>Output</strong>. Create a sensitivity classification of parameters affecting CPAT’s behavior (no sensitivity/negligible/sensitivity/high sensitivity).</p></li>
+</ul>
+</section>
+<section id="results-1" class="level4">
+<h4 class="anchored" data-anchor-id="results-1">Results</h4>
+<p>Based on the methodology described above, the sensitivity of the parameters to CPAT to CO2 emissions varies from <strong>no effect to very sensitive</strong> when focusing on the relative changes (i.e.&nbsp;CO2 emissions reduction relative to the default parameter). The following rule-of-thumb is used to classify the sensitivity of the parameters:</p>
+<ul>
+<li>No effect: no variation</li>
+<li>Negligible: less than 2 percentage points</li>
+<li>Sensitivity: between 2 and 5 percentage points</li>
+<li>High sensitivity: more than 5 percentage points</li>
+</ul>
+<p>The table below summarizes the results of the sensitivity analysis.</p>
+<!-- Table 3‑: CPAT's parameters sensitivity results -->
+<table class="caption-top table">
+<caption>CPAT’s parameters sensitivity results</caption>
+<colgroup>
+<col style="width: 8%">
+<col style="width: 3%">
+<col style="width: 57%">
+<col style="width: 11%">
+<col style="width: 14%">
+<col style="width: 3%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><blockquote class="blockquote">
+<p><strong>Parameters</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Assumptions</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Description</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Change in Emissions: Carbon Tax $75 in 2030 vs Baseline</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Relative change (i.e.&nbsp;to the default parameter) in percentage points (pp)</strong></p>
+</blockquote></th>
+<th><blockquote class="blockquote">
+<p><strong>Sensitivity</strong></p>
+</blockquote></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Power model</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Average*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Average between the elasticity and engineer models. The two models differ in their assumptions on generation cost so that even though they share a power demand framework, they can differ in modeled power demand despite the equations being the same.</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Elasticity</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>The ‘elasticity’ model is the original IMF power sector model explained in IMF board paper (2019)</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-34%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>5% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Engineer</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>The power demand model in the engineering model is based on specific sectors, and the elasticity model is more aggregated.</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-22%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>7% less sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>K parameter</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>k = 2*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>The k parameter determines the speed of transitioning between generation types with a different cost. K is a measure of local cost variability and other reasons (such as load matching) for higher cost choices still being included in the generation mix.</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>k = 6</p>
+</blockquote></td>
+<td></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>k = 10</p>
+</blockquote></td>
+<td></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Renewables’ growth rate</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Very high</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>2*Maximum historical rate or 4% of capacity, whichever is higher</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-32%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>3% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Medium</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Maximum historical rate</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-30%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Medium*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Halfway between maximum and average historical rate.</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Low</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Average historical rate</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Fiscal multipliers adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Increase all fiscal multipliers by 1 standard deviation</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>No effect</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Medium*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>No adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Low</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Decrease all fiscal multipliers by 1 standard deviation</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>No effect</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>GDP growth adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Increase forecast GDP growth by 50%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-30%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Medium*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>No adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Low</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Reduce forecast GDP growth by 50%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>International energy prices forecast</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Average*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Average of above four sources</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>IMF-IEA</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Average of IEA and IMF</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-28%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1% less sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>EIA</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Institutions’ forecasts for international prices for oil, gas, and coal</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-32%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>3% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Medium</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>IEA</p>
+</blockquote></td>
+<td></td>
+<td><blockquote class="blockquote">
+<p>-28%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1% less sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>IMF</p>
+</blockquote></td>
+<td></td>
+<td><blockquote class="blockquote">
+<p>-28%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1% less sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>WB</p>
+</blockquote></td>
+<td></td>
+<td><blockquote class="blockquote">
+<p>-30%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>International energy prices adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Increase forecast prices by 50%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-20%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>9% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Medium*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>No adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Low</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Reduce forecast prices by 50%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-31%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>2% less sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Medium</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>Adjust income elasticities for GDP level</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Yes*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Adjusts income elasticities for electricity, gasoline and diesel with GDP levels (elasticities decrease as countries increase their per capita GDP). The intuition is that, for example, in middle-income countries households purchase fridges, but do not purchase additional fridges as their income increase further.</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>No</p>
+</blockquote></td>
+<td></td>
+<td><blockquote class="blockquote">
+<p>-30%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>1% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>Income elasticities adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Very high</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Increase by 2 standard deviations</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Increase by 1 standard deviation</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Medium*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>No adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Low</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Reduce by 1 standard deviations</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Very low</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Reduce by 2 standard deviations</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>0</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Negligible</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td><blockquote class="blockquote">
+<p>Prices elasticities adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Very high</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Increase by 2 standard deviations</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-39%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>10% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Increase by 1 standard deviation</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-35%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>6% more sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Medium*</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>No adjustment</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-29%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Low</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Reduce by 1 standard deviations</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-20%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>9% less sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><blockquote class="blockquote">
+<p>Very low</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>Reduce by 2 standard deviations</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>-7%</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>22% less sensitive</p>
+</blockquote></td>
+<td><blockquote class="blockquote">
+<p>High</p>
+</blockquote></td>
+</tr>
+<tr class="even">
+<td><blockquote class="blockquote">
+<p>* Denotes the default parameter</p>
+</blockquote></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+<section id="sec-ApprendixH" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="sec-ApprendixH"><span class="header-section-number">12.2</span> Validation with the EPM model</h2>
+<p>The following shows more comparisons with the EPM model, using a larger set of countries.</p>
+<section id="electricity-demand-comparison-1" class="level3" data-number="12.2.1">
+<h3 data-number="12.2.1" class="anchored" data-anchor-id="electricity-demand-comparison-1"><span class="header-section-number">12.2.1</span> Electricity Demand Comparison</h3>
+<div id="fig-ElectricityDemand1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectricityDemand1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image108.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectricityDemand1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.30: Electricity demand Botswana, Burkina Faso, Namibia, Senegal, Tanzania, and Zimbabwe
+</figcaption>
+</figure>
+</div>
+<div id="fig-ElectricityDemand2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectricityDemand2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image109.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectricityDemand2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.31: Electricity demand Benin, Congo, Guinea, MAlawi, Mali, Niger, and Togo
+</figcaption>
+</figure>
+</div>
+<div id="fig-ElectricityDemand3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectricityDemand3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image110.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectricityDemand3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.32: Electricity demand Eswatini, Gambia, Guinea-Bissau, Lesotho, Liberia, Mauritania, and Sierra Leone
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="electricity-generation-by-fuel-type-1" class="level3" data-number="12.2.2">
+<h3 data-number="12.2.2" class="anchored" data-anchor-id="electricity-generation-by-fuel-type-1"><span class="header-section-number">12.2.2</span> Electricity Generation By Fuel Type</h3>
+<div id="fig-ElectGenbyFuel1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectGenbyFuel1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image111.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectGenbyFuel1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.33: Electricity generation by fuel type, Angola, Botswana, Cote d’Ivoire, Mali, Senegal, Tanzania and Zimbabwe
+</figcaption>
+</figure>
+</div>
+<div id="fig-ElectGenbyFuel2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectGenbyFuel2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image112.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectGenbyFuel2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.34: Electricity generation by fuel type, Benin, Burkina Faso, Congo, Guinea, Malawi, Namibia, and Togo
+</figcaption>
+</figure>
+</div>
+<div id="fig-ElectGenbyFuel3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ElectGenbyFuel3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image113.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ElectGenbyFuel3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.35: Electricity generation by fuel type, Gambia, Guinea-Bissau, Lesotho, Liberia, Mauritania, Niger, and Sierra Leone.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="new-investments-by-fuel-type-1" class="level3" data-number="12.2.3">
+<h3 data-number="12.2.3" class="anchored" data-anchor-id="new-investments-by-fuel-type-1"><span class="header-section-number">12.2.3</span> New Investments By Fuel Type</h3>
+<div id="fig-NewInvbyFuel1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-NewInvbyFuel1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image114.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NewInvbyFuel1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.36: New Investments By Fuel Type, Cote d’Ivoire, Ghana, Jordan, Nigeria, Senegal, and Tanzania
+</figcaption>
+</figure>
+</div>
+<div id="fig-NewInvbyFuel2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-NewInvbyFuel2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image115.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NewInvbyFuel2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.37: New Investments By Fuel Type, Benin, Botswana, Burkina Faso, Togo, and Zimbabwe
+</figcaption>
+</figure>
+</div>
+<div id="fig-NewInvbyFuel3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-NewInvbyFuel3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="met/03/media/image116.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NewInvbyFuel3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12.38: New Investments By Fuel Type, Angola, Congo, Gambia, Namibia, and Niger
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-nb-validation" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="sec-nb-validation"><span class="header-section-number">12.3</span> How CPAT-AI is validated</h2>
+<p>The validation above tests the method of CPAT. CPAT-AI adds checks that test its two implementations: that Excel-AI computes the method, that is legacy CPAT’s formulas with the legacy bugs fixed and the legacy issues replicated; that CPAT Python computes the same numbers as Excel-AI; and that every remaining difference from legacy CPAT is explained in a register. The implementation notes at the end of this chapter list the checks one by one.</p>
+<section id="independent-recomputation" class="level3" data-number="12.3.1">
+<h3 data-number="12.3.1" class="anchored" data-anchor-id="independent-recomputation"><span class="header-section-number">12.3.1</span> Independent recomputation</h3>
+<p>The design of every Excel-AI formula is checked against an independent Python calculation, and against legacy cached values, before it is encoded in Excel (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/NORMS.md"><code>excel_ai/core/NORMS.md</code></a> 3b rule 9). The Python reference models of the power, road transport and distribution blocks and the full check’s recomputation then reproduce the workbook’s numbers. They are a second implementation, so they must change whenever the workbook’s method changes; otherwise they report false differences.</p>
+</section>
+<section id="two-tiers-of-checks" class="level3" data-number="12.3.2">
+<h3 data-number="12.3.2" class="anchored" data-anchor-id="two-tiers-of-checks"><span class="header-section-number">12.3.2</span> Two tiers of checks</h3>
+<p>Every check is run by one command, <code>excel_ai/core/tools/run_checks.py</code>, in one of two tiers (user 2026-11-19):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tier</th>
+<th>When</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Daily</td>
+<td>After a day’s changes (about 15-20 minutes)</td>
+<td>A quick build of Mitigation; its structure, names and formulas; its values against the independent recomputation; the view tabs; CPAT Python’s tests</td>
+</tr>
+<tr class="even">
+<td>Weekly</td>
+<td>Once a week and before a release (several hours)</td>
+<td>The daily checks on the full release; every module and the unified workbook; the MT’s macros; the edition’s countries; the comparisons with legacy; the data of each edition; the tests by policy</td>
+</tr>
+</tbody>
+</table>
+<p>A check runs unattended under a time limit, and the results go to one report per tier.</p>
+</section>
+<section id="excel-ai-and-cpat-python" class="level3" data-number="12.3.3">
+<h3 data-number="12.3.3" class="anchored" data-anchor-id="excel-ai-and-cpat-python"><span class="header-section-number">12.3.3</span> Excel-AI and CPAT Python</h3>
+<p>CPAT Python replicates one Excel-AI release, named in its version (<code>2.2.3p2.25</code> replicates Excel-AI 2.2.3). Its tests read the values of the recalculated release workbook by output code and require every code to be equal within a relative difference of 1e-9. The record of each release (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/CHANGELOG.md"><code>coded/CHANGELOG.md</code></a>) gives the result, for Egypt, scenarios 1 and 2, 2022-2041. The last check against release values was 2.2.2p2.24 against Excel-AI 2.2.2 (2026-12-12); the 2.2.3 references follow the 2.2.3 build.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>CPAT Python</th>
+<th>Excel-AI</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.9.56p2.2</td>
+<td>1.9.56</td>
+<td>17,768 codes with values produced and within 1e-9; 11,380 exactly equal</td>
+</tr>
+<tr class="even">
+<td>1.9.60p2.3</td>
+<td>1.9.60</td>
+<td>Every Mitigation reference code within 1e-9 (18,124)</td>
+</tr>
+<tr class="odd">
+<td>2.0.5p2.3</td>
+<td>2.0.5</td>
+<td>Every output code equal</td>
+</tr>
+<tr class="even">
+<td>2.0.6p2.5</td>
+<td>2.0.6</td>
+<td>Every air pollution row and output code within 1e-9; 189 tests passed, 11 skipped</td>
+</tr>
+<tr class="odd">
+<td>2.2.0p2.7</td>
+<td>2.2.0</td>
+<td>Main, the new instruments, C2-C3 and the two CBAM variants (10,575 codes each): 0 differences (1e-9)</td>
+</tr>
+<tr class="even">
+<td>2.2.0p2.8</td>
+<td>2.2.0</td>
+<td>The measures variant (11,095 codes) within 1e-9</td>
+</tr>
+<tr class="odd">
+<td>2.2.2p2.24</td>
+<td>2.2.2</td>
+<td>Main, engineer, unified and the variant references, Distribution 0.8.2, transport co-benefits 0.2.2: 348 tests passed, 0 failed (2026-12-12)</td>
+</tr>
+</tbody>
+</table>
+<p>The tests by policy run each policy on its own in both implementations. In the weekly checks of Excel-AI 2.2.2 (2026-12-12) the workbook passed 81 of 81 policy checks (31 policies) and equalled CPAT Python on 81 of 81 (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/mitigation/checks/check_policies_report.md"><code>check_policies_report.md</code></a>).</p>
+</section>
+<section id="legacy-cpat-and-the-reference-versions" class="level3" data-number="12.3.4">
+<h3 data-number="12.3.4" class="anchored" data-anchor-id="legacy-cpat-and-the-reference-versions"><span class="header-section-number">12.3.4</span> Legacy CPAT and the reference versions</h3>
+<p>Legacy CPAT is the reference for both implementations. Excel-AI was built against legacy 465, whose row numbers the register keeps; legacy 468 has been the source of the newest legacy formulas since 2026-11-05, and legacy 468b the legacy reference since 2026-11-17. The weekly tier compares Excel-AI’s baseline with legacy 468 output code by output code, checks the changes of 468 that Excel-AI adopted, and compares the Distribution module with legacy 468b. Values after 2030 are not a target of these comparisons (I12).</p>
+</section>
+</section>
+<section id="sec-nb-registers" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="sec-nb-registers"><span class="header-section-number">12.4</span> The bug and issue registers</h2>
+<p>A comparison with legacy finds differences; the register explains them. Every bug found and every issue met is entered the same day in one register (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/bugs_and_legacy/register/issues_register.py"><code>excel_ai/bugs_and_legacy/register/issues_register.py</code></a>), with the same fields for every module: code, kind, area, where, description, fix or plan, effect, priority, status. The lists <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/BUGS.md"><code>BUGS.md</code></a> and <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/ISSUES.md"><code>ISSUES.md</code></a>, the tracker workbook and the cell-plan documents are generated from it.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Code</th>
+<th>Kind</th>
+<th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>L</code></td>
+<td>Legacy bug</td>
+<td>Fixed, never replicated; a cell-level fix plan for legacy where possible</td>
+</tr>
+<tr class="even">
+<td><code>M</code></td>
+<td>Prototype bug (Excel-AI)</td>
+<td>Fixed; never replicated in CPAT Python</td>
+</tr>
+<tr class="odd">
+<td><code>CB</code></td>
+<td>CPAT Python bug</td>
+<td>Fixed with a test; Excel-AI not affected</td>
+</tr>
+<tr class="even">
+<td><code>DOC</code></td>
+<td>Documentation bug</td>
+<td>Corrected in the methodology documentation (listed in its chapter Corrections)</td>
+</tr>
+<tr class="odd">
+<td><code>I</code>, <code>MId</code>, <code>MIm</code></td>
+<td>Issue; major issue of data or methodology</td>
+<td>Replicated and tracked; a departure only by user decision</td>
+</tr>
+<tr class="even">
+<td><code>LD</code>, <code>MD</code></td>
+<td>Departure from legacy; major difference</td>
+<td>Recorded with the reason and the decision</td>
+</tr>
+<tr class="odd">
+<td><code>U</code></td>
+<td>Upgrade</td>
+<td>Proposed for the user to decide</td>
+</tr>
+</tbody>
+</table>
+<p>The register of version 2.2.3 holds 575 records: 261 legacy bugs, 29 prototype bugs, 4 CPAT Python bugs, 21 documentation bugs, 12 major issues, 187 other issues, 10 major differences, 36 departures from legacy and 15 upgrades. Of the legacy bugs, 149 are open in legacy, 66 were closed in a later legacy version (52 in 465, 8 in 468, 6 in 468b), 28 were closed as fixed by the CPAT team subject to confirmation and 18 were rejected as bugs by the team. Of the 187 other issues, 17 are open, 118 accepted, 31 resolved, 9 closed and 12 dropped. All prototype bugs are closed (one withdrawn) and the CPAT Python bugs fixed. The legacy bugs are reviewed with the CPAT team: on 2026-11-18 the team reviewed the distribution bugs L138-L168. The differences that remain once every legacy bug is fixed or reviewed are listed in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/Legacy_differences.md"><code>Legacy_differences.md</code></a>.</p>
+</section>
+<section id="sec-notes-12" class="level2" data-number="12.5">
+<h2 data-number="12.5" class="anchored" data-anchor-id="sec-notes-12"><span class="header-section-number">12.5</span> Implementation notes</h2>
+<p><em>How this part of the model is implemented in Excel-AI and in CPAT Python, and the adjustments to the methodology made in both, for ad hoc reasons or by decision.</em></p>
+<section id="excel-ai" class="level3" data-number="12.5.1">
+<h3 data-number="12.5.1" class="anchored" data-anchor-id="excel-ai"><span class="header-section-number">12.5.1</span> Excel-AI</h3>
+<ul>
+<li><strong>One command, two tiers</strong> (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/tools/run_checks.py"><code>excel_ai/core/tools/run_checks.py</code></a>; user 2026-11-19: “a daily one and a bigger once per week one”). <code>daily</code> (about 15-20 minutes): a quick build of Mitigation, <code>check_quick</code> (structure, names, formulas, copy-pastability), <code>check_views</code> (no error value on any view tab), the lint of branching LAMBDAs and CPAT Python’s tests. <code>weekly</code> (several hours, once a week and before a release): the daily checks on the full release, then every module, the unified workbook, the MT’s macros, the runs of every country of the edition, the legacy comparisons, the data checks and the tests by policy. Checks kept for one purpose run on demand only. The results go to one report, <code>excel_ai/core/checks/run_checks_&lt;tier&gt;_report.md</code>.</li>
+<li><strong>Independent recomputation.</strong> Python reference models (<code>check_full.py</code>, <code>power_model_ref.py</code>, <code>transport_model_ref.py</code>, <code>distribution_ref.py</code>) recompute the workbook’s rows and report every cell over the tolerance.</li>
+<li><strong>Regression.</strong> Each release is compared with the previous one, code by code; every difference is zero or explained in the version table.</li>
+<li><strong>Tests by policy</strong> (<code>checks/check_policies.py</code>, Excel-AI 2.0.2): each policy is set on the user-defined scenario, the workbook is recalculated in LibreOffice, and the check tests that prices, emissions and revenue move as expected and that Excel equals CPAT Python (relative 1e-6).</li>
+<li><strong>Legacy.</strong> <code>legacy_compare.py</code>: Excel-AI against legacy 468, output code by output code (the share within 0.1%, 1% and 10%, and the largest differences). <code>check_legacy468.py</code>: the adopted changes of legacy 468. <code>compare_legacy_468b.py</code>: the Distribution module against legacy 468b.</li>
+<li><strong>Excel itself.</strong> The checks recalculate in LibreOffice; Excel 365 is used for review. After circular references that Excel found and LibreOffice did not (NORMS 3l), two checks were added: <code>lint_branching_lambdas</code> (no cell calls a branching LAMBDA) and <code>check_circular_activated</code> (no circular reference in an activated workbook, every country of the edition).</li>
+</ul>
+</section>
+<section id="cpat-python" class="level3" data-number="12.5.2">
+<h3 data-number="12.5.2" class="anchored" data-anchor-id="cpat-python"><span class="header-section-number">12.5.2</span> CPAT Python</h3>
+<ul>
+<li><strong>The suite</strong> is <code>coded/cpat_testing/</code> (pytest), run by <code>run_checks.py daily</code>; the norm is that it passes before every commit (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/NORMS.md"><code>coded/NORMS.md</code></a> section 7). Three levels: unit tests per equation, block tests against reference values by code, end-to-end comparisons.</li>
+<li><strong>References.</strong> The values of the recalculated Excel-AI release workbook, extracted by code (<code>cpat_testing/compare/extract_excel_ai.py</code>): the live scenario groups 1 and 2, the engineer road variant, the variant with the new policy instruments on, the stored scenarios, the distribution sheet, the transport co-benefits and air pollution modules and the unified workbook.</li>
+<li><strong>Tolerance.</strong> Python equals Excel-AI to a relative difference of 1e-9 (absolute 1e-9 near zero), unless the difference is explained and registered. The main test is <code>test_every_code_matches_excel_ai</code>: every output code for Egypt, scenarios 1 and 2, every year 2022-2041.</li>
+<li><strong>Known differences.</strong> Codes that differ because CPAT Python fixed a prototype bug are listed in <code>cpat_testing/compare/known_differences.py</code>, and the tests check that they differ. The Excel-only helper rows are left out (<code>EXCEL_HELPERS</code>).</li>
+<li><strong>Tests by policy and presets.</strong> <code>policy_scenarios.py</code> and <code>test_policies.py</code> run each policy alone against the baseline (31 policies and 81 checks in the weekly checks of 2.2.2); <code>test_presets.py</code> runs the pre-defined scenarios.</li>
+<li><strong>Other checks.</strong> The distribution results equal <code>distribution_ref.py</code> within 1e-13 (<code>test_recomputations.py</code>); each country of a multi-country run equals its run alone within 1e-9 (<code>test_multi_country.py</code>).</li>
+</ul>
+</section>
+<section id="adjustments-to-the-methodology-and-decisions" class="level3" data-number="12.5.3">
+<h3 data-number="12.5.3" class="anchored" data-anchor-id="adjustments-to-the-methodology-and-decisions"><span class="header-section-number">12.5.3</span> Adjustments to the methodology and decisions</h3>
+<p>The validation of the 2023 methodology (econometric elasticities, comparisons with other models, ex-post studies, hindcasting, parameter sensitivity, the T and Tt test scenarios) tests the method. The checks above test the two implementations. The decisions that shape them:</p>
+<ul>
+<li><strong>Excel-AI is the comparison source of CPAT Python</strong> (decision D8, user 2026-10-29): values extracted by code from the recalculated release workbook, compared code by code with tolerance 1e-9. A larger difference is a defect in one of the models: found, fixed or registered, never loosened.</li>
+<li><strong>A block that still differs after a reasonable effort</strong> is logged (codes, years, suspected cause) and the next block follows (user 2026-10-29).</li>
+<li><strong>Order of comparisons</strong> (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/NORMS.md"><code>coded/NORMS.md</code></a> 7.3): CPAT Python against Excel-AI for one country (Egypt), then all countries; then either against legacy CPAT.</li>
+<li><strong>The legacy comparison covers the baseline</strong> (TODO 000y, upgrade U2, user 2026-11-11): legacy 468 recalculated by the user in Excel for Egypt on the Default data. Legacy’s cached policy run is its own test policy, so it is not compared. A difference is not a bug in itself: the registers explain it.</li>
+<li><strong>Values after 2030</strong> are not a target of the comparisons with legacy (I12, LD40).</li>
+<li><strong>The distance to the legacy cached baseline</strong> (I14, Major, Accepted) is explained by the fuel-use shock (MId5), jet fuel (I19), the electricity price data (I99) and the fixed legacy bugs.</li>
+<li><strong>ETS out of the policy tests</strong> (user 2026-11-19: ETS out of scope): the ETS test (T10) and the ETS preset (P5) are not in CPAT Python’s tests by policy and presets.</li>
+<li><strong>Two tiers</strong> (user 2026-11-19) and <strong>build and test only as much as the change needs</strong> (NORMS 3f rules 1 and 6): the full build, the release files and the weekly tier once per release; a failure is triaged first on the machine, then the check, then the model.</li>
+<li><strong>Norms follow the lessons</strong> (user rule 2026-10-22, NORMS 6b): a mistake whose cause could recur ends with a norm and a check that would have caught it, in the same task. Examples: the LAMBDA encoding rules after Excel’s repair prompts (I29, NORMS 3b), the circularity rules after the loops of 2.1.1-2.1.2 (NORMS 3l, user 2026-11-24), and a reference model kept in step with the workbook after 296 false differences in 1.9.12 (NORMS 3j).</li>
+</ul>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Agnolucci2020" class="csl-entry" role="listitem">
+Agnolucci, Paolo, and Vincenzo De Lipsis. 2020. <span>“<span class="nocase">Fuel Demand across UK Industrial Subsectors</span>.”</span> <em>The Energy Journal</em> 41 (6): 65–86. <a href="https://www.iaee.org/en/publications/ejarticle.aspx?id=3578">https://www.iaee.org/en/publications/ejarticle.aspx?id=3578</a>.
+</div>
+<div id="ref-aydin2018reducing" class="csl-entry" role="listitem">
+Aydin, Celil, and Ömer Esen. 2018. <span>“Reducing CO2 Emissions in the EU Member States: Do Environmental Taxes Work?”</span> <em>Journal of Environmental Planning and Management</em> 61 (13): 2396–2420.
+</div>
+<div id="ref-Baltagi1984b" class="csl-entry" role="listitem">
+Baltagi, Badi H, and James M Griffin. 1984. <span>“<span class="nocase">Short and long run effects in pooled models</span>.”</span> <em>International Economic Review</em> 25 (3): 631–45.
+</div>
+<div id="ref-BeckKatz1995" class="csl-entry" role="listitem">
+Beck, Nathaniel, and Jonathan N. Katz. 1995. <span>“What to Do (and Not to Do) with Time-Series Cross-Section Data.”</span> <em>The American Political Science Review</em> 89 (3): 634–47. <a href="http://www.jstor.org/stable/2082979">http://www.jstor.org/stable/2082979</a>.
+</div>
+<div id="ref-DriscollKraay1998" class="csl-entry" role="listitem">
+Driscoll, John C., and Aart C. Kraay. 1998. <span>“Consistent Covariance Matrix Estimation with Spatially Dependent Panel Data.”</span> <em>The Review of Economics and Statistics</em> 80 (4): 549–60. <a href="http://www.jstor.org/stable/2646837">http://www.jstor.org/stable/2646837</a>.
+</div>
+<div id="ref-Green_2021" class="csl-entry" role="listitem">
+Green, Jessica F. 2021. <span>“Does Carbon Pricing Reduce Emissions? A Review of Ex-Post Analyses.”</span> <em>Environmental Research Letters</em> 16 (4): 043004. <a href="https://doi.org/10.1088/1748-9326/abdae9">https://doi.org/10.1088/1748-9326/abdae9</a>.
+</div>
+<div id="ref-Metcalf2019" class="csl-entry" role="listitem">
+Metcalf, Gilbert E. 2019. <span>“<span class="nocase">On the Economics of a Carbon Tax for the United States</span>.”</span> <a href="https://www.brookings.edu/wp-content/uploads/2019/03/On-the-Economics-of-a-Carbon-Tax-for-the-United-States.pdf">https://www.brookings.edu/wp-content/uploads/2019/03/On-the-Economics-of-a-Carbon-Tax-for-the-United-States.pdf</a>.
+</div>
+<div id="ref-MiguelGalindo2015" class="csl-entry" role="listitem">
+Miguel Galindo, Luis, Joseluis Samaniego, José Eduardo Alatorre, Jimy Ferrer Carbonell, and Orlando Reyes. 2015. <span>“<span class="nocase">Meta-analysis of the income and price elasticities of gasoline demand: public policy implications for Latin America</span>.”</span> <em>CEPAL Review</em>, no. 117 (December): 7–24. <a href="https://repositorio.cepal.org/handle/11362/40057">https://repositorio.cepal.org/handle/11362/40057</a>.
+</div>
+<div id="ref-Pesaran1995b" class="csl-entry" role="listitem">
+Pesaran, M Hashem, and Ron Smith. 1995. <span>“<span class="nocase">Estimating long-run relationships from dynamic heterogeneous panels</span>.”</span> <em>Journal of Econometrics</em> 68 (1): 79–113.
+</div>
+<div id="ref-Pesaran2006" class="csl-entry" role="listitem">
+Pesaran, M. Hashem. 2006. <span>“Estimation and Inference in Large Heterogeneous Panels with a Multifactor Error Structure.”</span> <em>Econometrica</em> 74 (4): 967–1012. <a href="http://www.jstor.org/stable/3805914">http://www.jstor.org/stable/3805914</a>.
+</div>
+<div id="ref-Pesaran2015" class="csl-entry" role="listitem">
+———. 2015. <span>“<span class="nocase">Testing Weak Cross-Sectional Dependence in Large Panels</span>.”</span> <em>Econometric Reviews</em> 34 (6-10): 1089–1117. <a href="https://doi.org/10.1080/07474938.2014.956">https://doi.org/10.1080/07474938.2014.956</a>.
+</div>
+<div id="ref-Rafatya2020" class="csl-entry" role="listitem">
+Rafatya, Ryan, Geoffroy Dolphin, and Felix Pretis. 2020. <span>“<span class="nocase">Carbon Pricing and the Elasticity of CO2 Emissions</span>.”</span> <em>Institute for New Economic Thinking Working Paper Series</em>, October, 1–84. <a href="https://doi.org/10.36687/inetwp140">https://doi.org/10.36687/inetwp140</a>.
+</div>
+<div id="ref-Shmelev2018" class="csl-entry" role="listitem">
+Shmelev, Stanislav E., and Stefan U. Speck. 2018. <span>“<span class="nocase">Green fiscal reform in Sweden: Econometric assessment of the carbon and energy taxation scheme</span>.”</span> Elsevier Ltd. <a href="https://doi.org/10.1016/j.rser.2018.03.032">https://doi.org/10.1016/j.rser.2018.03.032</a>.
+</div>
+</div>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Note that additional comparisons are available on demand. Notably, additional comparisons were done disaggregating the results per country, per sector and per fuel when available.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Rafaty et al.&nbsp;(2020) is comparable to CPAT in the sense that semi-elasticities are assessed globally and across different sectors.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>The RMSE and its normalized version measure how far the projections are from observed historical data. The RMSE is scale-dependant, while the normalized RMSE is not, allowing for comparison across series or countries. Here, the normalization was done using the averages of the observed series as reference.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./11_transport_cobenefits.html" class="pagination-link" aria-label="Transport co-benefits">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./13_excel_ai.html" class="pagination-link" aria-label="Excel-AI integration">
+        <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

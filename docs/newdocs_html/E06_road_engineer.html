@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>E6 Road transport: the engineer model – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./E07_emissions_cobenefits.html" rel="next">
+<link href="./E05_power_ets_cbam.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E06_road_engineer.html">E6 Road transport: the engineer model</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-E06-assumptions" id="toc-sec-E06-assumptions" class="nav-link active" data-scroll-target="#sec-E06-assumptions">Implementation assumptions</a></li>
+  <li><a href="#sec-E06-m5" id="toc-sec-E06-m5" class="nav-link" data-scroll-target="#sec-E06-m5">M5 Road transport (engineer model)</a>
+  <ul class="collapse">
+  <li><a href="#eqi-M5-1" id="toc-eqi-M5-1" class="nav-link" data-scroll-target="#eqi-M5-1">M5.1 Vehicle ownership (Gompertz target, partial adjustment)</a></li>
+  <li><a href="#eqi-M5-2" id="toc-eqi-M5-2" class="nav-link" data-scroll-target="#eqi-M5-2">M5.2 Electric-vehicle share of purchases (logit on total cost of ownership)</a></li>
+  <li><a href="#eqi-M5-3" id="toc-eqi-M5-3" class="nav-link" data-scroll-target="#eqi-M5-3">M5.3 Road fuel use</a></li>
+  <li><a href="#eqi-M5-4" id="toc-eqi-M5-4" class="nav-link" data-scroll-target="#eqi-M5-4">M5.4 Charging-station subsidy path</a></li>
+  <li><a href="#eqi-M5-5" id="toc-eqi-M5-5" class="nav-link" data-scroll-target="#eqi-M5-5">M5.5 Distance-based tax path</a></li>
+  </ul></li>
+  <li><a href="#sec-E06-a3" id="toc-sec-E06-a3" class="nav-link" data-scroll-target="#sec-E06-a3">A3 Fuel use (A3.5-A3.9, road engineer model)</a>
+  <ul class="collapse">
+  <li><a href="#eqi-A3-5" id="toc-eqi-A3-5" class="nav-link" data-scroll-target="#eqi-A3-5">A3.5 Road engineer model, data</a></li>
+  <li><a href="#eqi-A3-6" id="toc-eqi-A3-6" class="nav-link" data-scroll-target="#eqi-A3-6">A3.6 Road engineer model, vehicle stock and ownership</a></li>
+  <li><a href="#eqi-A3-7" id="toc-eqi-A3-7" class="nav-link" data-scroll-target="#eqi-A3-7">A3.7 Road engineer model, total cost of ownership and EV choice</a></li>
+  <li><a href="#eqi-A3-8" id="toc-eqi-A3-8" class="nav-link" data-scroll-target="#eqi-A3-8">A3.8 Road engineer model, fuel economy, distance and fuel use</a></li>
+  <li><a href="#eqi-A3-9" id="toc-eqi-A3-9" class="nav-link" data-scroll-target="#eqi-A3-9">A3.9 Road engineer model, results</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E06_road_engineer.html">E6 Road transport: the engineer model</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-E06" class="quarto-section-identifier">E6 Road transport: the engineer model</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The equations of <a href="./06_road_engineer.html">chapter 6</a>, each in words, with its implementation assumptions, where Excel-AI computes it and the CPAT Python function that implements it (10 equations). The summary: <a href="./S_summary_equations.html#sec-S06">section S6</a>.</em></p>
+<section id="sec-E06-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E06-assumptions">Implementation assumptions</h2>
+<p><em>The assumptions the implementation makes in this part of the model, beyond the equations below (the implementation notes of <a href="./06_road_engineer.html#sec-notes-06">chapter 6</a> explain them).</em></p>
+<ul>
+<li>The engineer road model is computed in every run; its fuel use replaces road gasoline, diesel, LPG, gas and biofuels of the fuel blocks, and its electricity replaces road electricity demand from 2023, only when <code>TrModel</code> = Engineer (the default since 2.2.1); where its results are not numbers (gaps in a country’s data) the elasticity road model takes over from that year (2.2.2) (<a href="./E04_energy_demand.html#eqi-M3-2">M3.2</a>, <a href="./E05_power_ets_cbam.html#eqi-M4-1">M4.1</a>, <a href="./E06_road_engineer.html#eqi-A3-9">A3.9</a>).</li>
+<li>Data years are the years Transport1 has (2022-2025); in a data year the model takes the data wherever legacy does, and from 2026 it projects (<a href="./E06_road_engineer.html#eqi-A3-5">A3.5</a>).</li>
+<li>The base-year road fuel of the energy balance is split by vehicle type with Transport1 shares; light vehicles take the rest (<a href="./E06_road_engineer.html#eqi-A3-5">A3.5</a>).</li>
+<li>Vehicle prices hold their last value after the last price year; BEV fuel economy and the charging cost follow global paths (<a href="./E06_road_engineer.html#eqi-A3-5">A3.5</a>).</li>
+<li>Ownership demand is a Gompertz function of GDP per capita after the GDP feedback, scaled by the actual-to-expected ratio of the last data year in both directions (L27, L28), with partial adjustment, growth at most 7.5% and decline at most 10% a year (L29) (<a href="./E06_road_engineer.html#eqi-M5-1">M5.1</a>, <a href="./E06_road_engineer.html#eqi-A3-6">A3.6</a>).</li>
+<li>Freight ownership is a share of the saturation level that falls with income; 2-3 wheelers follow a hump in income without partial adjustment (<a href="./E06_road_engineer.html#eqi-M5-1">M5.1</a>, <a href="./E06_road_engineer.html#eqi-A3-6">A3.6</a>).</li>
+<li>Retirements are the average stock of the last years over the vehicle’s life; purchases close the gap between ownership and the stock after retirement and split into new and used by the used-vehicle share (<a href="./E06_road_engineer.html#eqi-A3-6">A3.6</a>).</li>
+<li>Charging stations grow with the BEV stock and fall with their cost net of the charging-station subsidy, whose share of the cost stays within 0-1; the charging mark-up falls with the EV share of the stock (<a href="./E06_road_engineer.html#eqi-M5-4">M5.4</a>, <a href="./E06_road_engineer.html#eqi-A3-6">A3.6</a>).</li>
+<li>Range anxiety holds its fitted start value for three years (<code>TrRALag</code>) and then falls with the number of stations; the start value is fitted to the 2025 EV share of purchases in scenario 1; PHEVs carry none (L41) (<a href="./E06_road_engineer.html#eqi-A3-6">A3.6</a>, <a href="./E06_road_engineer.html#eqi-A3-7">A3.7</a>).</li>
+<li>New-vehicle fuel economy responds to the fuel price plus the feebate per litre with the efficiency elasticity and improves by the autonomous efficiency gain; the stock turns over at one over the weighted ownership life (passenger vehicles) or one over the life (freight, 2-3 wheelers) (<a href="./E06_road_engineer.html#eqi-A3-8">A3.8</a>).</li>
+<li>The TCO is per km of discounted distance and sums depreciation, the annuity of the remaining value, resale value, insurance, maintenance (EV maintenance for BEVs, L37), fuel and the distance tax; freight is discounted at the consumer rate (L34) (<a href="./E06_road_engineer.html#eqi-A3-7">A3.7</a>).</li>
+<li>Used ICEVs and BEVs depreciate over the used ownership period minus one year (L38) (<a href="./E06_road_engineer.html#eqi-A3-7">A3.7</a>).</li>
+<li>The vehicle feebate is the feebate rate plus the road regulation shadow price times the gap between the vehicle’s CO2 per km and the pivot (average or manual); the carbon price acts through the fuel price only (M13) (<a href="./E06_road_engineer.html#eqi-A3-7">A3.7</a>).</li>
+<li>The BEV share of purchases is a logit on the TCO per km of ICEVs and BEVs, separately for new and used passenger vehicles, freight and 2-3 wheelers; in data years the data’s shares are used (<a href="./E06_road_engineer.html#eqi-M5-2">M5.2</a>, <a href="./E06_road_engineer.html#eqi-A3-7">A3.7</a>).</li>
+<li>ICEV purchases are split by fuel with own- and cross-TCO elasticities; the PHEV share is (EV − BEV share) × the passenger share, never negative (L35) (<a href="./E06_road_engineer.html#eqi-A3-8">A3.8</a>).</li>
+<li>Distance per vehicle responds to the cost per km with the usage elasticity and to income; freight distance in the TCO is the Transport1 average kept between 50,000 and 120,000 km, as legacy (<a href="./E06_road_engineer.html#eqi-A3-8">A3.8</a>).</li>
+<li>Road fuel use is stock × distance / fuel economy, calibrated to the base-year energy balance in two steps: distance factors by class, then a residual factor by fuel, both held after the base year (<a href="./E06_road_engineer.html#eqi-M5-3">M5.3</a>, <a href="./E06_road_engineer.html#eqi-A3-8">A3.8</a>, <a href="./E06_road_engineer.html#eqi-A3-9">A3.9</a>).</li>
+<li>Buses are not a fleet: their base-year fuel and electricity move with passenger fuel and electricity (L30, L31) (<a href="./E06_road_engineer.html#eqi-A3-8">A3.8</a>).</li>
+<li>Road biofuels scale with engineer gasoline and diesel from their base-year amounts; the feebate CO2 per litre is scaled by the fossil share (issue I40) (<a href="./E06_road_engineer.html#eqi-A3-9">A3.9</a>).</li>
+<li>The distance tax follows a path from its start level to its target level, falling paths allowed, and applies in policy scenarios only (L25) (<a href="./E06_road_engineer.html#eqi-M5-5">M5.5</a>).</li>
+<li>The model reads last year’s power price, last year’s GDP growth and this year’s population and GDP after the feedback, so the road block has no circular reference (<a href="./E06_road_engineer.html#eqi-A3-6">A3.6</a>, <a href="./E06_road_engineer.html#eqi-A3-8">A3.8</a>).</li>
+</ul>
+</section>
+<section id="sec-E06-m5" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E06-m5">M5 Road transport (engineer model)</h2>
+<p><em>Core equations.</em></p>
+<p>Excel-AI notation throughout (the methodology’s road chapter covers externalities, not the engineer model). Vehicle classes: passenger, freight, 2-3 wheelers; technologies: ICE, BEV, PHEV.</p>
+<section id="eqi-M5-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M5-1">M5.1 Vehicle ownership (Gompertz target, partial adjustment)</h3>
+<p><strong>In words.</strong> Vehicle ownership per person moves part of the way each year towards a target given by a Gompertz curve in GDP per capita, which saturates at a maximum level and is calibrated to observed ownership; growth is capped. It sets the size of the vehicle stock in the road engineer model and is its only partial-adjustment equation.</p>
+<p><span class="math display">\[
+O_t = \lambda\,O^{*}_t + (1 - \lambda)\,O_{t-1}, \qquad O^{*}_t = Sat \cdot e^{\beta_1 e^{\beta_2\, y_t}} J
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trjhp}_t = \mathtt{trsat}\,(1 - \mathtt{fsh})\,e^{a\,e^{b\,\mathtt{gpc}_t}}, \quad \mathtt{trgtp}_t = \mathtt{trsatq}_t\,e^{a\,e^{b\,\mathtt{gpc}_t}}\,\mathtt{trjjp}_{t-1}; \ \text{ownership moves towards the target by partial adjustment, growth capped}
+\]</span></p>
+<p><strong>Over:</strong> vehicle classes; growth limited per year</p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(y_t\)</span> GDP per capita, <span class="math inline">\(Sat\)</span> saturation level, <span class="math inline">\(J\)</span> calibration to observed ownership. The only partial-adjustment equation in Excel-AI.</p>
+<p><strong>Excel-AI:</strong> Methods Transport, T1-T2 (LAMBDAs OWNDEM, GOMPTGT)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.equations.calibration</code>, <code>cpat_model.mitigation.road.equations.gompertz</code>, <code>cpat_model.mitigation.road.equations.ownership_demand</code></p>
+</section>
+<section id="eqi-M5-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M5-2">M5.2 Electric-vehicle share of purchases (logit on total cost of ownership)</h3>
+<p><strong>In words.</strong> The share of electric vehicles in purchases: a logit on the total cost of ownership per km of electric and combustion-engine vehicles relative to the average, so the cheaper technology gains share gradually. Fuel prices, vehicle taxes, subsidies and feebates change purchase shares through this equation.</p>
+<p><span class="math display">\[
+s^{EV}_t = \frac{e^{-k\,TCO^{EV}_t/\overline{TCO}_t}}{\sum_{v} e^{-k\,TCO^{v}_t/\overline{TCO}_t}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trlgn}_t = \frac{1}{1 + \exp\!\big(-k\,(\mathtt{trpkpbn}_t - \mathtt{trpkpin}_t)/\overline{\mathtt{tco}}_t\big)} \ \text{(ICEV share of new purchases; BEV } 1 - \mathtt{trlgn}\text{)}
+\]</span></p>
+<p><strong>Over:</strong> vehicle classes</p>
+<p><strong>Excel-AI:</strong> Methods Transport (demand and choice)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.equations.average_tco</code>, <code>cpat_model.mitigation.road.equations.ev_share</code>, <code>cpat_model.mitigation.road.equations.ev_share_of_purchases</code></p>
+</section>
+<section id="eqi-M5-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M5-3">M5.3 Road fuel use</h3>
+<p><strong>In words.</strong> Road fuel use of the engineer model: for each fuel, the vehicle-km driven divided by the fuel economy of the stock (km per litre, or per kWh for electric vehicles), summed over vehicle classes. It replaces the elasticity result for road (<a href="./E04_energy_demand.html#eqi-M3-2">M3.2</a>) when the engineer model is selected.</p>
+<p><span class="math display">\[
+F^{T}_{f,t} = \sum_{v} \frac{VKT_{v,f,t}}{FE_{v,f,t}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trfup}_{f,t} = \mathtt{trbkm}_{f,t} / \mathtt{fsc}_{f,t}, \quad \mathtt{trbkm}_{f,t} = \mathtt{veh}_{f,t}\cdot\mathtt{trvkc}_{f,t}/1000
+\]</span></p>
+<p><strong>Over:</strong> road fuels <span class="math inline">\(f\)</span>; vehicle classes <span class="math inline">\(v\)</span></p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(VKT\)</span> vehicle-km, <span class="math inline">\(FE\)</span> fuel economy of the stock in km per litre (BEV: km per kWh) (Excel-AI notation).</p>
+<p><strong>Excel-AI:</strong> Methods Transport T16 (LAMBDA DEMROAD)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._fuel_use</code>, <code>cpat_model.mitigation.road.block._trfup</code>, <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.equations.billion_km</code></p>
+</section>
+<section id="eqi-M5-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M5-4">M5.4 Charging-station subsidy path</h3>
+<p><strong>In words.</strong> The share of the cost of charging stations that is subsidised, in policy scenarios: a policy path (<a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a>) from a start to a target level, kept between 0 and 1. It enters the cost of charging stations in the road engineer model (<a href="./E06_road_engineer.html#eqi-A3-6">A3.6</a>).</p>
+<p><span class="math display">\[
+cs_t = [n&gt;1]\,\min\!\big(1, \max(0, \Lambda(t; T_0, T_1, c_0, c_1; \text{TrCsCont}))\big)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trcss}_t = \mathtt{CSRAMP}(t, \mathtt{TrCsStartYear}, \mathtt{TrCsTargetYear}, \mathtt{TrCsStartLevel}, \mathtt{TrCsTargetLevel}, \mathtt{TrCsCont})
+\]</span></p>
+<p><strong>Over:</strong> years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI 2.0.2: <a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a> with the share of the cost kept within 0-1.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 5b (trcss; LAMBDA CSRAMP)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.equations.charging_subsidy</code></p>
+</section>
+<section id="eqi-M5-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M5-5">M5.5 Distance-based tax path</h3>
+<p><strong>In words.</strong> A tax per vehicle-km for each vehicle class, in policy scenarios: a policy path (<a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a>) from a start to a target level, which may fall as well as rise. It adds to the cost per km of driving in the total cost of ownership (<a href="./E06_road_engineer.html#eqi-A3-7">A3.7</a>).</p>
+<p><span class="math display">\[
+d_{v,t} = [n&gt;1]\,\Lambda(t; T_{0,v}, T_{1,v}, d_{0,v}, d_{1,v}; \text{TrDtCont})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trdtx}_{v,t} = \mathtt{DISTTAX}(t, \mathtt{TrDtYear}_v, \mathtt{TrDtStart}_v, \mathtt{TrDtTargetYear}_v, \mathtt{TrDtTarget}_v, \mathtt{TrDtCont})
+\]</span></p>
+<p><strong>Over:</strong> vehicle classes <span class="math inline">\(v\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI 2.0.2: <a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a>; a falling path is allowed (until 2.0.1 the path rose and was capped by the target).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 5b (trdtxp, trdtxf, trdtxc; LAMBDA DISTTAX)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._trdtx</code>, <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.equations.distance_tax</code></p>
+</section>
+</section>
+<section id="sec-E06-a3" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E06-a3">A3 Fuel use (A3.5-A3.9, road engineer model)</h2>
+<p><em>Mitigation adjustments; the rest of A3 is in <a href="./E04_energy_demand.html">E4</a>.</em></p>
+<section id="eqi-A3-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A3-5">A3.5 Road engineer model, data</h3>
+<p><strong>In words.</strong> The country data of the road engineer model: shares of road fuel use by vehicle class, fuel economy, ownership, distance per vehicle, EV shares, vehicle prices and duties, import and used-vehicle shares, charging stations and ownership saturation, for the data years, and base-year road fuel use split by vehicle class.</p>
+<p><span class="math display">\[
+Q_{c,f} = sh_{c,f}\,F_{rod,f,t_0}, \quad L_{c,f} = Q_{c,f}\,\lambda_f / 10^9, \quad sh_{lgt,f} = 1 - \textstyle\sum_{c \ne lgt} sh_{c,f}, \quad x_{c,t} = \text{data of year } t \ (\text{"" outside the data years})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trshf}, \mathtt{trfe}, \mathtt{trown}, \mathtt{trvkd}, \mathtt{trevp}, \mathtt{trevo}, \mathtt{trdut}, \mathtt{trimp}, \mathtt{trusd}, \mathtt{trchs}, \mathtt{trsat}, \mathtt{trfeb}, \mathtt{trcpp}, \mathtt{trfen}, \mathtt{trvp}; \quad \mathtt{trp.bsh}_{c,f}, \ \mathtt{trp.tax}_c, \ \mathtt{trp.bus}, \ \mathtt{trp.*}
+\]</span></p>
+<p><strong>Over:</strong> vehicle classes <span class="math inline">\(c\)</span> (passenger cars, light vehicles, freight vehicles, 2-3 wheelers, buses), road fuels <span class="math inline">\(f\)</span> (gasoline, diesel, LPG, gas), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. Country data by year (shares of road fuel use by vehicle class, fuel economy, ownership per thousand people, distance per vehicle, EV shares of purchases and of the stock, duties, import and used-vehicle shares, charging stations, ownership saturation) exist for the data years only (TrYr: 2022-2025); vehicle prices hold their last value; BEV fuel economy and the charging cost follow global paths. The parameters are the transport parameters (TransportParams), the road rows of the fuel | subsector table (gj, lambda = litres per ktoe, CO2 per litre, elasticities, AEEI, base-year use), duties and VAT of the customs data year, import shares of the import data year, range anxiety (Transport3, fitted values where the country has them).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 5 rows 3611-3816 (TransportParams, Transport1, Transport2, Transport3, TransportPaths, Manual inputs BEV fuel economy)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.block.prepare</code>, <code>cpat_model.mitigation.road.equations.bev_usage</code>, <code>cpat_model.mitigation.road.equations.cost_per_km</code></p>
+</section>
+<section id="eqi-A3-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A3-6">A3.6 Road engineer model, vehicle stock and ownership</h3>
+<p><strong>In words.</strong> The vehicle stock of each class: retirements from the average stock over the vehicle life, ownership demand from a Gompertz curve in GDP per capita with partial adjustment and growth limits, and purchases that fill the gap, split between new and used vehicles. Charging stations and range anxiety evolve with the electric vehicle stock.</p>
+<p><span class="math display">\[
+S^{o}_{c,t} = \begin{cases} S^{data}_{c,t} &amp; \text{data year} \\ S^{cl}_{c,t-1} &amp; \text{otherwise} \end{cases}, \quad R_{c,t} = \min\!\left(\tfrac{1}{N_c}\,\overline{S^{o}_{c}}^{(n)},\ S^{o}_{c,t}\right), \quad O^{*}_t = \bar{S}\,(1-\phi_t)\,e^{a\,e^{b\,y^{pc}_t/1000}}\,J_{t-1}, \quad O_t = \min\!\left(O_{t-1}(1+g), \max\!\left(O_{t-1}(1-d), \mu O^{*}_t + (1-\mu) O_{t-1}\right)\right), \quad P_t = O_t - \textstyle\sum_c (S^{o}_{c,t} - R_{c,t}), \quad S^{cl}_{c,t} = S^{o}_{c,t} - R_{c,t} + s_{c,t} P_t
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{tropn}, \mathtt{tropu}, \mathtt{tropf}, \mathtt{tropc}; \ \mathtt{travn}, \mathtt{trretn}, \mathtt{traftn}; \ \mathtt{trjhp}, \mathtt{trjjp}, \mathtt{trgtp}, \mathtt{trdemp}, \mathtt{trdmcp}, \mathtt{trbyt}, \mathtt{trbytn}, \mathtt{trbytu}; \ \mathtt{trbuyn}, \mathtt{trplgn}, \mathtt{trclon} \ (\text{and the freight, 2-3 wheeler rows}); \ \mathtt{trsta}, \mathtt{trmku}, \mathtt{trpev}, \mathtt{trra}
+\]</span></p>
+<p><strong>Over:</strong> vehicle classes <span class="math inline">\(c\)</span> (new and used passenger vehicles, freight, 2-3 wheelers; ICEV and BEV), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (vehicles per thousand people). Retirements: the average stock of the last <span class="math inline">\(n = \min(N_c, t - t_0 + 1)\)</span> years over the life <span class="math inline">\(N_c\)</span>. Ownership demand: Gompertz in GDP per capita after the GDP feedback (a = gomp_a, b = own_gomp_b), scaled by the actual/expected ratio <span class="math inline">\(J\)</span> of the data years, partial adjustment <span class="math inline">\(\mu\)</span> (own_adj), growth and decline bounds; freight takes its share <span class="math inline">\(\phi\)</span> of the saturation level, falling with income towards fre_share_target; 2-3 wheelers follow a hump in income (cyc_peak_inc, cyc_scale). Purchases split new/used by the used-vehicle share; in data years the gap to the data stock closes the balance (trplg). Charging stations grow with the BEV stock and fall with their cost (charging-station subsidy); the charging mark-up falls with the EV share of the stock; range anxiety is held for TrRALag years, then falls with the stations.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 5 rows 3839-3999, 4236-4249 (trsps to trstdc, tropn to trbevm, trcss to trra, trjhp to trbytu)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.block.step</code>, <code>cpat_model.mitigation.road.equations.charging_cost</code>, <code>cpat_model.mitigation.road.equations.charging_markup</code></p>
+</section>
+<section id="eqi-A3-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A3-7">A3.7 Road engineer model, total cost of ownership and EV choice</h3>
+<p><strong>In words.</strong> The total cost of ownership per km of combustion-engine and electric vehicles: the purchase price with taxes, subsidies and the feebate, depreciation, insurance, maintenance, fuel or electricity, the distance tax and, for electric vehicles, range anxiety, discounted at a rate that falls with income. A logit on these costs gives purchase shares after the data years.</p>
+<p><span class="math display">\[
+K = \textstyle\sum_{i=1}^{N} \frac{v_{i}}{(1+r)^i}, \quad TCO = d P + \frac{P - dP}{N - 1}\,\frac{1 - (1+r)^{-(N-1)}}{r} + SV + \frac{P\,\iota}{r}\left(1 - (1+r)^{-(n+1)}\right)\theta + m K + \left(\frac{p}{fe} + \tau_{km}\right) K, \quad c = \frac{TCO}{K}, \quad s^{ICE} = \frac{1}{1 + e^{-k (c^{BEV} - c^{ICE}) / \bar{c}}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trdkmpasi} = -PV(\mathtt{trdisc}, N, \mathtt{trvkna}); \ \mathtt{trppip}, \mathtt{trdppin}, \mathtt{tranpin}, \mathtt{trsvpin}, \mathtt{trimpin}, \mathtt{trfupin}, \mathtt{trtopin}, \mathtt{trpkpin}; \ \mathtt{trppbp} \ldots \mathtt{trpkpbn} \ (+ \mathtt{trra}); \ \mathtt{trppui} \ldots \mathtt{trpkpbu}; \ \mathtt{trtcav}, \mathtt{trlgn}, \mathtt{trshn}, \mathtt{trlgu}, \mathtt{trshu}, \mathtt{trevsh}; \ \mathtt{trfbvpi}, \mathtt{trpvp}, \mathtt{tradvpi}, \mathtt{trcuep}, \mathtt{trvatbp}, \mathtt{trsubp}, \mathtt{trdtxp}
+\]</span></p>
+<p><strong>Over:</strong> vehicle classes (new and used passenger vehicles, freight, 2-3 wheelers), ICEV and BEV, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. Purchase price P with duties x import share, VAT, ad-valorem taxes (baseline or policy), BEV subsidies and the feebate (CO2 intensity minus the pivot, average or manual, times the feebate rate and the discounted distance); first-year depreciation d, annuity of the rest over N - 1 years, salvage value SV, insurance (rate iota, factor theta = ins_factor), maintenance m per km, fuel or electricity (with the charging mark-up) per km plus the distance tax; BEVs add range anxiety. The discount rate falls with GDP per capita between disc_max and disc_min. In data years the purchase shares are the data’s; the logit gives them afterwards (k by vehicle class). Excel-AI uses the ICEV’s discounted distance in the freight BEV feebate (row 4197) and the BEV’s capital cost with the ICEV’s insurance and maintenance for plug-in hybrids (row 4175).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 5 rows 4081-4233, 4250-4263, 4318-4323, 4352-4357</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.block.step</code>, <code>cpat_model.mitigation.road.equations.anxiety_of_used</code>, <code>cpat_model.mitigation.road.equations.bev_subsidy</code></p>
+</section>
+<section id="eqi-A3-8" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A3-8">A3.8 Road engineer model, fuel economy, distance and fuel use</h3>
+<p><strong>In words.</strong> New-vehicle fuel economy improves with the fuel price (including the feebate) and autonomous efficiency, and the stock follows as vehicles are replaced; distance per vehicle responds to the cost per km and to income. Vehicles times distance give vehicle-km, and vehicle-km over fuel economy give fuel use, calibrated to the base-year energy balance.</p>
+<p><span class="math display">\[
+fe^{new}_t = fe^{new}_{t-1}\left(\frac{p_t + \beta_t e}{p_{t-1} + \beta_{t-1} e}\right)^{|\epsilon_F|}(1+\alpha), \quad fe^{st}_t = fe^{new}_t\,\tau + fe^{st}_{t-1}(1-\tau), \quad v_t = v_{t-1}\left(\frac{c_t}{c_{t-1}}\right)^{\epsilon_U}\left(\frac{y^{pc}_t}{y^{pc}_{t-1}}\right)^{\epsilon_Y}, \quad B_{c,f,t} = V_{c,f,t}\,v_{c,f,t}\,\kappa_c / 1000, \quad F_{c,f,t} = B_{c,f,t} / fe^{st}_{c,f,t}, \quad \kappa_c = \frac{\sum_f F^{bal}_{f,t_0} w_{c,f}}{\sum_f F_{c,f,t_0} w_{c,f}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trfn}, \mathtt{trfna}, \mathtt{trint}, \mathtt{trfso}, \mathtt{trfsc}, \mathtt{trvku0}, \mathtt{trbkm0}, \mathtt{trfu0}; \ \mathtt{trbu}, \mathtt{trcq}, \mathtt{trdfp}, \mathtt{trdff}, \mathtt{trdfc}; \ \mathtt{trvkc}, \mathtt{trbkm}, \mathtt{trfup}, \mathtt{trelp}, \mathtt{trfuf}, \mathtt{trelf}, \mathtt{trfuc}, \mathtt{trelc}; \ \mathtt{trbusf}, \mathtt{trbusel}; \ \mathtt{tricp}, \mathtt{tricn}, \mathtt{trico}, \mathtt{tricw}, \mathtt{trveh}
+\]</span></p>
+<p><strong>Over:</strong> vehicle classes <span class="math inline">\(c\)</span>, fuels <span class="math inline">\(f\)</span> (gasoline, diesel, LPG, gas, plug-in hybrid, electricity), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. New-vehicle fuel economy responds to the fuel price with the feebate (<span class="math inline">\(\beta\)</span> the feebate rate, <span class="math inline">\(e\)</span> the fossil CO2 per litre); the stock turns over at <span class="math inline">\(\tau\)</span> (passenger: 1 / the weighted ownership life; freight, 2-3 wheelers: 1 / life). ICE fuel shares of purchases follow the TCO ratio of the fuel (own elasticity) and of the other fuels (cross elasticity), then the stock shares turn over. Distance per vehicle is the data’s in data years, then responds to the cost per km and to GDP per capita; the base year calibrates distance to the energy balance (trbu, trcq: held after the base year). Buses: base-year bus fuel use scaled with passenger fuel use.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 5 rows 4003-4078, 4264-4522</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._fuel_use</code>, <code>cpat_model.mitigation.road.block._ice_shares</code>, <code>cpat_model.mitigation.road.block._year</code>, <code>cpat_model.mitigation.road.block.step</code></p>
+</section>
+<section id="eqi-A3-9" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A3-9">A3.9 Road engineer model, results</h3>
+<p><strong>In words.</strong> The results of the road engineer model: road fuel use calibrated to the base-year energy balance, with biofuels following gasoline and diesel; it replaces road fuel use and road electricity demand when the engineer model is selected. Distance, fuel use and road shares also go to the transport co-benefits module.</p>
+<p><span class="math display">\[
+F^{rod}_{f,t} = F_{f,t}\,\gamma_f \ (\gamma_f = F^{bal}_{f,t_0} / F_{f,t_0}), \quad F^{rod}_{bio,t} = B^{g}_{t_0} \frac{F^{rod}_{gso,t}}{F^{bal}_{gso,t_0}} + B^{d}_{t_0} \frac{F^{rod}_{die,t}}{F^{bal}_{die,t_0}}, \quad r_{f,t} = \frac{F_{rod,f,t}}{F_{all,f,t}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{trcf2}, \mathtt{trcf2e}, \mathtt{trkt}_f, \mathtt{trbio}, \mathtt{trkte}, \mathtt{trsum}; \ \mathtt{trkmp}, \mathtt{trfcp}, \mathtt{trafg}, \mathtt{trafo}, \mathtt{trafe}, \mathtt{trvht}; \ \mathtt{trrafp}, \mathtt{trraff}, \mathtt{trrafc}; \ \mathtt{trq}, \mathtt{tran.rsh}
+\]</span></p>
+<p><strong>Over:</strong> road fuels <span class="math inline">\(f\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. Road fuel use of the engineer model in ktoe, calibrated to the base-year balance (electricity only if recon_ele); it replaces road fuel use of section 6 and road electricity demand of section 4 where TrModel = Engineer (tr.sw = 1; Coded CPAT since 1.1.0p1.4; Egypt’s shipped scenarios use the elasticity model). Distance, fuel use and stock-average fuel economy by vehicle class, the range-anxiety fit targets of the data years, and road fuel use with its share of total use (trq, tran.rsh) go to the transport co-benefits module.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 5 rows 4525-4616</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.road.block._fuel_use</code>, <code>cpat_model.mitigation.road.block._results</code>, <code>cpat_model.mitigation.road.block.results</code>, <code>cpat_model.mitigation.road.equations.average_economy</code></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./E05_power_ets_cbam.html" class="pagination-link" aria-label="E5 Power sector, ETS, CBAM and green investment">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">E5 Power sector, ETS, CBAM and green investment</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./E07_emissions_cobenefits.html" class="pagination-link" aria-label="E7 Emissions, NDCs and co-benefits">
+        <span class="nav-page-text">E7 Emissions, NDCs and co-benefits</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

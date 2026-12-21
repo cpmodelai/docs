@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>E2 Inputs, scenarios and policies – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./E03_prices.html" rel="next">
+<link href="./E01_overview.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E02_inputs_policies.html">E2 Inputs, scenarios and policies</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-E02-assumptions" id="toc-sec-E02-assumptions" class="nav-link active" data-scroll-target="#sec-E02-assumptions">Implementation assumptions</a></li>
+  <li><a href="#sec-E02-m1" id="toc-sec-E02-m1" class="nav-link" data-scroll-target="#sec-E02-m1">M1 Policies</a>
+  <ul class="collapse">
+  <li><a href="#eqi-M1-1" id="toc-eqi-M1-1" class="nav-link" data-scroll-target="#eqi-M1-1">M1.1 Policy path (linear from a start to a target level)</a></li>
+  <li><a href="#eqi-M1-2" id="toc-eqi-M1-2" class="nav-link" data-scroll-target="#eqi-M1-2">M1.2 National carbon tax per tonne</a></li>
+  <li><a href="#eqi-M1-3" id="toc-eqi-M1-3" class="nav-link" data-scroll-target="#eqi-M1-3">M1.3 New carbon tax and ETS cost by sector</a></li>
+  <li><a href="#eqi-M1-4" id="toc-eqi-M1-4" class="nav-link" data-scroll-target="#eqi-M1-4">M1.4 Shadow price of non-pricing policies by sector</a></li>
+  <li><a href="#eqi-M1-5" id="toc-eqi-M1-5" class="nav-link" data-scroll-target="#eqi-M1-5">M1.5 Fuel price reform path</a></li>
+  <li><a href="#eqi-M1-6" id="toc-eqi-M1-6" class="nav-link" data-scroll-target="#eqi-M1-6">M1.6 Social cost of carbon</a></li>
+  <li><a href="#eqi-M1-7" id="toc-eqi-M1-7" class="nav-link" data-scroll-target="#eqi-M1-7">M1.7 Phase-out factor of subsidies and price controls</a></li>
+  <li><a href="#eqi-M1-8" id="toc-eqi-M1-8" class="nav-link" data-scroll-target="#eqi-M1-8">M1.8 Methane fee</a></li>
+  <li><a href="#eqi-M1-9" id="toc-eqi-M1-9" class="nav-link" data-scroll-target="#eqi-M1-9">M1.9 Carbon tax coverage by sector and fuel</a></li>
+  <li><a href="#eqi-M1-10" id="toc-eqi-M1-10" class="nav-link" data-scroll-target="#eqi-M1-10">M1.10 ETS price floor</a></li>
+  <li><a href="#eqi-M1-11" id="toc-eqi-M1-11" class="nav-link" data-scroll-target="#eqi-M1-11">M1.11 New ETS cap with offsets, price and revenue factor</a></li>
+  <li><a href="#eqi-M1-12" id="toc-eqi-M1-12" class="nav-link" data-scroll-target="#eqi-M1-12">M1.12 Existing excise kept</a></li>
+  <li><a href="#eqi-M1-13" id="toc-eqi-M1-13" class="nav-link" data-scroll-target="#eqi-M1-13">M1.13 VAT normalisation share and the general VAT rate</a></li>
+  <li><a href="#eqi-M1-14" id="toc-eqi-M1-14" class="nav-link" data-scroll-target="#eqi-M1-14">M1.14 Non-energy price instruments</a></li>
+  <li><a href="#eqi-M1-15" id="toc-eqi-M1-15" class="nav-link" data-scroll-target="#eqi-M1-15">M1.15 Consumer subsidy phase-out by price line</a></li>
+  <li><a href="#eqi-M1-16" id="toc-eqi-M1-16" class="nav-link" data-scroll-target="#eqi-M1-16">M1.16 Carbon tax enhancement and output-based feebate by sector</a></li>
+  <li><a href="#eqi-M1-17" id="toc-eqi-M1-17" class="nav-link" data-scroll-target="#eqi-M1-17">M1.17 Continuation of a policy path after its target year</a></li>
+  <li><a href="#eqi-M1-18" id="toc-eqi-M1-18" class="nav-link" data-scroll-target="#eqi-M1-18">M1.18 Methane fee path</a></li>
+  <li><a href="#eqi-M1-19" id="toc-eqi-M1-19" class="nav-link" data-scroll-target="#eqi-M1-19">M1.19 Full Pigouvian taxation (AddEfficientTaxes = Yes)</a></li>
+  <li><a href="#eqi-M1-20" id="toc-eqi-M1-20" class="nav-link" data-scroll-target="#eqi-M1-20">M1.20 Upstream taxes (limestone, gas feedstock, HFC imports, nitrogen fertiliser)</a></li>
+  <li><a href="#eqi-M1-21" id="toc-eqi-M1-21" class="nav-link" data-scroll-target="#eqi-M1-21">M1.21 Non-energy cut share with the upstream rows, no double pricing</a></li>
+  </ul></li>
+  <li><a href="#sec-E02-a1" id="toc-sec-E02-a1" class="nav-link" data-scroll-target="#sec-E02-a1">A1 Policies</a>
+  <ul class="collapse">
+  <li><a href="#eqi-A1-1" id="toc-eqi-A1-1" class="nav-link" data-scroll-target="#eqi-A1-1">A1.1 ETS fast price estimate</a></li>
+  <li><a href="#eqi-A1-2" id="toc-eqi-A1-2" class="nav-link" data-scroll-target="#eqi-A1-2">A1.2 Pigouvian taxes and existing pre-tax wedges</a></li>
+  <li><a href="#eqi-A1-3" id="toc-eqi-A1-3" class="nav-link" data-scroll-target="#eqi-A1-3">A1.3 Pigouvian store (stored air value, road costs and concentration coefficients)</a></li>
+  <li><a href="#eqi-A1-4" id="toc-eqi-A1-4" class="nav-link" data-scroll-target="#eqi-A1-4">A1.4 C2 intensity-based ETS (benchmarks by sector)</a></li>
+  <li><a href="#eqi-A1-5" id="toc-eqi-A1-5" class="nav-link" data-scroll-target="#eqi-A1-5">A1.5 C3 sector feebates and the carbon prices by sector</a></li>
+  <li><a href="#eqi-A1-6" id="toc-eqi-A1-6" class="nav-link" data-scroll-target="#eqi-A1-6">A1.6 Carbon prices of the CBAM products and the wedges of their parent sub-sectors</a></li>
+  <li><a href="#eqi-A1-7" id="toc-eqi-A1-7" class="nav-link" data-scroll-target="#eqi-A1-7">A1.7 Output, trade and capacity of the CBAM products</a></li>
+  <li><a href="#eqi-A1-8" id="toc-eqi-A1-8" class="nav-link" data-scroll-target="#eqi-A1-8">A1.8 Emissions of the CBAM products and the CBAM paid to the EU</a></li>
+  <li><a href="#eqi-A1-9" id="toc-eqi-A1-9" class="nav-link" data-scroll-target="#eqi-A1-9">A1.9 Uptake of the measures (costed SISEPUEDE transformations)</a></li>
+  <li><a href="#eqi-A1-10" id="toc-eqi-A1-10" class="nav-link" data-scroll-target="#eqi-A1-10">A1.10 Energy effects of the measures and the scalars applied in place</a></li>
+  <li><a href="#eqi-A1-11" id="toc-eqi-A1-11" class="nav-link" data-scroll-target="#eqi-A1-11">A1.11 Non-energy effects of the measures</a></li>
+  <li><a href="#eqi-A1-12" id="toc-eqi-A1-12" class="nav-link" data-scroll-target="#eqi-A1-12">A1.12 Public investment ledger of the measures</a></li>
+  <li><a href="#eqi-A1-13" id="toc-eqi-A1-13" class="nav-link" data-scroll-target="#eqi-A1-13">A1.13 The CBAM products as fuel use of their parent sub-sector (tool mode)</a></li>
+  <li><a href="#eqi-A1-14" id="toc-eqi-A1-14" class="nav-link" data-scroll-target="#eqi-A1-14">A1.14 The steel route mix</a></li>
+  <li><a href="#eqi-A1-15" id="toc-eqi-A1-15" class="nav-link" data-scroll-target="#eqi-A1-15">A1.15 The measures and CBAM overlap</a></li>
+  <li><a href="#eqi-A1-16" id="toc-eqi-A1-16" class="nav-link" data-scroll-target="#eqi-A1-16">A1.16 Page F3 Green spending - the items’ capex and subsidy paths</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E02_inputs_policies.html">E2 Inputs, scenarios and policies</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-E02" class="quarto-section-identifier">E2 Inputs, scenarios and policies</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The equations of <a href="./02_inputs_policies.html">chapter 2</a>, each in words, with its implementation assumptions, where Excel-AI computes it and the CPAT Python function that implements it (37 equations). The summary: <a href="./S_summary_equations.html#sec-S02">section S2</a>.</em></p>
+<section id="sec-E02-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E02-assumptions">Implementation assumptions</h2>
+<p><em>The assumptions the implementation makes in this part of the model, beyond the equations below (the implementation notes of <a href="./02_inputs_policies.html#sec-notes-02">chapter 2</a> explain them).</em></p>
+<ul>
+<li>Every policy is a path set per scenario: 0 before its start year, linear from the start level to the target level in the target year, with <span class="math inline">\(\max(T_1 - T_0, 1)\)</span> in the denominator so that a target year equal to the start year divides by 1 (<a href="./E02_inputs_policies.html#eqi-M1-1">M1.1</a>).</li>
+<li>After its target year a path is held at the target level (Constant) or continues the line (Linear), by the path’s own continuation flag; Linear is the default of every flag (<code>ExtendCarbonPriceBeyondOutro</code>, <code>FprCont</code>, <code>MPCont</code>, <code>TrDtCont</code>, <code>TrCsCont</code>) (<a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a>, <a href="./E02_inputs_policies.html#eqi-M1-18">M1.18</a>).</li>
+<li>The target year is the first year in which a phase-in is fully in place; the model derives its other years from it (<a href="./E02_inputs_policies.html#eqi-M1-7">M1.7</a>, <a href="./E02_inputs_policies.html#eqi-M1-13">M1.13</a>, <a href="./E02_inputs_policies.html#eqi-M1-15">M1.15</a>, <a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a>).</li>
+<li>The carbon price path is real unless the inputs are nominal, in which case it is made real with the CPI index of the year (<a href="./E02_inputs_policies.html#eqi-M1-2">M1.2</a>).</li>
+<li>Carbon tax coverage is one input per sector and fuel (<code>CTCov_&lt;Sector&gt;_&lt;Fuel&gt;</code>); a cell not covered takes the exemption phase-out share; the sector rate reads the largest coverage of its fuels (<a href="./E02_inputs_policies.html#eqi-M1-9">M1.9</a>, <a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a>).</li>
+<li>Where a sector is covered by the new ETS, the carbon tax does not apply to it; the ETS cost by sector is the tax-equivalent permit price times the coverage and the share not allocated free (<a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a>).</li>
+<li>The free (output-based) part of the ETS price, the regulations and the carbon tax’s output-based feebate act through the shadow price on the efficiency margin only and raise no revenue; the legacy explicit feebate rates and their coverage are not read (<a href="./E02_inputs_policies.html#eqi-M1-4">M1.4</a>, <a href="./E02_inputs_policies.html#eqi-M1-16">M1.16</a>).</li>
+<li>The fuel price reform (excise) path is set per price line; after the target year it continues the line, grows at the path’s average annual rate (Percentage) or is held, by its flag (<a href="./E02_inputs_policies.html#eqi-M1-5">M1.5</a>, <a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a>).</li>
+<li>Subsidy and price-control phase-outs reach their end share and stay there; a policy scenario takes the larger of its own share and the baseline’s; price controls use the consumer-subsidy shares (issue I48) (<a href="./E02_inputs_policies.html#eqi-M1-7">M1.7</a>, <a href="./E02_inputs_policies.html#eqi-M1-15">M1.15</a>).</li>
+<li>The methane fee applies in policy scenarios only; the carbon tax is added to it where <code>CTforMethane</code> is on (<a href="./E02_inputs_policies.html#eqi-M1-8">M1.8</a>, <a href="./E02_inputs_policies.html#eqi-M1-18">M1.18</a>).</li>
+<li>The ETS price is at least the floor once the new ETS applies; offsets count while their price is at most the floor or the previous year’s permit price, and earn the government nothing (<a href="./E02_inputs_policies.html#eqi-M1-10">M1.10</a>, <a href="./E02_inputs_policies.html#eqi-M1-11">M1.11</a>).</li>
+<li>The ETS cap and the fast price estimate read the baseline CO2 of the covered sectors from a stored scenario-1 table (sheet BaselineCO2; <code>inputs/baseline_co2.csv</code> of the edition) (<a href="./E02_inputs_policies.html#eqi-A1-1">A1.1</a>, <a href="./E02_inputs_policies.html#eqi-M1-11">M1.11</a>).</li>
+<li>The Pigouvian charges read stored module values per country (<code>inputs/pigouvian_store.csv</code>), because a live link to the air pollution and transport co-benefits modules would be circular; a country the store lacks has no air or road charge (issue MId6) (<a href="./E02_inputs_policies.html#eqi-A1-2">A1.2</a>, <a href="./E02_inputs_policies.html#eqi-A1-3">A1.3</a>, <a href="./E02_inputs_policies.html#eqi-M1-19">M1.19</a>).</li>
+<li>Inputs are read by <code>NameOfParameter</code>, in legacy units: eight percentage inputs hold whole numbers (30 for 30%) and are divided where legacy divides (issue I85).</li>
+<li>Each policy input is read from its scenario’s own column; the inputs that act as run settings (results year, last historical price year, social cost of carbon settings, pass-through choice, price floor) have one value for every scenario (<a href="./E08_revenue_macro_gdp.html#eqi-M0-2">M0.2</a>, <a href="./E02_inputs_policies.html#eqi-M1-6">M1.6</a>).</li>
+</ul>
+</section>
+<section id="sec-E02-m1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E02-m1">M1 Policies</h2>
+<p><em>Core equations.</em></p>
+<p>Every policy is a path from a start year to a target year, set per scenario.</p>
+<section id="eqi-M1-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-1">M1.1 Policy path (linear from a start to a target level)</h3>
+<p><strong>In words.</strong> The generic shape of a policy: zero before the start year, then a straight line from the start level to the target level reached in the target year. Carbon taxes, fuel price reforms, fees and phase-outs are all written as such paths; after the target year the path is held flat unless the input says it continues (<a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a>).</p>
+<p><span class="math display">\[
+\Lambda(t; T_0, T_1, x_0, x_1) = \begin{cases} 0 &amp; t &lt; T_0 \\ x_0 + (x_1 - x_0)\,\dfrac{t - T_0}{\max(T_1 - T_0,\,1)} &amp; t \ge T_0 \end{cases}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{path}(t;\ \mathtt{start\_year},\ \mathtt{target\_year},\ \mathtt{start\_level},\ \mathtt{target\_level})
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (the methodology describes the paths in words). Held flat after <span class="math inline">\(T_1\)</span> unless the input says the path continues.</p>
+<p><strong>Excel-AI:</strong> Equations.md section 0 (Λ, Λ̄)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.policies.equations.policy_path</code></p>
+</section>
+<section id="eqi-M1-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-2">M1.2 National carbon tax per tonne</h3>
+<p><strong>In words.</strong> The national carbon tax in USD per tonne of CO2 for each year: the policy path (<a href="./E02_inputs_policies.html#eqi-M1-1">M1.1</a>) from the carbon price start year to its target year, converted to real terms with the CPI index when the inputs are nominal. It is the economy-wide rate that <a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a> applies sector by sector.</p>
+<p><span class="math display">\[
+NCT_t = \Lambda(t; T_0, T_1, x_0, x_1)\,\nu_t
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cptraj}_t = \mathtt{path}(t;\ \mathtt{CPIntro},\ \mathtt{CPOutro},\ \mathtt{CPLevelStart},\ \mathtt{CPLevelTarget})\cdot \mathtt{infl}_t
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(\nu_t\)</span> is the CPI index (US CPI of the results year over year <span class="math inline">\(t\)</span>) if the inputs are nominal, else 1 (Excel-AI notation).</p>
+<p><strong>Excel-AI:</strong> E1</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.equations.carbon_price</code>, <code>cpat_model.mitigation.policies.equations.carbon_price_years</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Prices &gt; Notation (<span class="math inline">\(NCT\)</span>)</p>
+</section>
+<section id="eqi-M1-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-3">M1.3 New carbon tax and ETS cost by sector</h3>
+<p><strong>In words.</strong> The carbon price each sector faces from new policies: the national carbon tax times the sector’s tax coverage on the part of the sector outside the new ETS, and the (tax-equivalent) ETS permit price on the part inside it, net of the share of permits allocated free. <a href="./E03_prices.html#eqi-M2-4">M2.4</a> turns these per-tonne rates into prices per unit of energy.</p>
+<p><span class="math display">\[
+NCT_{s,t} = NCT_t\,\varphi_{NCT,s}\,(1 - \kappa_{s,t}), \qquad NETSP_{s,t} = \tilde{p}^{E}_t\,\kappa_{s,t}\,(1 - \omega_{s,t})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ctr}_{s,t} = \mathtt{cptraj}_t\,\mathtt{ctcov}_{s}\,(1 - \mathtt{etsc}_{s,t}), \qquad \mathtt{etr}_{s,t} = \mathtt{ets.pe}_t\,\mathtt{etsc}_{s,t}\,(1 - \mathtt{obr}_{s,t})
+\]</span></p>
+<p><strong>Over:</strong> sectors <span class="math inline">\(s\)</span> (power and the 16 subsectors)</p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(\kappa_s\)</span> new-ETS coverage, <span class="math inline">\(\omega_s\)</span> share allocated free (output-based), <span class="math inline">\(\tilde{p}^E\)</span> the tax-equivalent ETS price (Excel-AI notation; methodology <span class="math inline">\(NETSP\)</span> is the national ETS price). Where the new tax complements an existing ETS, <span class="math inline">\(\varphi_{NCT,s}\)</span> is one minus the existing ETS coverage.</p>
+<p><strong>Excel-AI:</strong> E5, E6, E13-E15</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.equations.carbon_tax_rate</code>, <code>cpat_model.mitigation.policies.equations.ets_coverage</code>, <code>cpat_model.mitigation.policies.equations.ets_rate</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Prices &gt; Notation (<span class="math inline">\(NCT\)</span>, <span class="math inline">\(NETSP\)</span>, <span class="math inline">\(\varphi_{NCT/ETS}\)</span>)</p>
+</section>
+<section id="eqi-M1-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-4">M1.4 Shadow price of non-pricing policies by sector</h3>
+<p><strong>In words.</strong> The shadow price per tonne of CO2 that stands for non-pricing policies in each sector: the regulatory shadow price of a main scenario with shadow pricing, plus the ETS price on the permits allocated free and the carbon tax’s feebate (<a href="./E02_inputs_policies.html#eqi-M1-16">M1.16</a>). It acts only on the efficiency margin of fuel use (<a href="./E04_energy_demand.html#eqi-M3-1">M3.1</a>) and raises no revenue.</p>
+<p><span class="math display">\[
+\Sigma_{s,t} = reg_{s,t} + \tilde{p}^{E}_t\,\kappa_{s,t}\,\omega_{s,t}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{shpx}_{s,t} = \mathtt{reg}_{s,t} + \mathtt{ets.pe}_t\,\mathtt{etsc}_{s,t}\,\mathtt{obr}_{s,t}, \qquad \mathtt{reg}_{s,t} = \mathtt{cp.shd}_t\,\mathtt{regadj}\,\mathtt{regc}_{s}
+\]</span></p>
+<p><strong>Over:</strong> sectors <span class="math inline">\(s\)</span></p>
+<p><strong>Implementation assumptions:</strong> Plus the carbon tax’s feebate (its output-based rebate share, times SPPEffAdjFeebates; the carbon tax coverage equation). It is the only feebate on this margin: the legacy explicit feebate rates and their coverage are not read (Excel-AI 2.0.6); road’s feebate is the vehicle feebate of the engineer road model. <span class="math inline">\(reg\)</span>: under a main scenario with shadow pricing (MTInputs ScenarioSelected; table of main scenarios), the shadow carbon price (<span class="math inline">\(\Lambda\)</span> less the explicit price) times the efficiency adjustment of the scenario, in the sectors it covers. The shadow price acts on the efficiency margin only (<a href="./E04_energy_demand.html#eqi-M3-1">M3.1</a>); it raises no revenue.</p>
+<p><strong>Excel-AI:</strong> E3, E16</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.equations.explicit_and_shadow</code>, <code>cpat_model.mitigation.policies.equations.regulation_price</code>, <code>cpat_model.mitigation.policies.equations.shadow_price</code></p>
+</section>
+<section id="eqi-M1-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-5">M1.5 Fuel price reform path</h3>
+<p><strong>In words.</strong> The path of the new excise (fuel price reform) of each price line, such as coal and gas by user, electricity, oil products and biomass: zero before the start year, rising linearly to the target level, and afterwards held, continued linearly or grown at a constant rate. It is the new excise that enters the after-tax price (<a href="./E03_prices.html#eqi-M2-4">M2.4</a>).</p>
+<p><span class="math display">\[
+FPR_{c,t} = \begin{cases} 0 &amp; t &lt; T_0 \\ x_0 + j\,(t - T_0) &amp; t &lt; T_1 \text{ or the path continues linearly} \\ x_1 \text{ (or } p\,(1+k)^{t - T_1 + 1} \text{ if it continues by a rate)} &amp; \text{otherwise} \end{cases}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fpr}_{c,t},\quad \mathtt{fprj}_c = \frac{\mathtt{fpr.f}_c - \mathtt{fpr.s}_c}{\mathtt{FprOutro} - \mathtt{FprIntro}},\quad \mathtt{fprk}_c = \left(\frac{\mathtt{fpr.f}_c}{\mathtt{fpr.s}_c}\right)^{1/(T_1 - T_0)} - 1,\quad \mathtt{fprp}_c = \mathtt{fpr.s}_c + \mathtt{fprj}_c\,\max(T_1 - T_0 - 1, 0)
+\]</span></p>
+<p><strong>Over:</strong> price fuels <span class="math inline">\(c\)</span> (coal and gas by power, residential, industry; electricity residential and industry; oil products and biomass)</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. The path after the target year follows ExtendCarbonPriceBeyondOutro: Linear* continues the line, Percentage grows at the rate <span class="math inline">\(k\)</span> from <span class="math inline">\(p\)</span>, otherwise held at <span class="math inline">\(x_1\)</span>. Where the start is zero the rate divides by <span class="math inline">\(x_0 + j\)</span>.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 2 (fprj, fprk, fprp, fpra, fpr)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.policies.equations.fuel_price_reform</code></p>
+</section>
+<section id="eqi-M1-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-6">M1.6 Social cost of carbon</h3>
+<p><strong>In words.</strong> The paths of the social cost of carbon, national and global, each chosen among a target-consistent price, the Ricke et al.&nbsp;(2018) estimates, a manual path and the US EPA value, growing at a constant rate. They value climate damage in the Pigouvian taxes (<a href="./E02_inputs_policies.html#eqi-A1-2">A1.2</a>), the welfare gains (<a href="./E08_revenue_macro_gdp.html#eqi-A8-5">A8.5</a>) and the efficient prices (<a href="./E08_revenue_macro_gdp.html#eqi-A8-6">A8.6</a>).</p>
+<p><span class="math display">\[
+SCC^{tgt}_t = SCC^{*}\,(1+g)^{t - T^{*}}, \quad SCC^{R}_t = SCC^{R}\,(1+g)^{t - t_0}, \quad SCC^{EPA}_t = SCC^{EPA}\,(1+g)^{t - t_0}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{scc}_{nat,t},\ \mathtt{scc}_{glo,t} \in \{\mathtt{scc}_{tgt,t},\ \mathtt{scc}_{rkn|rkg,t},\ \mathtt{scc}_{man,t},\ \mathtt{scc}_{epa,t}\}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. Target-consistent price, Ricke et al.&nbsp;(2018) national or global (sheet SCC, by discount rate and elasticity), manual path, US EPA; the national and global SCC are chosen by NSCCSource and GSCCSource (read from the baseline column).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 2 (scc)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.policies.equations.scc_path</code></p>
+</section>
+<section id="eqi-M1-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-7">M1.7 Phase-out factor of subsidies and price controls</h3>
+<p><strong>In words.</strong> The factor that phases out producer subsidies, consumer subsidies and price controls: 1 until the phase-out starts, then falling linearly over the phase-out period to one minus the share to be removed. Applied to each price fuel, it scales down the subsidy or the price-control wedge in the price block.</p>
+<p><span class="math display">\[
+\phi_{k,t} = \max\!\left(1 - \bar{s}_k,\ 1 - \bar{s}_k\,\frac{t - T_k}{\max(N_k, 1)}\right) \text{ if the phase-out is on and } t &gt; T_k;\ 1 \text{ otherwise}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{pof}_{k,t};\quad \mathtt{csf}_{c,t} = 1 - \mathtt{csi}_c\,(1 - \mathtt{pof}_{cs,t}),\quad \mathtt{pcf}_{c,t} = 1 - \mathtt{pci}_c\,(1 - \mathtt{pof}_{pc,t}),\quad \mathtt{psf}_{f,t} = 1 - \mathtt{psi}_f\,(1 - \mathtt{pof}_{ps,t})
+\]</span></p>
+<p><strong>Over:</strong> phase-outs <span class="math inline">\(k\)</span>: producer subsidies, consumer subsidies, price controls; price fuels <span class="math inline">\(c\)</span> or producer fuels <span class="math inline">\(f\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. The baseline uses the baseline switch, period and share; a policy scenario its own switch and period and the larger of the two shares. Price controls are on only where the policy switch is on (and, in the baseline, the baseline switch too); they use the consumer-subsidy shares (Excel-AI issue I48).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 2 (po.on, po.n, po.sh, pof, csf, pcf, psf)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.equations.phaseout_factor</code>, <code>cpat_model.mitigation.policies.equations.subsidy_factor</code>, <code>cpat_model.mitigation.prices.equations.price_control_wedge</code>, <code>cpat_model.mitigation.prices.equations.reform_wedge</code></p>
+</section>
+<section id="eqi-M1-8" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-8">M1.8 Methane fee</h3>
+<p><strong>In words.</strong> The methane fee per tonne of CO2-equivalent: the fee path in policy scenarios, plus the national carbon tax where the carbon tax also applies to methane. It drives methane abatement and the methane fee revenue (<a href="./E07_emissions_cobenefits.html#eqi-A7-3">A7.3</a>); <a href="./E02_inputs_policies.html#eqi-M1-18">M1.18</a> gives its current form with the continuation flag.</p>
+<p><span class="math display">\[
+MF_t = \Lambda(t; T_0, T_1, x_0, x_1)\,\mathbb{1}[o \ne B] + NCT_t\,\mathbb{1}[\text{carbon tax applies to methane}]
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{mfee}_t = \mathtt{mfee.p}_t\,\mathbb{1}[o &gt; 1] + \mathtt{cptraj}_t\,\mathbb{1}[\mathtt{CTforMethane}]
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. The fee path continues linearly after its target year.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 2 (mfee.p, mfee)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.policies.equations.methane_fee</code></p>
+</section>
+<section id="eqi-M1-9" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-9">M1.9 Carbon tax coverage by sector and fuel</h3>
+<p><strong>In words.</strong> Which sector and fuel cells the carbon tax covers: 1 for a covered cell, otherwise the exemption phase-out factor, so exempt cells can be brought in over time. A sector’s coverage is the largest over its fuels; each fuel’s coverage relative to it scales the tax per unit of energy, the power-sector tax and covered CO2.</p>
+<p><span class="math display">\[
+\varphi_{e,f,t} = \begin{cases} 1 &amp; \text{cell } (e, f) \text{ covered} \\ \chi_t &amp; \text{otherwise} \end{cases}, \qquad \varphi_{e,t} = \max_f \varphi_{e,f,t}, \qquad \tilde\varphi_{e,f,t} = \varphi_{e,f,t} / \varphi_{e,t}\ (0 \text{ if } \varphi_{e,t} = 0)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ctcov}_{e,f},\quad \mathtt{ctcov}_{e} = \max_f \mathtt{ctcov}_{e,f},\quad \mathtt{ctcs}_{e,f} = \mathtt{ctcov}_{e,f} / \mathtt{ctcov}_{e}
+\]</span></p>
+<p><strong>Over:</strong> coverage sectors <span class="math inline">\(e\)</span> (power and the 16 subsectors), fuels <span class="math inline">\(f\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.35: one input per sector x fuel, CTCov_<sector>_<fuel>; was a fuel switch x a sector switch). <span class="math inline">\(\chi_t\)</span> is the exemption phase-out (exph). The sector rate ctr (<a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a>) reads <span class="math inline">\(\varphi_e\)</span>; the tax per GJ (ctxnew), the power tax (xac) and the covered CO2 (covct) read <span class="math inline">\(\tilde\varphi_{e,f}\)</span>.</fuel></sector></p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (ctcov, ctcs)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._carbon_tax_coverage</code>, <code>cpat_model.mitigation.policies.equations.coverage_of_sector</code>, <code>cpat_model.mitigation.policies.equations.coverage_share</code>, <code>cpat_model.mitigation.policies.equations.exemption_phaseout</code></p>
+</section>
+<section id="eqi-M1-10" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-10">M1.10 ETS price floor</h3>
+<p><strong>In words.</strong> The price floor of the new ETS: a linear path from the floor’s start level to its target level, applied once the new ETS is in force and held at the target unless the floor is set to continue. The permit price never falls below it (<a href="./E02_inputs_policies.html#eqi-M1-11">M1.11</a>).</p>
+<p><span class="math display">\[
+\underline{p}_t = o_t \left(F_0 + (F_1 - F_0)\,\tau_t\right), \qquad \tau_t = \frac{t - T_0}{\max(1, T_1 - T_0)}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ets.fl}_t = \mathtt{ets.on}_t\,(\mathtt{ETSFloorStart} + (\mathtt{ETSFloorTarget} - \mathtt{ETSFloorStart})\,\mathtt{ets.flt}_t)
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.36-1.9.37). <span class="math inline">\(\tau_t\)</span> is capped at 1 unless the floor continues linearly (ETSFloorCont); <span class="math inline">\(o_t\)</span> is 1 once the new ETS applies.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (ets.flt, ets.fl)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._ets_floor</code>, <code>cpat_model.mitigation.policies.equations.ets_floor</code></p>
+</section>
+<section id="eqi-M1-11" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-11">M1.11 New ETS cap with offsets, price and revenue factor</h3>
+<p><strong>In words.</strong> The new ETS: the cap of each year, enlarged by offsets when they are cheap enough (their price at most the floor or last year’s permit price); the permit price, the fast estimate on this cap (<a href="./E02_inputs_policies.html#eqi-A1-1">A1.1</a>), at least the floor and adjusted for volatility; and the revenue factor, the part of the permit value the government earns, since offsets earn nothing.</p>
+<p><span class="math display">\[
+\mathit{ofs}_t = 1 + o_t \max(0, s^{off})\,\mathbb{1}[p^{off} \le \max(\underline{p}_t, \tilde{p}^E_{t-1})], \quad \mathit{cap}_t = B_t (1 + \Delta_t)\,\mathit{ofs}_t, \quad \tilde{p}^E_t = \max(p^E_t, \underline{p}_t)\,v, \quad \mathit{rf}_t = \frac{1}{v\,\max(1, \mathit{ofs}_t)}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ets.ofs},\ \mathtt{ets.ofp} = 1/\max(1, \mathtt{ets.ofs}),\ \mathtt{ets.cap},\ \mathtt{ets.est},\ \mathtt{ets.p},\ \mathtt{ets.pe},\ \mathtt{ets.rf} = \mathtt{ets.ofp}/\mathtt{ets.vadj},\ \mathtt{ets.ofc} = \mathtt{ets.cap}\,(1 - \mathtt{ets.ofp})\,\mathtt{ETSOffsetPrice}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.36-1.9.43). Offsets (share <span class="math inline">\(s^{off}\)</span> of the cap, price <span class="math inline">\(p^{off}\)</span>) count while their price is at most the floor or the previous year’s permit price, so the model runs year by year; the price estimate is EQ-A1.1 on the cap with offsets; offsets earn the government nothing (rf); ofc is the offsets’ cost (memo).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (ets.ofs, ets.ofp, ets.cap, ets.pe, ets.rf, ets.ofc)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._ets_market</code>, <code>cpat_model.mitigation.policies.equations.ets_market</code></p>
+</section>
+<section id="eqi-M1-12" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-12">M1.12 Existing excise kept</h3>
+<p><strong>In words.</strong> The share of the existing positive excise kept on each price line and on electricity once the new carbon price comes in: where the fuel’s existing taxes are kept, it falls linearly from the carbon price start year to the replacement year by the share replaced; otherwise it is zero. The excise not kept leaves the price line and electricity (<a href="./E05_power_ets_cbam.html#eqi-M4-8">M4.8</a>).</p>
+<p><span class="math display">\[
+\xi_{c,t} = \mathbb{1}[\text{keep existing taxes of the fuel}]\left(1 - r\,\min\!\left(1, \max\!\left(0, \frac{t - T_0 + 1}{\max(1, T_r - T_0 + 1)}\right)\right)\right)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{xtf}_{c,t}
+\]</span></p>
+<p><strong>Over:</strong> price lines <span class="math inline">\(c\)</span> and electricity</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.37, 1.9.43). <span class="math inline">\(r\)</span> ExciseReplace, <span class="math inline">\(T_0\)</span> the carbon price start year, <span class="math inline">\(T_r\)</span> ExciseReplaceYear. The positive existing excise not kept is removed from the price line (pcsw, <a href="./E03_prices.html#eqi-M2-1">M2.1</a> block) and from electricity (xte, <a href="./E05_power_ets_cbam.html#eqi-M4-8">M4.8</a>).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (xtf)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._existing_excise_kept</code>, <code>cpat_model.mitigation.policies.equations.excise_kept</code>, <code>cpat_model.mitigation.prices.equations.reform_wedge</code></p>
+</section>
+<section id="eqi-M1-13" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-13">M1.13 VAT normalisation share and the general VAT rate</h3>
+<p><strong>In words.</strong> Two inputs of VAT normalisation: for each fuel where it is chosen, the share of the gap to the general VAT rate that is closed, rising linearly from the start year over the phase-in period; and the general VAT rate (WEO, held at its last historical value). <a href="./E03_prices.html#eqi-M2-8">M2.8</a> and <a href="./E05_power_ets_cbam.html#eqi-M4-9">M4.9</a> use them to raise fuel and electricity VAT towards the general rate.</p>
+<p><span class="math display">\[
+\nu_{f,t} = \min\!\left(1, \max\!\left(0, \frac{t - T_f + 1}{\max(1, N_f)}\right)\right) \text{ where chosen, else } 0; \qquad \bar{v}_t = VAT^{WEO}_{\min(t, T_{hist})}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{vnf}_{f,t},\quad \mathtt{vatg}_t
+\]</span></p>
+<p><strong>Over:</strong> fuels with the option (coal, gas, gasoline, diesel, LPG, kerosene, electricity)</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.44).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (vatg, vnf)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._vat_normalisation_share</code>, <code>cpat_model.mitigation.policies.equations.vat_normalisation</code>, <code>cpat_model.mitigation.prices.block._general_vat</code></p>
+</section>
+<section id="eqi-M1-14" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-14">M1.14 Non-energy price instruments</h3>
+<p><strong>In words.</strong> The price instruments on non-energy greenhouse gases (industrial processes, agriculture, waste, land use): a tax, a subsidy per tonne abated and, for land use, Article 5 payments, phased in over their period; and the share of emissions cut, from an abatement curve calibrated to the share abatable at a reference price. <a href="./E07_emissions_cobenefits.html#eqi-M7-3">M7.3</a> and <a href="./E08_revenue_macro_gdp.html#eqi-M6-4">M6.4</a> use them.</p>
+<p><span class="math display">\[
+\rho_{j,t} = \min\!\left(1, \frac{t - T_j + 1}{\max(1, N_j)}\right) (0 \text{ before } T_j), \quad P_{j,t} = (\tau_j + \sigma_j + a_j)\,\rho_{j,t}, \quad c_{j,t} = 1 - \exp\!\left(\ln(1 - \theta_j)\,\frac{\max(0, P_{j,t})}{\bar{P}}\right)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ner}_{j,t},\ \mathtt{nep}_{j,t},\ \mathtt{nec}_{j,t}
+\]</span></p>
+<p><strong>Over:</strong> non-energy GHG categories <span class="math inline">\(j\)</span> (industrial processes, agriculture, waste, land use)</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.50): tax <span class="math inline">\(\tau_j\)</span>, subsidy per tonne abated <span class="math inline">\(\sigma_j\)</span>, Article 5 payments <span class="math inline">\(a_j\)</span> (land use only); the cut follows a semi-elastic abatement curve calibrated to the share <span class="math inline">\(\theta_j\)</span> abatable at <span class="math inline">\(\bar{P}\)</span> (NeShare, NeRefPrice; IPCC AR6 WGIII). Since 2.2.5 (user 2026-12-14: the non-energy cuts follow the measures methodology), with the measures layer on (MsmModule) the curve is off for agriculture, waste and land use (<span class="math inline">\(c_{j,t} = 0\)</span>): their price <span class="math inline">\(P_{j,t}\)</span> drives the measures’ transformations (<a href="./E02_inputs_policies.html#eqi-A1-9">A1.9</a>), with their costs (<a href="./E02_inputs_policies.html#eqi-A1-12">A1.12</a>).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (ner, nep, nec)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._non_energy_instruments</code>, <code>cpat_model.mitigation.policies.equations.non_energy_cut</code>, <code>cpat_model.mitigation.policies.equations.non_energy_price</code>, <code>cpat_model.mitigation.policies.equations.non_energy_ramp</code></p>
+</section>
+<section id="eqi-M1-15" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-15">M1.15 Consumer subsidy phase-out by price line</h3>
+<p><strong>In words.</strong> The consumer-subsidy phase-out of each price line in policy scenarios, with its own start year, period and share to remove (at least the baseline share): the factor falls linearly from 1 to one minus that share. It scales the consumer-subsidy wedge of the line’s price; the baseline keeps the general factor of <a href="./E02_inputs_policies.html#eqi-M1-7">M1.7</a>.</p>
+<p><span class="math display">\[
+\bar{s}_c = \max(s^{BA}, s_c), \qquad \phi^{cs}_{c,t} = 1 - \bar{s}_c \min\!\left(1, \frac{t - T_c}{\max(N_c, 1)}\right) \text{ if on and } t &gt; T_c;\ 1 \text{ otherwise (policy scenarios; the baseline: } \phi_{cs,t})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{csp}_{c,t};\quad \mathtt{csf}_{c,t} = 1 - \mathtt{csi}_c\,(1 - \mathtt{csp}_{c,t})
+\]</span></p>
+<p><strong>Over:</strong> price lines <span class="math inline">\(c\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.36; 1.9.56): each line with its own start year, period and share to phase out (ConsSubYear_, ConsSubYears_, ConsSubShare_), at least the baseline share (ShareofConsSubPhaBA).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (csp, csf)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._consumer_subsidy_lines</code>, <code>cpat_model.mitigation.policies.equations.consumer_subsidy_line</code></p>
+</section>
+<section id="eqi-M1-16" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-16">M1.16 Carbon tax enhancement and output-based feebate by sector</h3>
+<p><strong>In words.</strong> Extends <a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a> with sector-specific options: the sector’s carbon tax rate is scaled by its enhancement factor and the output-based rebate share is taken off; the rebated part becomes a revenue-neutral feebate per tonne. The feebate raises no revenue and enters the shadow price (<a href="./E02_inputs_policies.html#eqi-M1-4">M1.4</a>), so it acts on the efficiency margin only.</p>
+<p><span class="math display">\[
+NCT_{s,t} = NCT^{x}_t\,\varphi_{NCT,s}\,(1 - \kappa_{s,t})\,k_s\,(1 - o_s), \qquad FB_{s,t} = NCT^{x}_t\,\varphi_{NCT,s}\,(1 - \kappa_{s,t})\,k_s\,o_s, \qquad \Sigma_{s,t} \mathrel{+}= a\,FB_{s,t}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ctr}_{s,t} = \mathtt{cpx}_t\,\mathtt{ctcov}_{s}\,(1 - \mathtt{etsc}_{s,t})\,\mathtt{CtScale}_s\,(1 - \mathtt{CtObr}_s), \qquad \mathtt{ctfb}_{s,t} = \mathtt{cpx}_t\,\mathtt{ctcov}_{s}\,(1 - \mathtt{etsc}_{s,t})\,\mathtt{CtScale}_s\,\mathtt{CtObr}_s, \qquad \mathtt{shpx}_{s,t} \mathrel{+}= \mathtt{ctfb}_{s,t}\,\mathtt{SPPEffAdjFeebates}
+\]</span></p>
+<p><strong>Over:</strong> coverage sectors <span class="math inline">\(s\)</span> (power and the 16 subsectors)</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.61, D7). <a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a> with the sector’s enhancement <span class="math inline">\(k_s\)</span> (<code>CtScale_&lt;Sector&gt;</code>, 1 where the scenario set has none) and its output-based rebate share <span class="math inline">\(o_s\)</span> (<code>CtObr_&lt;Sector&gt;</code>, 0 where none); <span class="math inline">\(NCT^x\)</span> is the explicit carbon price (cpx: the national tax where the main scenario prices explicitly). The rebated part is the feebate <span class="math inline">\(FB_s\)</span> ($/tCO2, revenue-neutral; <span class="math inline">\(NCT_{s,t}\,o_s/(1-o_s)\)</span> below <span class="math inline">\(o_s = 1\)</span> and the whole rate at <span class="math inline">\(o_s = 1\)</span>, the tax row being 0: Excel-AI 2.2.2, TODO 000BG G4, was 0; since 2.2.3 the tax formula times <span class="math inline">\(o_s\)</span>, with no division): it raises no revenue and enters the shadow price (M1.4) at the feebate share of the efficiency margin <span class="math inline">\(a\)</span> (SPPEffAdjFeebates), so it acts on the efficiency margin only. The feebate rows of the C2 page (fb) are read by nothing since 1.9.61 and are 0 in M1.4. Where the tax complements an existing ETS, <span class="math inline">\(\varphi_{NCT,s}\)</span> is one minus the existing ETS coverage (as <a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a>).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (ctr, ctfb, shpx)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.equations.carbon_tax_rate</code>, <code>cpat_model.mitigation.policies.equations.shadow_price</code></p>
+</section>
+<section id="eqi-M1-17" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-17">M1.17 Continuation of a policy path after its target year</h3>
+<p><strong>In words.</strong> The common rule for a policy path after its target year: zero before the start year, linear from the start to the target level, then either continuing the line (Linear, the default) or held at the target (Constant). It applies, each with its own flag, to the excise reform, the methane fee, the distance tax, the charging-station subsidy and the carbon tax.</p>
+<p><span class="math display">\[
+x_t = \begin{cases} 0 &amp; t &lt; T_0 \\ x_0 + \dfrac{x_1 - x_0}{\max(T_1 - T_0, 1)}\,(t - T_0) &amp; T_0 \le t \le T_1 \text{ or Linear} \\ x_1 &amp; t &gt; T_1,\ \text{Constant} \end{cases}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fpr}_{l,t} \ (\mathtt{FprCont}), \quad \mathtt{mfee.p}_t \ (\mathtt{MPCont}), \quad \mathtt{trdtx}_{v,t} \ (\mathtt{TrDtCont}), \quad \mathtt{trcss}_t \ (\mathtt{TrCsCont}), \quad \mathtt{cptraj}_t \ (\mathtt{ExtendCarbonPriceBeyondOutro})
+\]</span></p>
+<p><strong>Over:</strong> the policy paths with a start year, a target year and a continuation flag</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI 2.0.2 (user 2026-11-17: Linear the default of every flag). The excise follows its own flag FprCont (until 2.0.1 the carbon tax’s switch); the methane fee MPCont (until 2.0.1 always linear); the distance tax TrDtCont (a falling path allowed; until 2.0.1 capped by the target) and the charging-station subsidy TrCsCont (kept within 0-1). Implemented in EQ-M5.4 and EQ-M5.5 for the road paths.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (fpr, mfee.p; LAMBDAs FPRPATH, PATH), section 5b (LAMBDAs DISTTAX, CSRAMP)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._fpr</code>, <code>cpat_model.mitigation.policies.block.prepare</code>, <code>cpat_model.mitigation.policies.equations.carbon_price</code>, <code>cpat_model.mitigation.policies.equations.carbon_price_years</code></p>
+</section>
+<section id="eqi-M1-18" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-18">M1.18 Methane fee path</h3>
+<p><strong>In words.</strong> The methane fee per tonne: the fee path of <a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a> with its own continuation flag, applied in policy scenarios, plus the national carbon tax where the carbon tax also applies to methane. It drives methane abatement and the methane fee revenue (<a href="./E07_emissions_cobenefits.html#eqi-A7-3">A7.3</a>).</p>
+<p><span class="math display">\[
+MF_t = \Lambda(t; T_0, T_1, m_0, m_1; \text{MPCont}) \ \text{(M1.17)}, \qquad MF^{tot}_t = MF_t\,[n &gt; 1] + NCT_t\,[\text{CTforMethane}]
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{mfee.p}_t = \mathtt{PATH}(t, \mathtt{MPIntro}, \mathtt{MPOutro}, \mathtt{MPLevelStart}, \mathtt{MPLevelTarget}, \mathtt{MPCont} = \text{Linear}), \quad \mathtt{mfee}_t
+\]</span></p>
+<p><strong>Over:</strong> years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI 2.0.2: the continuation flag MPCont (until 2.0.1 linear after the target year whatever the page said).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (mfee.p, mfee)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.policies.block._mfee</code></p>
+</section>
+<section id="eqi-M1-19" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-19">M1.19 Full Pigouvian taxation (AddEfficientTaxes = Yes)</h3>
+<p><strong>In words.</strong> Full Pigouvian taxation, when chosen: the target tax on each price line is the fuel price reform plus the Pigouvian tax (air pollution, climate if chosen, road externalities), and the new tax is what this adds above the existing taxes, never negative and never above the target. It applies in policy scenarios and lifts prices towards their efficient level.</p>
+<p><span class="math display">\[
+G_{l,t} = R_{l,t} + P_{l,t}, \qquad N_{l,t} = [n &gt; 1]\,\min\!\big(G_{l,t},\ \max(0,\ G_{l,t} - X_{l,t}\,g_l)\big)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ntxg}_{l,t} = \mathtt{fpr}_{l,t} + \mathtt{pigx}_{l,t}, \qquad \mathtt{ntxb}_{l,t} = [n &gt; 1]\min(\mathtt{ntxg}, \max(0, \mathtt{ntxg} - \mathtt{xpre}\,\mathtt{gj}))
+\]</span></p>
+<p><strong>Over:</strong> price lines <span class="math inline">\(l\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI R3.7, R3.9. <span class="math inline">\(R\)</span> the fuel price reform (excise), <span class="math inline">\(P\)</span> the Pigouvian tax (pigx: air pollution, climate if ClimateEffTax, road externalities, phased in), <span class="math inline">\(X\)</span> the existing taxes before the policy ($/GJ), <span class="math inline">\(g\)</span> GJ per price unit. Coded CPAT 2.0.2: implemented (until 2.0.1 an error); the fuel prices are prepared again with it (pigouvian.reprice).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (ntxg, ntxb)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.pigouvian.block._ntx</code>, <code>cpat_model.mitigation.pigouvian.block.prepare</code>, <code>cpat_model.mitigation.pigouvian.equations.net_new_excise</code>, <code>cpat_model.mitigation.pigouvian.equations.pre_tax_wedges</code></p>
+</section>
+<section id="eqi-M1-20" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-20">M1.20 Upstream taxes (limestone, gas feedstock, HFC imports, nitrogen fertiliser)</h3>
+<p><span class="math display">\[
+U_{u,t} = \Lambda(t; T_{0,u}, T_{1,u}, P_{0,u}, P_{1,u}), \qquad Z_{u,t} = U_{u,t}\ \text{(partial adjustment On: EQ-M3.7, the T of its curve)}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{utx}_{u,t} = \mathtt{PATH}(t, \mathtt{UtxIntro\_u}, \mathtt{UtxOutro\_u}, \mathtt{UtxStart\_u}, \mathtt{UtxTarget\_u}), \quad \mathtt{utz}_{u,t}
+\]</span></p>
+<p><strong>Over:</strong> upstream rows <span class="math inline">\(u\)</span> (lime, feed, hfc, fert)</p>
+<p><strong>Implementation assumptions:</strong> Build plan 2.3-2.5 (2026-12-20): coverage rows of the carbon tax table; level 0, the default, is no tax. UtxCredit_u (default Yes) credits the tax against the CBAM obligation of the products it covers (lime: clinker; feed: ammonia, urea, ammonium nitrate). The CCS rebate option is not built.</p>
+<p><strong>Excel-AI:</strong> Mitigation policy rows utx, utz; carbon price override ct.ovr, ct.ovu</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.policies.upstream.path</code></p>
+</section>
+<section id="eqi-M1-21" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M1-21">M1.21 Non-energy cut share with the upstream rows, no double pricing</h3>
+<p><span class="math display">\[
+c_u = 1 - \exp\!\big(\ln(1 - s^{ne}_j)\,\max(0, Z_u)/P^{ref}\big), \qquad \mathit{necu}_j = \sum_u s_u c_u + (1 - S_j)\,\mathit{nec}_j
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{necu}_{j,t}, \quad j \in \{\mathtt{ipr}, \mathtt{agr}\}
+\]</span></p>
+<p><strong>Over:</strong> categories <span class="math inline">\(j\)</span></p>
+<p><strong>Implementation assumptions:</strong> Build plan 2.6. <span class="math inline">\(s_u\)</span> the row’s share of its category (lime 0.40, feed 0.10, HFC the F-gas share of ipr, fert 0.12 of agr); <span class="math inline">\(S_j\)</span> the shares of the rows priced in the year, plus the CBAM products’ process emissions their process tick prices and, with the measures layer on and MsmReachIppu &gt; 0, the IPPU measures’ shares. The generic price NeTax_j acts on the rest only.</p>
+<p><strong>Excel-AI:</strong> GHG block rows utc, utp, nesm, nesk, nesr, necu</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.emissions.block._taken_shares</code>, <code>cpat_model.mitigation.emissions.block._upstream_nec</code>, <code>cpat_model.mitigation.policies.upstream.composite</code></p>
+</section>
+</section>
+<section id="sec-E02-a1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E02-a1">A1 Policies</h2>
+<p><em>Mitigation adjustments.</em></p>
+<p>To complete: ETS (coverage, benchmarks, cap, semi-elasticity, fast price estimate, override, volatility adjustment: E4-E13); fuel-price reform path (E2); feebates (E3); existing carbon pricing growth (E17); methane fee (E18); exemptions (E18a); subsidy and price-control phase-outs; Pigouvian components (R3).</p>
+<section id="eqi-A1-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-1">A1.1 ETS fast price estimate</h3>
+<p><strong>In words.</strong> A quick estimate of the new ETS permit price: the price at which the baseline CO2 of the covered sectors would fall to the cap, given the semi-elasticity of emissions to the price (adjusted for volatility); zero when the ETS is off or the cap does not bind. It sets the permit price of <a href="./E02_inputs_policies.html#eqi-M1-11">M1.11</a>.</p>
+<p><span class="math display">\[
+\hat{p}^{E}_t = \frac{\ln(cap_t / bce_t)}{\bar{\sigma}_t\,V} \quad \text{if the ETS is on and } 0 &lt; cap_t &lt; bce_t,\ \bar{\sigma}_t &lt; 0;\ 0 \text{ otherwise}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ets.est}_t = \frac{\ln(\mathtt{ets.cap}_t / \mathtt{ets.bce}_t)}{\mathtt{ets.se}_t\cdot \mathtt{ets.vadj}}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. <span class="math inline">\(bce\)</span> is the baseline CO2 of the covered sectors: Excel-AI’s stored scenario-1 values (sheet BaselineCO2), read as data until the baseline pass computes them (user 2026-10-29).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> E7-E11</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.block._ets_market</code>, <code>cpat_model.mitigation.policies.block._ets_se</code>, <code>cpat_model.mitigation.policies.equations.ets_cap_change</code>, <code>cpat_model.mitigation.policies.equations.ets_covered_emissions</code></p>
+</section>
+<section id="eqi-A1-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-2">A1.2 Pigouvian taxes and existing pre-tax wedges</h3>
+<p><strong>In words.</strong> The Pigouvian tax per unit of each price code: the air pollution damage per unit (the value of averted PM2.5 times concentration coefficients and emission factors), the climate cost at the social cost of carbon if chosen, and road accident, congestion and damage costs, phased in; also the existing pre-tax wedges that <a href="./E02_inputs_policies.html#eqi-M1-19">M1.19</a> compares against.</p>
+<p><span class="math display">\[
+mc^{ap}_{s,f,t} = v_t \sum_{p,i} \kappa_{m(s),p,i}\,e^{i}_{p,s,f}\ (\text{base } i = 0 \text{ and final } i = 1 \text{, weighted by } w_t), \quad \tau^{pig}_{c,t} = \phi_t\left(\overline{mc}^{ap}_{c,t} + [\text{ClimateEffTax}]\,SCC_t\,ef_c + mc^{tr}_{c,t}\right)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{airpol.mc}_{s,f}, \ \mathtt{pig.ap}_c, \ \mathtt{cc.code}_c, \ \mathtt{pig.tr}_c = \textstyle\sum_k \mathtt{pig.trb}_{k}\,\mathtt{pig.trg}_{k}, \ \mathtt{pigx}_c = \mathtt{pig.phi}\,(\cdots), \ \mathtt{xcpb}_c, \ \mathtt{xpre}_c = \mathtt{txo} + \mathtt{pcsw} + \mathtt{ppcw} + \mathtt{xcpb}
+\]</span></p>
+<p><strong>Over:</strong> subsectors <span class="math inline">\(s\)</span> and fuels <span class="math inline">\(f\)</span> (air pollution), price codes <span class="math inline">\(c\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (Mitigation section 2, rows 185-418). Air pollution: the value of averted PM2.5 <span class="math inline">\(v_t\)</span> (air pollution module, stored per country: tab FromAP of the standalone workbook, the BaselineCO2 store block of the unified one, <a href="./E02_inputs_policies.html#eqi-A1-3">A1.3</a>; the base year reads the next year) times the module’s concentration coefficients <span class="math inline">\(\kappa\)</span> of the source (road, ground level, food, other; coal, gas and other power plants) times the combustion factors, per GJ; by price code weighted by base-year fuel use (residential coal only above ApCoalResMin of buildings use), per unit for oil products. Transport: accident, congestion and road-damage cost per km (transport co-benefits module, stored per country, <a href="./E02_inputs_policies.html#eqi-A1-3">A1.3</a>) relative to the base year, times base-year fuel economy, the elasticity share of usage and the road share of the fuel. Climate: the national SCC times the generic CO2 factor (Inputs rows 316-322). <span class="math inline">\(\phi_t\)</span> phases the tax in over AddEfficientTaxesPhaseInYears from CPIntro. xcpb: existing carbon pricing against the year embedded in the price data. The tax enters ntxg only if AddEfficientTaxes = Yes (CPAT Python: mitigation/pigouvian/block.py, since 2.0.2).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 2 (rows 185-418)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.pigouvian.block._xcpb</code>, <code>cpat_model.mitigation.pigouvian.block.prepare</code>, <code>cpat_model.mitigation.pigouvian.equations.air_cost</code>, <code>cpat_model.mitigation.pigouvian.equations.climate_cost</code></p>
+</section>
+<section id="eqi-A1-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-3">A1.3 Pigouvian store (stored air value, road costs and concentration coefficients)</h3>
+<p><strong>In words.</strong> The stored values that the Pigouvian charges read, because a live link to the modules would be circular: the value of averted PM2.5 per unit of concentration, road accident, congestion and road-damage costs per vehicle-km, and the concentration coefficients by source and pollutant, computed for each country from a run of the baseline and the reference policy.</p>
+<p><span class="math display">\[
+v_t = \frac{W^{air}_{P,t}}{PM_{B,t} - PM_{P,t}}\ \ (v_t = v_{t^*} \text{ for } t &lt; t^*, \text{ the first year with } v \ne 0), \qquad c^{k}_{km,t} = c^{k}_{km,B,t}, \qquad \kappa^{PM2.5} = \kappa^{OPM} + \kappa^{pm2}, \quad \kappa^{BC} = \kappa^{bc} - \kappa^{OPM}, \quad \kappa^{OC} = r_{POM/OC}\,(\kappa^{POM} - \kappa^{OPM})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.vpm}_t = \mathtt{air\_vpm}_{2,t} = \frac{\mathtt{wel.air}_{2,t}}{\text{reduction of PM2.5}_{t}}, \quad \mathtt{tran.acc|con|rdm.km}_t = \mathtt{tran.}k\mathtt{.km}_{1,t}, \quad \mathtt{ef}|s|i:\ \mathtt{ap}i\mathtt{\_pm2} = \kappa_{opm} + \kappa_{pm2},\ \mathtt{ap}i\mathtt{\_bc} = \kappa_{bc} - \kappa_{opm},\ \mathtt{ap}i\mathtt{\_oc} = \mathtt{PomPerOC}\,(\kappa_{pom} - \kappa_{opm})
+\]</span></p>
+<p><strong>Over:</strong> countries of the edition; years <span class="math inline">\(t\)</span>; module sectors <span class="math inline">\(s\)</span> (cpp, gpp, opp, rod, gro, oth, foo), <span class="math inline">\(i \in \{0, 1\}\)</span> the base-year and final (EFEndYear) emission-factor column</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.0.1). The values the Pigouvian charges (<a href="./E02_inputs_policies.html#eqi-A1-2">A1.2</a>, <a href="./E08_revenue_macro_gdp.html#eqi-A8-3">A8.3</a>, <a href="./E08_revenue_macro_gdp.html#eqi-A8-4">A8.4</a>) read, stored per country because a live link would be circular: computed by Coded CPAT (data/scripts/build_pigouvian_store.py) from a run of scenarios 1 (<span class="math inline">\(B\)</span>) and 2 (the reference policy <span class="math inline">\(P\)</span>) and read from <code>&lt;edition&gt;/inputs/pigouvian_store.csv</code>. <span class="math inline">\(v_t\)</span>: the module’s value of averted PM2.5 (USD bn per ug/m3; <a href="./E10_air_pollution.html#eqi-P1-16">P1.16</a>), the leading years before the policy moves PM2.5 back-filled with the first nonzero value; road accident, congestion and road-damage costs per vehicle-km of scenario 1 of the transport co-benefits module (T1); the concentration coefficients per tonne of the method SourceAppSel (Manual-FASST not stored) in the FromAP ApEf layout (each coefficient in its own column <span class="math inline">\(i\)</span>, 0 in the other); NOx, SO2, VOC and CO as the module’s. Since 2.2.3 the store also holds the module’s concentration coefficients by pollutant and module sector (<code>kappa|&lt;pollutant&gt;</code>, the method SourceAppSel), and the standalone Mitigation workbook reads every value of the store on its tabs FromAP and FromTrans (air.vpm, the coefficients, ApEf, tran.*.km): its welfare co-benefits are the modules’ for every country (before: Egypt’s typed legacy values, other countries 0; I106, I188). Coded CPAT: a country or key the store lacks keeps the typed table (0 where none); a year the key lacks is missing. Excel-AI: the build stops when a country of the workbook lacks a key.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> BaselineCO2 stored block (excel_ai/unified direct_links.pig_store); standalone Mitigation: FromAP (air.vpm, ApKap, ApEf), FromTrans (tran.*.km), written by build.module_store</p>
+<p><strong>CPAT Python (module):</strong> <code>cpat_model.core.pigouvian_store</code></p>
+</section>
+<section id="eqi-A1-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-4">A1.4 C2 intensity-based ETS (benchmarks by sector)</h3>
+<p><span class="math display">\[
+\tau_t = \frac{t - T_0}{\max(1, T_1 - T_0)}, \quad b_t = b_0 + (b_1 - b_0)\max(0, \tau_t \text{ or } \min(1, \tau_t)), \quad o_{pow,t} = \min\left(1, \max\left(0, \frac{b_t}{\iota}\right)\right), \quad o_{g} = 1 - a_g\ (g = ind, res)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{bmkt.pow.ets}_t, \ \mathtt{bmk.pow.ets}_t, \ \mathtt{pint.pow} = \mathtt{gint}\cdot 1000, \ \mathtt{obr}_{s,t} = \min(1, \max(0, \mathtt{bmk}_t / \mathtt{pint})) \text{ (power)}, \ 1 - \mathtt{EtsAuct}_g, \quad \mathtt{etsc}_{s,t} = \mathtt{ets.on}_t\,[\mathtt{EtsIncl}_g]
+\]</span></p>
+<p><strong>Over:</strong> coverage sectors <span class="math inline">\(s\)</span> (power, the rest of industry, buildings, the CBAM industries’ sub-sectors, transport), their group <span class="math inline">\(g\)</span>; years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AD.5; page C2), under BenchApply (c23.on = 1): the free share of power is its benchmark <span class="math inline">\(b_t\)</span> (t/MWh: EtsBenchStart_Pow to EtsBench_Pow from EtsBenchIntro to EtsBenchOutro, then Constant or Linear, EtsBenchCont) over the grid’s CO2 intensity of the base year <span class="math inline">\(\iota\)</span> (0 where the intensity is 0); the rest of industry and buildings get 1 minus their auctioned share <span class="math inline">\(a_g\)</span> (EtsAuct_<g>); 2.2.5 (plan 9b point 5): the CBAM industries’ sub-sectors too, as the rest of industry (EtsAuct_Ind), their products correcting it with their own benchmarks (<a href="./E02_inputs_policies.html#eqi-A1-6">A1.6</a>). The ETS covers a sector where its In ETS? box is ticked (EtsIncl_<g>; the CBAM industries’ too; transport, without one, not covered), so C1 sets only the price; the carbon tax no longer steps aside where the ETS covers (prices add up). With BenchApply off every row keeps its <a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a> value (the C1 coverage ETSCov and free share).</g></g></p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (c23.on, pint, bmkt, bmk, obr, etsc, ctr)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.policies.equations.bench_path</code>, <code>cpat_model.mitigation.policies.equations.bench_years</code>, <code>cpat_model.mitigation.policies.equations.power_free_share</code></p>
+</section>
+<section id="eqi-A1-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-5">A1.5 C3 sector feebates and the carbon prices by sector</h3>
+<p><span class="math display">\[
+r_{g,t} = [\tau_t \ge 0]\,(r_{0,g} + (r_{1,g} - r_{0,g})\,(\tau_t \text{ or } \min(1, \tau_t))), \quad p_{g,t} = [\text{FebBenchApply}][\text{FebApply}_g]\,r_{g,t}, \quad w_{s,t} = p_{g,t}(1 - o^{F}_{g,t})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fbr}_g, \ \mathtt{fbo}_g, \ \mathtt{fbp}_g, \ \mathtt{fbw}_s = \mathtt{fbp}_g(1 - \mathtt{fbo}_g), \ \mathtt{etw}_s = \mathtt{etr}_s + \mathtt{fbw}_s + \mathtt{ebw}_s, \ \mathtt{etf.pow} = \mathtt{etr.pow} + \mathtt{fbw.pow}, \ \mathtt{rfs}_s = \frac{(\mathtt{etr}_s + \mathtt{ebw}_s)\,\mathtt{ets.rf} + \mathtt{fbw}_s}{\mathtt{etr}_s + \mathtt{ebw}_s + \mathtt{fbw}_s}, \ \mathtt{fcp}_s = \mathtt{ctr}_s + \mathtt{ctfb}_s + \mathtt{ets.pe}\,\mathtt{etsc}_s + \mathtt{fbp}_g, \ \mathtt{acp}_s = \mathtt{ctr}_s + \mathtt{etr}_s + \mathtt{fbw}_s + \mathtt{ebw}_s
+\]</span></p>
+<p><strong>Over:</strong> groups <span class="math inline">\(g\)</span> (pow, ind, res), coverage sectors <span class="math inline">\(s\)</span> (in group <span class="math inline">\(g\)</span>), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AD.5; page C3; 2.2.0: each group’s own FebApply switch). The rate path runs from Feb_Level_Start_<g> to Feb_Level_Target_<g> over the power feebate’s years (FebIntro_Pow to FebOutro_Pow, then FebCont). The rebated share <span class="math inline">\(o^F\)</span> is power’s pivot (FebBenchStart_Pow to FebBench_Pow, the path of <a href="./E02_inputs_policies.html#eqi-A1-4">A1.4</a>) over the grid intensity, and FebRebate_<g> for the rest of industry and buildings. The unrebated wedge <span class="math inline">\(w\)</span> enters the fuel price (the fuel rows read etw, power’s generation cost etf) and earns its full value as revenue (rfs: the ETS part at the revenue factor); the rebated part acts on the efficiency margin (shpx + fbp fbo SPPEffAdjFeebates). fcp and acp are the full and average carbon price by sector, fcpg and acpg their CO2-weighted means of the rest of industry and buildings (c23w the weights). ebw and sbw are the CBAM industries’ corrections (<a href="./E02_inputs_policies.html#eqi-A1-6">A1.6</a>).</g></g></g></p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (fbr, fbo, fbp, etf, shpx), section 17 (fbw, ebw, sbw, etw, rfs, fcp, acp, c23w, fcpg, acpg), sections 5-8 (ets, rnew), 12e (rpol ets, etp)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.cbam.block.prepare</code>, <code>cpat_model.mitigation.policies.equations.ets_revenue_factor</code>, <code>cpat_model.mitigation.policies.equations.feebate_rate</code></p>
+</section>
+<section id="eqi-A1-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-6">A1.6 Carbon prices of the CBAM products and the wedges of their parent sub-sectors</h3>
+<p><span class="math display">\[
+s_{0,p} = \frac{q_{0,p}\,\sigma_{f,p}}{E_{s,0}\,10^6} \min\left(1, \frac{0.95}{\sum_{p \in k} q_{0,p}\sigma_{f,p} / (E_{s,0} 10^6)}\right), \quad e_{0,p} = \sigma_{f,p} + \pi_k(\sigma_{np,p} + \sigma_{no,p}), \quad o_{p,t} = \min(1, \max(0, b_{k,t} / e_{0,p})), \quad P^{n}_{p,t} = \tau_{s,t} + p^{E}_{k,t}(1 - o^{E}_{p,t}) + p^{F}_{k,t}(1 - o^{F}_{p,t})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cbs0}, \ \mathtt{cbe0}, \ \mathtt{cbob}, \ \mathtt{cbof}, \ \mathtt{cbew} = \mathtt{c23.on}\,\mathtt{cbpe}(\mathtt{obr}_s - \mathtt{cbob}), \ \mathtt{cbsw}, \ \mathtt{cbfw} = \mathtt{cbfp}(1 - \mathtt{cbof}), \ \mathtt{cbpn}, \ \mathtt{cbpm}, \ \mathtt{cbna}, \ \mathtt{cbma}, \ \mathtt{cbdl}; \ \mathtt{fbw}_s, \mathtt{ebw}_s, \mathtt{sbw}_s = \sum_{p \in k} \mathtt{cbs0}_p (\mathtt{cbfw}, \mathtt{cbew}, \mathtt{cbsw})_p
+\]</span></p>
+<p><strong>Over:</strong> CBAM sectors <span class="math inline">\(k\)</span> (irn, cem, alu, amm) with parent sub-sectors <span class="math inline">\(s\)</span> (irn, cem, nfm, mch), products <span class="math inline">\(p\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AD.5; plan ETS_benchmark_CBAM_plan.md sections 4-6; Mitigation section 17). Each CBAM sector reads its page’s inputs (EtsProc, EtsBenchStart, EtsBench, FebApply, FebProc, FebBenchStart, FebBench, Feb_Level_Start, Feb_Level_Target): the C2 benchmark and C3 pivot follow power’s years (<a href="./E02_inputs_policies.html#eqi-A1-4">A1.4</a>), the C3 rate the power feebate’s (<a href="./E02_inputs_policies.html#eqi-A1-5">A1.5</a>). A product carries the share of its parent’s fuel CO2 its output makes at its fuel intensity (base year, scenario 1’s data; the shares of a sector capped at 0.95). The products’ ETS and feebate corrections, weighted by those shares, become the parent sub-sector’s wedges in the fuel price (fbw, ebw) and on the efficiency margin (sbw); fcp adds the sector’s C3 rate. The prices respond with partial adjustment (CbamAdjust).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 17 (cbpi, cbbe, cbbf, cbfr, cbfp, cbpe, cbsr, cbs0 to cbdl, fbw, ebw, sbw, etw, fcp)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.cbam.block.prepare</code>, <code>cpat_model.mitigation.cbam.equations.carve_out_share</code>, <code>cpat_model.mitigation.cbam.equations.partial_adjustment</code>, <code>cpat_model.mitigation.cbam.equations.rebated_share</code></p>
+</section>
+<section id="eqi-A1-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-7">A1.7 Output, trade and capacity of the CBAM products</h3>
+<p><span class="math display">\[
+Q^{b}_{p,t} = Q^{b}_{p,t-1}(1 + g^{I}_{t})^{\epsilon_{y,s}}, \quad Q^{u}_{p,t} = Q^{b}_{p,t}(1 + \delta_{p,t})^{\eta_p} \text{ (or the Armington trade model)}, \quad K_{p,t} = \max(K_{p,t-1}, Q^{u}_{p,t} / u_p), \quad Q_{p,t} = \min(Q^{u}_{p,t}, u_p K_{p,t-1}) \text{ without domestic build}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cbqt}, \ \mathtt{cbqb}, \ \mathtt{cbix}, \ \mathtt{cbms}, \ \mathtt{cbxe}, \ \mathtt{cbxr}, \ \mathtt{cbdb}, \ \mathtt{cbd}, \ \mathtt{cbqu}, \ \mathtt{cbk}, \ \mathtt{cbq}, \ \mathtt{cbm}, \ \mathtt{cbnb}
+\]</span></p>
+<p><strong>Over:</strong> products <span class="math inline">\(p\)</span> (parent sub-sector <span class="math inline">\(s\)</span>), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AD.5; plan sections 5 and 11). Baseline output is held at the data year’s (CbamDataYr) and then grows with scenario 1’s GDP index at the parent’s income elasticity of natural gas (tool mode: the CBAM Policy Tool’s growth g). The net cost share <span class="math inline">\(\delta\)</span> = cbna x cbe0 / price drives output at the output elasticity; with the trade model (CbamTradeModel On) imports and exports respond at the Armington elasticity. Capacity is built where needed (CbamDomesticBuild), else output is capped at u_max times last year’s capacity and the rest imported.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 17 (cbqt to cbnb)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.cbam.block.output</code>, <code>cpat_model.mitigation.cbam.equations.demand</code></p>
+</section>
+<section id="eqi-A1-8" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-8">A1.8 Emissions of the CBAM products and the CBAM paid to the EU</h3>
+<p><span class="math display">\[
+E^{f}_{p,t} = s_{0,p} E_{s,t} 10^6 \frac{Q_{p,t}}{Q^{u}_{p,t}} x_{p,t} \ (\text{own intensity: } Q_{p,t}\, i_{p} x_{p,t}), \quad E^{p}_{p,t} = Q_{p,t}(\sigma_{np} e^{-s_{np} z} + \sigma_{no} e^{-s_{no} z}), \quad o_{p,t} = P^{EU} [\phi_t &gt; 0] \max(0, e_{p,t} - b^{EU}_p(1 - \phi_t)), \quad L_{p,t} = X^{EU}_{p,t} \max(0, o_{p,t} - d\,\max(0, P^{n}_{p,t}) e^{c}_{p,t}) / 10^6
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cbfx}, \ \mathtt{cbef}, \ \mathtt{cbfm}, \ \mathtt{cbep}, \ \mathtt{cbei}, \ \mathtt{cbec}, \ \mathtt{cbed}, \ \mathtt{cbod}, \ \mathtt{cboa}, \ \mathtt{cboc}, \ \mathtt{cbo0}, \ \mathtt{cbcp}, \ \mathtt{cbl}, \ \mathtt{cbtl} = \sum_p \mathtt{cbl}_p, \ \mathtt{cbtcr}, \ \mathtt{cbtpd} \to \mathtt{ghg.all}, \ \mathtt{cbk*}
+\]</span></p>
+<p><strong>Over:</strong> products <span class="math inline">\(p\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AD.5; plan sections 6 and 11.4). Fuel CO2 is the product’s carve-out share of its parent’s CO2 of the year (CPAT’s own response), scaled by the fuel-intensity factor (the abatement fund, CbamFund); with its own intensity (cbow: tool mode, or no parent energy in the balance) it is output x the fuel CO2 per tonne in use i (cbfi: in tool mode the energy intensity x the parent’s CO2 per GJ, <a href="./E02_inputs_policies.html#eqi-A1-13">A1.13</a>, so the CO2 of the fuel use the products add to the parent’s rows; else sigma_f), the factor then also responding to the product’s price (2.2.3; was tool mode). cbfm is the change against scenario 1 of the products with no parent energy outside tool mode, which CPAT’s rows do not hold (cbtfm into ghg.all, 2.2.1). The obligation at the data’s intensity (cbo0, the indicators’ base) reads cbfi + sigma_np + sigma_no. The obligation per tonne exported to the EU is on the EU default values with the markup of the year (or the actual intensity, CbamDomesticActuals), net of the EU’s free allocation (phase-in, CbamPhaseIn); the domestic carbon price paid is credited (CbamDeduction). Under BenchApply every product’s process emissions, priced or not, replace their part of the inventory (2.2.2): cbtpd enters ghg.all (CbamProcGhg Yes, the default). cbtcr’s subtraction snaps a difference within 2^-48 of its terms to 0, as Excel’s.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 17 (cbfx to cbl, cbtph to cbksc), section 14 (ghg.all)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.cbam.block.step</code>, <code>cpat_model.mitigation.cbam.equations.fuel_co2</code>, <code>cpat_model.mitigation.cbam.equations.kept_at_home</code>, <code>cpat_model.mitigation.cbam.equations.obligation</code></p>
+</section>
+<section id="eqi-A1-9" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-9">A1.9 Uptake of the measures (costed SISEPUEDE transformations)</h3>
+<p><span class="math display">\[
+s_t = s\,[\text{surge}_t &gt; \theta ? m : 1], \quad K_{j,t} = K_{j,t-1} + s_t I_{j,t}, \quad l^{pub}_{j,t} = \min(1, K_{j,t} 10^6 / D_j), \quad l^{sub}_{j,t} = \min(1, SB_{j,t} / n^c_j), \quad l^{p}_{j,t} = E_j \min(1, \max(0, (\tau_{g(j),t} - \max(mac_j, f)) / h)), \quad l^{sp} = \min(1, l^{pub} + l^{sub}), \quad l_{j,t} = \min(1, l^{sp} + (1 - l^{sp}) l^{p})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{msm\_tau}, \ \mathtt{msm\_taug}, \ \mathtt{msm\_cap}, \ \mathtt{msm\_captot}, \ \mathtt{msm\_piavg}, \ \mathtt{msm\_surge}, \ \mathtt{msm\_s}, \ \mathtt{msm\_cpp}, \ \mathtt{msm\_keff}, \ \mathtt{msm\_lpub}, \ \mathtt{msm\_lsub}, \ \mathtt{msm\_lprice}, \ \mathtt{msm\_l}
+\]</span></p>
+<p><strong>Over:</strong> transformations <span class="math inline">\(j\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AZ; plan Measures_integration_plan.md). Public investment I (MsmPi from MsmPiFrom to MsmPiTo) builds effective capital at the efficiency s of the country (IMF efficiency gap), lower (x MsmMult) where capex surges above MsmThr times the average investment level; the uptake it buys is capital over the capex of the full potential D. A rule (MsmRule from MsmRuleYear) and the carbon price reaching the group (the highest new carbon tax rate x MsmReach*) plus the subsidy over the cost per tonne (ramp h = MsmRamp, floor MsmFloor; energy only with MsmPriceEnergy On) take up the rest. CPAT’s own road and power transformations take public investment only. Since 2.2.5 (000AZ A3): the price of agriculture, waste and land use adds page E1’s price nep of the category (<a href="./E02_inputs_policies.html#eqi-M1-14">M1.14</a>); page F3’s green spending g (msm_gsp: share x Sp<item>Amt x Sp<item>Apply in its years; rail and public transport half each to passenger and freight mode shift, retrofits to building shell and heat, hydrogen and CCS to industrial CCS) adds to the capital; with MsmModule Off there is no capex and no uptake. Since 2.2.8 (build plan phase 5, methodology note v6): the public investment I and the subsidy SB come from page F3’s items (<a href="./E02_inputs_policies.html#eqi-A1-16">A1.16</a>); F5’s rule, subsidy per tonne and public investment inputs and F3’s old green spending g (msm_gsp) are removed; l^sub (msm_lsub) is the share the subsidy pays for, n^c the subsidy at full potential.</item></item></p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 9b (msm_tau to msm_l)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.measures.equations.absorptive_capacity</code>, <code>cpat_model.mitigation.measures.equations.capital</code>, <code>cpat_model.mitigation.measures.equations.price_uptake</code>, <code>cpat_model.mitigation.measures.equations.public_uptake</code></p>
+</section>
+<section id="eqi-A1-10" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-10">A1.10 Energy effects of the measures and the scalars applied in place</h3>
+<p><span class="math display">\[
+e_{j,s,f,t} = l_{j,t} \frac{G_{j,s,f} P_j}{F_{s,f} \cdot PJperKtoe \cdot 10^6} E_{j,s,f}, \quad B_t = \frac{\sum_{j \in bio} l_{j,t} P_j a_j E_{g(j)} / 10^6}{GWP_{CH4}} PJperMtCH4, \quad S_{s,f,t} = \max(0, 1 + \sum_j e_{j,s,f,t} - [f \in cook] B_t / F_{cook}) \ (S_{s,f,0} = 1)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{msm\_eff}, \ \mathtt{msm\_bgs}, \ \mathtt{msm\_bgc}, \ \mathtt{msm\_scal}.s.f \to \mathtt{ener} = (\mathtt{ROADSWITCH} + \mathtt{leak} + \mathtt{cbfd}) \times S, \ \mathtt{dem}.s.\mathtt{ecy}: \ \mathtt{trkte} \times S, \ \mathtt{mult} \times S_t / S_{t-1}
+\]</span></p>
+<p><strong>Over:</strong> transformations <span class="math inline">\(j\)</span>, rows <span class="math inline">\((s, f)\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AZ). G is the effect in GJ per unit (msm_effects), P the potential, F the row’s base-year use (scenario 1); E = 1 - min(1, |pel|) for an efficiency saving (CPAT’s rebound), else 1. Electricity demand is recursive, so its scalar enters as S_t / S_{t-1} on the demand multiplier. The fuel-use scalar multiplies fuel use and its leakage (2026-12-07, TODO 000AZ A7; Excel-AI 2.2.0 before the fix: the leakage term only). Biogas (2.2.5, 000AA.11): the methane the biogas-capture transformations abate (bio: livestock manure, wastewater, solid waste) is burnt for residential cooking and replaces LPG, kerosene and biomass (cook) pro rata to their base-year use F_cook (PJ).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 9b (msm_eff, msm_scal), sections 3 (dem) and 5-8 (ener)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.measures.equations.energy_effect</code></p>
+</section>
+<section id="eqi-A1-11" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-11">A1.11 Non-energy effects of the measures</h3>
+<p><span class="math display">\[
+n_{j,c,g,t} = l_{j,t} \frac{P_j a_j E_{g(j)} / 10^6}{\sum_{(c,g) \in M_j} B_{c,g,t}}, \quad S_{c,g,t} = 1 - \sum_j n_{j,c,g,t}, \quad \Delta G_{c,t} = \sum_g (S_{c,g,t} - 1) G_{c,g,t}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{msm\_ghgb}, \ \mathtt{msm\_neff}, \ \mathtt{msm\_scal}.c.g, \ \mathtt{msm\_ghg}.c \to \mathtt{ghg.all} \ (\text{not LULUCF}), \ \mathtt{ghg.inc}
+\]</span></p>
+<p><strong>Over:</strong> transformations <span class="math inline">\(j\)</span>, GHG categories <span class="math inline">\(c\)</span> and gases <span class="math inline">\(g\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AZ). The abatement at full uptake (potential x tCO2e per unit) is a share of the GHG rows of the transformation in the inventory year MsmNeBase (B; before it, the row of the year). Under MsmNePot = IPCC AR6 the potentials of agriculture, waste and land use are scaled to NeShare x |scenario 1’s inventory of the base year| over the model’s potential (2.2.5: the base year, data; the year MsmNeBase read the projection, on which the fiscal links of <a href="./E02_inputs_policies.html#eqi-A1-12">A1.12</a> close a loop).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 9b (msm_ghgb, msm_neff, msm_scal, msm_ghg), section 14 (ghg.all, ghg.inc)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.measures.block.ghg_change</code></p>
+</section>
+<section id="eqi-A1-12" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-12">A1.12 Public investment ledger of the measures</h3>
+<p><span class="math display">\[
+A_t = a (C_{t-1} - C_{t-1-N}), \ a = \frac{r}{1 - (1 + r)^{-N}}, \quad L_t = L_{t-1}(1 + r) + I^{PPP}_t - A_t, \quad K^g_t = K^g_{t-1}(1 - \delta) + s_t I_t, \quad NC_{j,t} = l_{j,t} P_j c_j E_{g(j)} / 10^6, \quad SB_{j,t} \ (\text{A1.16})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{msm\_capex\_ppp}, \ \mathtt{msm\_capex\_bud}, \ \mathtt{msm\_pppcum}, \ \mathtt{msm\_avail}, \ \mathtt{msm\_kg}, \ \mathtt{msm\_pppliab}, \ \mathtt{msm\_cash}, \ \mathtt{msm\_need}, \ \mathtt{msm\_capcum}, \ \mathtt{msm\_needmet}, \ \mathtt{msm\_cost}, \ \mathtt{msm\_sub}, \ \mathtt{msm\_costtot} \to \mathtt{wel.all.msm}, \ \mathtt{msm\_subtot} \to \mathtt{fis.gsub}, \ \mathtt{msm\_cash} \to \mathtt{fis.ginv}
+\]</span></p>
+<p><strong>Over:</strong> transformations <span class="math inline">\(j\)</span> (costs), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.1.x, 000AZ). PPP capex (MsmFin = PPP) is paid back by availability payments over MsmPppYears at r = MsmRate + MsmRisk; budget cash is budget capex plus those payments. The need is the capex of every potential times the public share of its payer (MsmPubP1-P5). Since 2.2.5 (user 2026-12-14): the net cost NC (annualized cost per unit c, negative a saving; all transformations) is a welfare cost (<a href="./E08_revenue_macro_gdp.html#eqi-A8-5">A8.5</a>); the subsidy SB (MsmSub per tonne abated; not CPAT’s transformations) a green subsidy and the budget cash a green investment of the fiscal block (<a href="./E08_revenue_macro_gdp.html#eqi-M8-5">M8.5</a>). Since 2.2.8 SB is page F3’s subsidy (<a href="./E02_inputs_policies.html#eqi-A1-16">A1.16</a>), all transformations.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 9b (msm_capex_bud to msm_needmet); tab Inputs_msm (MsmAnn, MsmNeed)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.measures.equations.annuity</code>, <code>cpat_model.mitigation.measures.equations.capital</code>, <code>cpat_model.mitigation.measures.equations.ppp_availability</code>, <code>cpat_model.mitigation.measures.equations.ppp_liability</code></p>
+</section>
+<section id="eqi-A1-13" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-13">A1.13 The CBAM products as fuel use of their parent sub-sector (tool mode)</h3>
+<p><strong>In words.</strong> In the CBAM Policy Tool’s mode, the fuel use of the CBAM products (their output times their energy intensity, falling with the fuel-intensity factor) becomes fuel use of their parent sub-sector, in the parent’s base-year fuel mix. For iron and steel and cement, which are the whole sub-sector, it replaces the parent’s fuel use; for aluminium and the fertilisers, part of their sub-sector, it raises the parent’s total to at least the products’. It comes before the emissions, so CO2, GHG, the tax base, revenue and air pollution follow it; outside tool mode it is 0.</p>
+<p><span class="math display">\[
+i_{p} = \frac{\sigma_{f,p}}{c_p} \bar{c}_{s}, \ \bar{c}_{s} = \frac{E_{s,0}}{F_{s,0} \cdot PJperKtoe}, \quad u_{p,t} = \frac{Q_{p,t} (\sigma_{f,p} / c_p) x_{p,t}}{PJperKtoe \cdot 10^6}, \quad U_{k,t} = \sum_{p \in k} u_{p,t}, \quad \Delta F_{s,f,t} = U_{k,t} w_{s,f} - F_{s,f,t} \ (\text{whole}), \ \max(0, U_{k,t} - F_{s,t}) w_{s,f} \ (\text{partial}), \ w_{s,f} = F_{s,f,0} / F_{s,0}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cbow}, \ \mathtt{cbfb}, \ \mathtt{cbfc}, \ \mathtt{cbfe}, \ \mathtt{cbfi}, \ \mathtt{cbfu}, \ \mathtt{cbfs} = \mathtt{cbttm} \sum_{p \in k} \mathtt{cbfu}_p, \ \mathtt{cbfd}.k.f \to \mathtt{ener}_{s,f} = (\mathtt{ROADSWITCH} + \mathtt{leak} + \mathtt{cbfd}) \times S
+\]</span></p>
+<p><strong>Over:</strong> CBAM sectors <span class="math inline">\(k\)</span> (irn, cem whole; alu, amm partial) with parent sub-sectors <span class="math inline">\(s\)</span> (irn, cem, nfm, mch), products <span class="math inline">\(p\)</span>, fuels <span class="math inline">\(f\)</span>, years <span class="math inline">\(t\)</span> after the base year</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.2.3; user 2026-12-12: “In cbam tool mode correct to fuel use from cbam tool when these are non zero and they are the whole category. When they are not the whole category they inflate the whole … the fuel use is prior to the emissions calculations and air pollution”). In tool mode (CbamToolMode Yes), where the products have output, their fuel use (output x energy intensity sigma_f / c x the fuel-intensity factor; c the carbon content of the tool’s fuel, cbam_parameters fuel_co2_t_gj: gas 0.0561, the BF-BOF route’s coal 0.0961, the kiln mix 0.0896 t/GJ) goes into the parent’s fuel rows before the measures’ scalar, so before CO2, GHG, the tax base, revenue and air pollution. Whole (iron and steel, cement): the parent’s fuel use F becomes the products’. Partial (aluminium in non-ferrous metals, ammonia and fertilisers in chemicals): the parent’s total becomes the larger of its own and the products’, the excess in the parent’s mix; in total, not fuel by fuel, so CPAT’s own mix and its price response are kept. The mix w is the parent’s base-year balance (the products’ own fuel mixes are future work); with no parent energy in the balance, the products’ own fuels (gas; coal for BF-BOF and clinker). The fuel CO2 per tonne in use i (cbfi) is the energy intensity x the parent’s base-year CO2 per GJ (no parent energy: CPAT’s factor of the product’s fuel), so the products’ CO2 (<a href="./E02_inputs_policies.html#eqi-A1-8">A1.8</a>) is that of the fuel they add. The price side (cbe0, cbs0, cbsr) keeps sigma_f.&nbsp;Outside tool mode cbfd is 0.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 17 (cbow, cbfb, cbfc, cbfs, cbfe, cbfi, cbfu, cbfd), sections 5-8 (ener of irn, cem, nfm, mch)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.cbam.block.fuel_added</code>, <code>cpat_model.mitigation.cbam.equations.fuel_added</code>, <code>cpat_model.mitigation.cbam.equations.fuel_intensity</code>, <code>cpat_model.mitigation.cbam.equations.fuel_use</code></p>
+</section>
+<section id="eqi-A1-14" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-14">A1.14 The steel route mix</h3>
+<p><span class="math display">\[
+w_{r,t} = \tilde{Q}_{r,t} \exp\!\big(-\beta\, z^I_{r,t}\, e_r / P_r\big), \quad s_{scr} = \min\!\Big(\frac{w_{scr}}{\sum_r w_r}, \max\big(\frac{\tilde{Q}_{scr}}{\sum_r \tilde{Q}_r}, \bar{s}\big)\Big), \quad s_r = \frac{w_r}{\sum_r w_r - w_{scr}} (1 - s_{scr}), \quad Q^u_r = s_r \sum_r \tilde{Q}_r
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cbqv}, \ \mathtt{cbrw}, \ \mathtt{cbrs}, \ \mathtt{cbqu}
+\]</span></p>
+<p><strong>Over:</strong> steel routes <span class="math inline">\(r\)</span> (bof, dri, scr), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Build plan 2.1 (2.2.7). The routes’ outputs before the mix (cbqv) move toward the mix the carbon price implies: a logit (beta = CbamRouteLogit, 0 by default: no mix change) on the cost share of the price the emissions per tonne respond to (cbma, z_I: with partial adjustment On lagged at the route’s T and ratcheted) x the route’s direct intensity (ef + enp + eno) / price; the scrap route at most the larger of its own share and CbamScrapCap (0.5). Hydrogen DRI is not a route yet (no data).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 17 (cbqv, cbrw, cbrs, cbqu)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.cbam.block._route_mix</code>, <code>cpat_model.mitigation.measures.block._spending</code>, <code>cpat_model.mitigation.measures.equations.capex_path</code>, <code>cpat_model.mitigation.measures.equations.item_share</code></p>
+</section>
+<section id="eqi-A1-15" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-15">A1.15 The measures and CBAM overlap</h3>
+<p><span class="math display">\[
+\sigma_j = \frac{\sum_{p} Q^0_p \epsilon_{j,p} / 10^6}{G_{j,0}}, \quad o_{j,t} = 1 - c23_t \min(1, \max(0, \sigma_j)), \quad P_j \to o_{j,t} P_j \ (\text{energy and non-energy effects, net cost; base year } o = 1 \text{ for the last two})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{msm\_ovs}, \ \mathtt{msm\_ovl} \to \mathtt{msm\_eff}, \ \mathtt{msm\_neff}, \ \mathtt{msm\_cost}
+\]</span></p>
+<p><strong>Over:</strong> the transformations that cut the CBAM products’ emissions <span class="math inline">\(j\)</span> (less clinker, N2O abatement, industrial CCS, industrial efficiency, industrial heat fuel switching), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Build plan 2.2 (2.2.7). With the CBAM block on (c23.on, BenchApply) the CBAM block owns the CBAM products: the potentials of the transformations that cut their emissions are scaled by 1 - the products’ share of the row they cut, at the data-year output Q0: process CO2 (all products’ sigma_np over ghg.ipr.co2 of the base year) for less clinker; the fertilisers’ sigma_no over ghg.ipr.n2o for N2O abatement; the fuel CO2 (sigma_f) over industry’s co2.sec for industrial CCS, efficiency and heat fuel switching. HFCs and fertiliser application stay in the measures layer. With the block off the factor is 1. Not built: page F3’s H2 and CCS spending for CBAM products routed to the CBAM routes.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 9b (msm_ovs, msm_ovl)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.measures.block._overlap</code>, <code>cpat_model.mitigation.measures.equations.cbam_overlap</code></p>
+</section>
+<section id="eqi-A1-16" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A1-16">A1.16 Page F3 Green spending - the items’ capex and subsidy paths</h3>
+<p><span class="math display">\[
+N_i = \max(1, Y_i - t_0 + 1), \quad \Sigma^K_i = \sum_{j \in i, K_j &gt; 0} K_j P_j / 10^6, \quad \Sigma^c_i = \sum_{j \in i, K_j = 0, c_j &gt; 0} c_j P_j / 10^6, \quad \lambda_i = a_i \cdot \begin{cases} \min(1, \max(0, \lambda^{in}_i)) &amp; \text{Target} \\ \min(1, A_i / (\Sigma^K_i / (\eta N_i) + \Sigma^c_i)) &amp; \text{Annual spend} \end{cases}, \quad I_{j,t} = [t_0 \le t \le Y_i] \frac{K_j P_j \lambda_i}{10^6 \eta N_i}, \quad SB_{j,t} = [t \ge t_0] \frac{c_j P_j \lambda_i}{10^6}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{msm\_iden}, \ \mathtt{msm\_ireach}, \ \mathtt{msm\_ilam}, \ \mathtt{msm\_ispend} \ (\text{by item}), \ \mathtt{msm\_cap}, \ \mathtt{msm\_sub} \ (\text{by transformation}) \to \mathtt{msm\_keff}, \ \mathtt{msm\_lsub}, \ \mathtt{msm\_subtot}
+\]</span></p>
+<p><strong>Over:</strong> items <span class="math inline">\(i\)</span> of page F3, their transformations <span class="math inline">\(j\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.2.8, build plan phase 5; methodology note v6 sections 0-1). Inputs Sp<item>Apply, Method, Year, Tgt, Amt, Fin; t0 = MsmStart (2027); eta = MsmS. Each transformation gets its own need at the item’s share (own path); capital does not wear, so l^pub reaches lambda_i in Y_i. The subsidy (no capex, a positive net cost) is a flow from t0 on. Transformations that save money take no spending. Power items are auto (the power module); clean cooking is a budget item of the fiscal block (<a href="./E08_revenue_macro_gdp.html#eqi-M8-5">M8.5</a>). Old scenario files are mapped on load (cpat_model.mitigation.measures.spending.item_inputs).</item></p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 9b (msm_iden to msm_ispend, msm_cap, msm_sub, msm_lsub); tab Mappings block Inputs_msm (items: MsmSK_, MsmSC_, MsmLam_, MsmSpend_); page F3</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./E01_overview.html" class="pagination-link" aria-label="E1 Overview of CPAT and CPAT-AI">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">E1 Overview of CPAT and CPAT-AI</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./E03_prices.html" class="pagination-link" aria-label="E3 Prices, taxes and subsidies">
+        <span class="nav-page-text">E3 Prices, taxes and subsidies</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

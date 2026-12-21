@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Summary equations – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./E01_overview.html" rel="next">
+<link href="./14_python.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./S_summary_equations.html">Part II: Summary equations</a></li><li class="breadcrumb-item"><a href="./S_summary_equations.html">Summary equations</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-S01" id="toc-sec-S01" class="nav-link active" data-scroll-target="#sec-S01">S1 Overview: the calculation chain</a></li>
+  <li><a href="#sec-S02" id="toc-sec-S02" class="nav-link" data-scroll-target="#sec-S02">S2 Inputs, scenarios and policies</a></li>
+  <li><a href="#sec-S03" id="toc-sec-S03" class="nav-link" data-scroll-target="#sec-S03">S3 Prices, taxes and subsidies</a></li>
+  <li><a href="#sec-S04" id="toc-sec-S04" class="nav-link" data-scroll-target="#sec-S04">S4 Energy demand, regulations and feebates</a></li>
+  <li><a href="#sec-S05" id="toc-sec-S05" class="nav-link" data-scroll-target="#sec-S05">S5 Power sector, ETS, CBAM and green investment</a></li>
+  <li><a href="#sec-S06" id="toc-sec-S06" class="nav-link" data-scroll-target="#sec-S06">S6 Road transport: the engineer model</a></li>
+  <li><a href="#sec-S07" id="toc-sec-S07" class="nav-link" data-scroll-target="#sec-S07">S7 Emissions, NDCs and co-benefits</a></li>
+  <li><a href="#sec-S08" id="toc-sec-S08" class="nav-link" data-scroll-target="#sec-S08">S8 Revenue, macro and GDP effects</a></li>
+  <li><a href="#sec-S09" id="toc-sec-S09" class="nav-link" data-scroll-target="#sec-S09">S9 Distribution</a></li>
+  <li><a href="#sec-S10" id="toc-sec-S10" class="nav-link" data-scroll-target="#sec-S10">S10 Air pollution</a></li>
+  <li><a href="#sec-S11" id="toc-sec-S11" class="nav-link" data-scroll-target="#sec-S11">S11 Transport co-benefits</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./S_summary_equations.html">Part II: Summary equations</a></li><li class="breadcrumb-item"><a href="./S_summary_equations.html">Summary equations</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-summary" class="quarto-section-identifier">Summary equations</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The whole model in a few equations per chapter: the super-simplified representation. Section S</em>n* matches chapter <em>n</em> of the documentation and chapter E<em>n</em> of the equation list.*</p>
+<p>This is the whole model reduced to its skeleton: the few relations that carry a policy from its inputs to the results. Each section matches the chapter with the same number. The equations are simplified on purpose: exceptions, floors, switches, calibration, unit conversions and most indices are left out. Each one names the equations of part III that give the full form (with the implementation assumptions) in brackets.</p>
+<p><strong>Notation.</strong> Scenario <span class="math inline">\(o\)</span> (baseline <span class="math inline">\(B\)</span>, policy <span class="math inline">\(P\)</span>), sector <span class="math inline">\(s\)</span>, fuel <span class="math inline">\(f\)</span>, year <span class="math inline">\(t\)</span>, decile <span class="math inline">\(d\)</span>. Every equation holds for each scenario and country. Every price, tax and value is in real US dollars of the results year.</p>
+<section id="sec-S01" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S01">S1 Overview: the calculation chain</h2>
+<p>One year <span class="math inline">\(t\)</span> of the model, for one country and one scenario:</p>
+<p><span class="math display">\[
+\text{policies}_t \;\rightarrow\; p_{s,f,t} \;\rightarrow\; F_{s,f,t} \;\rightarrow\; R_t \;\rightarrow\; Y_{t+1}
+\qquad\text{and}\qquad F_{s,f,t} \;\rightarrow\; E_t \;\rightarrow\; \text{health}, \qquad VKT_t \;\rightarrow\; \text{transport}, \qquad p_{s,f,t},\, R_t \;\rightarrow\; \text{households}_d
+\]</span></p>
+<ul>
+<li>Policies set a path of instruments: tax rates, subsidy phase-outs, regulations (S2).</li>
+<li>The instruments change energy prices <span class="math inline">\(p_{s,f,t}\)</span> (S3).</li>
+<li>Prices and income change fuel use <span class="math inline">\(F_{s,f,t}\)</span> in every sector (S4), in power (S5) and in road transport (S6).</li>
+<li>Fuel use gives emissions <span class="math inline">\(E_t\)</span> (S7) and revenue <span class="math inline">\(R_t\)</span> (S8).</li>
+<li>The extra revenue (through the tax multiplier) and its use change GDP <span class="math inline">\(Y\)</span> from the next year (S8), which feeds back into fuel use.</li>
+<li>Price changes and revenue recycling fall on households by decile (S9).</li>
+<li>Emissions of local pollutants give air pollution and its health costs (S10). Vehicle-km <span class="math inline">\(VKT_t\)</span> of the road engineer model (S6) give the transport co-benefits (S11).</li>
+</ul>
+<p>Fuel prices are computed for all years before the year loop. Fuel use, power (with the electricity price), revenue, emissions and GDP are computed year by year. Distribution is computed in its analysis year.</p>
+</section>
+<section id="sec-S02" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S02">S2 Inputs, scenarios and policies</h2>
+<p>Every policy instrument <span class="math inline">\(x\)</span> (a carbon tax, an excise, a subsidy cut, a regulation) follows a path from a start year <span class="math inline">\(T_0\)</span> to a target year <span class="math inline">\(T_1\)</span> (<a href="./E02_inputs_policies.html#eqi-M1-1">M1.1</a>, <a href="./E02_inputs_policies.html#eqi-M1-17">M1.17</a>):</p>
+<p><span class="math display">\[
+x_t = \begin{cases} 0 &amp; t &lt; T_0 \\[2pt] x_0 + (x_1 - x_0)\,\dfrac{t - T_0}{T_1 - T_0} &amp; T_0 \le t \le T_1 \\[6pt] x_1 \ \text{(or the path continued)} &amp; t &gt; T_1 \end{cases}
+\]</span></p>
+<p>The carbon tax applies to each sector <span class="math inline">\(s\)</span> by its coverage <span class="math inline">\(\varphi_s\)</span>, net of the share <span class="math inline">\(\kappa_s\)</span> covered by a new ETS (<a href="./E02_inputs_policies.html#eqi-M1-2">M1.2</a>, <a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a>):</p>
+<p><span class="math display">\[
+\tau_{s,t} = \tau_t\,\varphi_s\,(1 - \kappa_{s,t})
+\]</span></p>
+<p>Subsidies and price controls are phased out by a factor that falls from 1 to <span class="math inline">\(1 - \bar{s}\)</span> over <span class="math inline">\(N\)</span> years (<a href="./E02_inputs_policies.html#eqi-M1-7">M1.7</a>):</p>
+<p><span class="math display">\[
+\phi_t = 1 - \bar{s}\,\min\!\left(1,\ \frac{t - T}{N}\right)
+\]</span></p>
+<p>Non-price policies (regulations, feebates, the free allocation of a new ETS) act through a shadow price per tonne <span class="math inline">\(\Sigma_{s,t}\)</span>, which acts on the efficiency margin of fuel use only and raises no revenue (<a href="./E02_inputs_policies.html#eqi-M1-4">M1.4</a>).</p>
+</section>
+<section id="sec-S03" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S03">S3 Prices, taxes and subsidies</h2>
+<p>The supply cost has a fixed part and a part that follows the international price <span class="math inline">\(gp\)</span> (<a href="./E03_prices.html#eqi-M2-1">M2.1</a>):</p>
+<p><span class="math display">\[
+sp_t = \overline{sp} + \left(sp_{t-1} - \overline{sp}\right)\frac{gp_t}{gp_{t-1}}
+\]</span></p>
+<p>The price before new policies adds existing taxes net of subsidies, <span class="math inline">\(txo\)</span>, and VAT at rate <span class="math inline">\(v\)</span> (<a href="./E03_prices.html#eqi-M2-2">M2.2</a>, <a href="./E03_prices.html#eqi-M2-3">M2.3</a>):</p>
+<p><span class="math display">\[
+p^{0}_{s,f,t} = \left(sp_t + txo_t\right)(1 + v)
+\]</span></p>
+<p>The after-tax price adds the new carbon tax on the emission factor <span class="math inline">\(ef\)</span>, the ETS cost, the new excise, the change in existing carbon pricing and the wedges of the subsidy and price-control reforms, all subject to VAT (<a href="./E03_prices.html#eqi-M2-4">M2.4</a>, <a href="./E03_prices.html#eqi-M2-5">M2.5</a>):</p>
+<p><span class="math display">\[
+p_{s,f,t} = p^{0}_{s,f,t} + \Big(\tau_{s,t}\,ef_{s,f} + \text{ETS}_{s,f,t} + \text{excise}_{s,f,t} + \Delta\text{carbon}_{s,f,t} + \text{wedges}_{s,f,t}\Big)(1 + v)
+\]</span></p>
+<p>The shadow price per unit of energy is <span class="math inline">\(sh_{s,f,t} = \Sigma_{s,t}\,ef_{s,f}\)</span> (<a href="./E03_prices.html#eqi-M2-6">M2.6</a>).</p>
+</section>
+<section id="sec-S04" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S04">S4 Energy demand, regulations and feebates</h2>
+<p>Fuel use grows with income, falls with autonomous efficiency gains and responds to price on two margins: usage responds to the price, efficiency to the price plus the shadow price (<a href="./E04_energy_demand.html#eqi-M3-1">M3.1</a>):</p>
+<p><span class="math display">\[
+\frac{F_{s,f,t}}{F_{s,f,t-1}} = \left(\frac{1}{1 + \alpha_{s,f}}\right)^{1 + \epsilon_U} \left(\frac{Y_t}{Y_{t-1}}\right)^{\epsilon_Y} \left(\frac{p_{s,f,t}}{p_{s,f,t-1}}\right)^{\epsilon_U} \left(\frac{p_{s,f,t} + sh_{s,f,t}}{p_{s,f,t-1} + sh_{s,f,t-1}}\right)^{\epsilon_F (1 + \epsilon_U)}
+\]</span></p>
+<p>where <span class="math inline">\(\alpha\)</span> is the autonomous efficiency improvement, <span class="math inline">\(\epsilon_Y\)</span> the income elasticity, <span class="math inline">\(\epsilon_U\)</span> the usage and <span class="math inline">\(\epsilon_F\)</span> the efficiency price elasticity (both negative); the exponent <span class="math inline">\(1 + \epsilon_U\)</span> is the rebound of efficiency gains. Road fuel use comes from the engineer road model when it is chosen (S6); total fuel use adds the fuel burned for power (<a href="./E04_energy_demand.html#eqi-M3-2">M3.2</a>, <a href="./E04_energy_demand.html#eqi-M3-3">M3.3</a>):</p>
+<p><span class="math display">\[
+F_{f,t} = \sum_s F_{s,f,t} + F^{power}_{f,t}
+\]</span></p>
+</section>
+<section id="sec-S05" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S05">S5 Power sector, ETS, CBAM and green investment</h2>
+<p>Electricity demand <span class="math inline">\(D_t\)</span> follows the same form as fuel use (without the shadow price), with last year’s end-user electricity price (<a href="./E05_power_ets_cbam.html#eqi-M4-1">M4.1</a>). Generation must cover demand and losses (<a href="./E05_power_ets_cbam.html#eqi-M4-2">M4.2</a>):</p>
+<p><span class="math display">\[
+G_t = D_t\,(1 + \text{losses})
+\]</span></p>
+<p>Coal and gas plants are dispatched by a logit on their variable cost <span class="math inline">\(vc_f\)</span>, the other types run at their capacity factors (<a href="./E05_power_ets_cbam.html#eqi-M4-3">M4.3</a>, <a href="./E05_power_ets_cbam.html#eqi-M4-4">M4.4</a>); new capacity is allocated by a logit on the levelised cost <span class="math inline">\(tic_f\)</span>, within scale-up limits (<a href="./E05_power_ets_cbam.html#eqi-M4-5">M4.5</a>, <a href="./E05_power_ets_cbam.html#eqi-M4-6">M4.6</a>):</p>
+<p><span class="math display">\[
+\lambda_{f,t} = \frac{e^{-K\,vc_{f,t}/vc^{min}_t}}{\sum_{f'} e^{-K\,vc_{f',t}/vc^{min}_t}}, \qquad
+cap_{f,t} = cap_{f,t-1} - \frac{cap_{f,t-1}}{life_f} + inv_{f,t-1}
+\]</span></p>
+<p>The end-user price passes through the average generation cost, the network margin and the carbon cost (<a href="./E05_power_ets_cbam.html#eqi-M4-7">M4.7</a>):</p>
+<p><span class="math display">\[
+p^{elec}_t = \left(\overline{gc}_{t-1} + margin + \text{carbon cost}_t\right)(1 + v)
+\]</span></p>
+<p>A new <strong>ETS</strong> sets a cap on the CO2 of the sectors it covers. The model does not solve for the permit price: it estimates it in closed form from the cap and the semi-elasticity <span class="math inline">\(\bar\sigma_t\)</span> of covered emissions to the price, <span class="math inline">\(p^E_t = \ln\!\big(cap_t / E^{B,cov}_t\big) / \bar\sigma_t\)</span>, not below a floor (<a href="./E02_inputs_policies.html#eqi-A1-1">A1.1</a>, <a href="./E02_inputs_policies.html#eqi-M1-10">M1.10</a>, <a href="./E02_inputs_policies.html#eqi-M1-11">M1.11</a>), and reports how far covered emissions are from the cap. The auctioned part acts like a carbon tax and the free part like a shadow price (<a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a>, <a href="./E02_inputs_policies.html#eqi-M1-4">M1.4</a>). The <strong>CBAM</strong> charge on a tonne exported to the EU is the EU price on the emissions above the free allocation of EU producers (the EU benchmark times one minus the phase-in, which reaches 100% in 2034), less a credit for the carbon price paid at home; it is reported, not taken off GDP (chapter 5). In the CBAM Policy Tool’s mode the products’ fuel use enters their parent sub-sectors’ fuel use, before the emissions (<a href="./E02_inputs_policies.html#eqi-A1-13">A1.13</a>). <strong>Green spending</strong> enters the fiscal accounts and the GDP effect (<a href="./E08_revenue_macro_gdp.html#eqi-M8-5">M8.5</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M8-6">M8.6</a>).</p>
+</section>
+<section id="sec-S06" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S06">S6 Road transport: the engineer model</h2>
+<p>Vehicle ownership per person moves towards a Gompertz target in income per head <span class="math inline">\(y_t\)</span> (<a href="./E06_road_engineer.html#eqi-M5-1">M5.1</a>):</p>
+<p><span class="math display">\[
+O_t = \lambda\,O^{*}_t + (1 - \lambda)\,O_{t-1}, \qquad O^{*}_t = Sat\; e^{\beta_1 e^{\beta_2 y_t}}
+\]</span></p>
+<p>The stock is last year’s stock less retirements plus purchases. The electric share of purchases is a logit on the total cost of ownership (purchase price, fuel or electricity, charging, maintenance, taxes and feebates over the life of the vehicle) (<a href="./E06_road_engineer.html#eqi-M5-2">M5.2</a>):</p>
+<p><span class="math display">\[
+s^{EV}_t = \frac{e^{-k\,TCO^{EV}_t/\overline{TCO}_t}}{\sum_v e^{-k\,TCO^{v}_t/\overline{TCO}_t}}
+\]</span></p>
+<p>Road fuel use is the distance driven divided by fuel economy, summed over vehicle types (<a href="./E06_road_engineer.html#eqi-M5-3">M5.3</a>). Vehicle-km are the stock times the distance per vehicle, which responds to the cost per km and to income per head (<a href="./E06_road_engineer.html#eqi-A3-8">A3.8</a>):</p>
+<p><span class="math display">\[
+F^{road}_{f,t} = \sum_v \frac{VKT_{v,f,t}}{FE_{v,f,t}}
+\]</span></p>
+</section>
+<section id="sec-S07" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S07">S7 Emissions, NDCs and co-benefits</h2>
+<p>Energy CO2 is fuel use times the emission factor (<a href="./E07_emissions_cobenefits.html#eqi-M7-1">M7.1</a>):</p>
+<p><span class="math display">\[
+E^{CO_2}_t = \sum_{s,f} ef_{s,f}\,F_{s,f,t}
+\]</span></p>
+<p>The other gases and inventory categories follow their drivers (<a href="./E07_emissions_cobenefits.html#eqi-M7-2">M7.2</a>):</p>
+<p><span class="math display">\[
+E_{u,p,t} = E_{u,p,t-1}\,\frac{driver_{u,t}}{driver_{u,t-1}}
+\]</span></p>
+<p>Local air pollutants are fuel use times their own emission factors (<a href="./E07_emissions_cobenefits.html#eqi-A7-6">A7.6</a>). Total emissions are compared with the NDC (after the year loop): <span class="math inline">\(gap_t = (1 - E_t / E^{B}_t)/r\)</span> is the share that a scenario achieves of <span class="math inline">\(r\)</span>, the reduction against the baseline that the NDC requires (<a href="./E07_emissions_cobenefits.html#eqi-A7-4">A7.4</a>). The welfare gain values the change against the baseline: climate damages avoided at the social cost of carbon, the fall in PM2.5 concentration at its value <span class="math inline">\(v^{PM}\)</span> from the air pollution module (S10), the fall in vehicle-km at the road costs per km <span class="math inline">\(c_k\)</span> (S11), less the efficiency cost of the change in fuel use at the average tax wedge <span class="math inline">\(w_f\)</span> of the scenario and the baseline (<a href="./E08_revenue_macro_gdp.html#eqi-A8-5">A8.5</a>):</p>
+<p><span class="math display">\[
+W_t = SCC_t\left(E^{B}_t - E_t\right) + v^{PM}_t\left(PM^{B}_t - PM_t\right) + \sum_{k} c_{k,t}\left(VKT^{B}_t - VKT_t\right) - \sum_{f} \tfrac{1}{2}\left(w_{f,t} + w^{B}_{f,t}\right)\left(F^{B}_{f,t} - F_{f,t}\right)
+\]</span></p>
+</section>
+<section id="sec-S08" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S08">S8 Revenue, macro and GDP effects</h2>
+<p>Revenue is fuel use times the taxes on it, net of subsidies, plus power and other revenue (<a href="./E08_revenue_macro_gdp.html#eqi-M6-1">M6.1</a>-M6.3):</p>
+<p><span class="math display">\[
+R_t = \sum_{s,f} F_{s,f,t}\left(\text{new taxes}_{s,f,t} + \text{existing taxes}_{s,f,t} - \text{subsidies}_{s,f,t}\right) + R^{other}_t
+\]</span></p>
+<p>The extra revenue against the baseline, as a share of GDP, is the fiscal space <span class="math inline">\(fs_t\)</span>; its yearly change is the fiscal impulse (<a href="./E08_revenue_macro_gdp.html#eqi-M8-1">M8.1</a>):</p>
+<p><span class="math display">\[
+fs_t = \frac{R_t - R^{B}_t}{Y^{0}_t}, \qquad imp_t = fs_t - fs_{t-1}
+\]</span></p>
+<p>The GDP effect adds the lagged multipliers <span class="math inline">\(m\)</span> of the tax and of each use <span class="math inline">\(i\)</span> of the revenue, with share <span class="math inline">\(sh_i\)</span> (<a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>), and feeds back one year later (<a href="./E08_revenue_macro_gdp.html#eqi-M8-3">M8.3</a>):</p>
+<p><span class="math display">\[
+\varepsilon_t = -\sum_{k=0}^{19} m_{tax}(k)\,imp_{t-k} + \sum_i sh_i \sum_{k=0}^{19} m_i(k)\,imp_{t-k}, \qquad Y_{t+1} = Y^{0}_{t+1}\,(1 + \varepsilon_t)
+\]</span></p>
+</section>
+<section id="sec-S09" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S09">S9 Distribution</h2>
+<p>The price change of each fuel in the analysis year (<a href="./E09_distribution.html#eqi-D1-3">D1.3</a>) passes to the other goods through the input-output table (<a href="./E09_distribution.html#eqi-D1-2">D1.2</a>):</p>
+<p><span class="math display">\[
+t_f = \frac{p^{P}_f}{p^{B}_f} - 1, \qquad t_g = \sum_k L_{g,k}\,\phi_k
+\]</span></p>
+<p>where <span class="math inline">\(L\)</span> holds the total-requirement (Leontief) coefficients of the input-output table and <span class="math inline">\(\phi_k\)</span> is the price change of fuel group <span class="math inline">\(k\)</span> (coal, electricity, gas, crude oil, oil products).</p>
+<p>The price effect on a decile is its budget share of each good times the good’s price change, with a minus sign: it is negative, a loss, when prices rise (<a href="./E09_distribution.html#eqi-D1-1">D1.1</a>, <a href="./E09_distribution.html#eqi-D1-4">D1.4</a>):</p>
+<p><span class="math display">\[
+p_d = -\sum_i \pi_{d,i}\,t_i
+\]</span></p>
+<p>The net effect adds what the decile receives from the recycled revenue, relative to its consumption <span class="math inline">\(c_d\)</span> (<a href="./E09_distribution.html#eqi-D1-5">D1.5</a>, <a href="./E09_distribution.html#eqi-D1-6">D1.6</a>):</p>
+<p><span class="math display">\[
+net_d = p_d + \frac{T_d}{c_d}
+\]</span></p>
+</section>
+<section id="sec-S10" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S10">S10 Air pollution</h2>
+<p>Concentrations follow emissions through source-receptor coefficients <span class="math inline">\(\kappa\)</span>, plus the part not modelled (<a href="./E10_air_pollution.html#eqi-P1-3">P1.3</a>, <a href="./E10_air_pollution.html#eqi-P1-5">P1.5</a>):</p>
+<p><span class="math display">\[
+C = \sum_{s,p} \kappa_{s,p}\,E_{s,p} + C^{other}
+\]</span></p>
+<p>Deaths attributable to air pollution follow the relative risk at that concentration (<a href="./E10_air_pollution.html#eqi-P1-6">P1.6</a>, <a href="./E10_air_pollution.html#eqi-P1-9">P1.9</a>), with <span class="math inline">\(N\)</span> the population and <span class="math inline">\(\lambda\)</span> the death rate at the minimum-risk exposure (<a href="./E10_air_pollution.html#eqi-P1-8">P1.8</a>):</p>
+<p><span class="math display">\[
+B = N\,\big(RR(C) - 1\big)\,\lambda
+\]</span></p>
+<p>Their value uses the value of a statistical life, scaled by income (<a href="./E10_air_pollution.html#eqi-P1-21">P1.21</a>), and the benefit of a policy is the value of the deaths avoided against scenario 1 plus the value of the years lived with disability avoided, <span class="math inline">\(\Delta V^{YLD}_t\)</span> (<a href="./E10_air_pollution.html#eqi-P1-15">P1.15</a>, <a href="./E10_air_pollution.html#eqi-P1-16">P1.16</a>):</p>
+<p><span class="math display">\[
+VSL_t = VSL_g \left(\frac{y_t}{y_g}\right)^{\epsilon}, \qquad W^{air}_t = \left(B^{B}_t - B_t\right) VSL_t + \Delta V^{YLD}_t
+\]</span></p>
+</section>
+<section id="sec-S11" class="level2">
+<h2 class="anchored" data-anchor-id="sec-S11">S11 Transport co-benefits</h2>
+<p>Vehicle-km <span class="math inline">\(VKT_t\)</span> (total and freight) come from the road engineer model (S6), whatever road model the rest of the model uses. Road deaths follow vehicle-km (<a href="./E11_transport_cobenefits.html#eqi-T1-6">T1.6</a>); congestion grows with income and population, the same in every scenario (<a href="./E11_transport_cobenefits.html#eqi-T1-5">T1.5</a>), and sets the time lost (<a href="./E11_transport_cobenefits.html#eqi-T1-9">T1.9</a>):</p>
+<p><span class="math display">\[
+D_t = D_{t-1}\,\frac{VKT_t}{VKT_{t-1}}, \qquad H_t = \frac{VKT_t}{v_t} - \frac{VKT_t}{v^{ff}}, \quad v_t = \frac{v^{ff}}{1 + c_t/100}
+\]</span></p>
+<p>The external costs of accidents, congestion and road damage (<a href="./E11_transport_cobenefits.html#eqi-T1-8">T1.8</a>, <a href="./E11_transport_cobenefits.html#eqi-T1-10">T1.10</a>, <a href="./E11_transport_cobenefits.html#eqi-T1-12">T1.12</a>) are the same per vehicle-km <span class="math inline">\(c^{km}_x\)</span> in every scenario, so they move with vehicle-km (road damage with freight vehicle-km); <a href="./E11_transport_cobenefits.html#eqi-T1-13">T1.13</a> also gives them per litre of road fuel. The benefit of a policy is the fall in these costs against scenario 1 (<a href="./E11_transport_cobenefits.html#eqi-T1-14">T1.14</a>):</p>
+<p><span class="math display">\[
+W^{road}_t = \sum_{x \in \{acc,\ cong,\ dam\}} \left(X^{B}_{x,t} - X_{x,t}\right) = \sum_{x} c^{km}_{x,t}\left(VKT^{B}_{x,t} - VKT_{x,t}\right)
+\]</span></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./14_python.html" class="pagination-link" aria-label="CPAT Python integration">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./E01_overview.html" class="pagination-link" aria-label="E1 Overview of CPAT and CPAT-AI">
+        <span class="nav-page-text">E1 Overview of CPAT and CPAT-AI</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>E5 Power sector, ETS, CBAM and green investment – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./E06_road_engineer.html" rel="next">
+<link href="./E04_energy_demand.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E05_power_ets_cbam.html">E5 Power sector, ETS, CBAM and green investment</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-E05-assumptions" id="toc-sec-E05-assumptions" class="nav-link active" data-scroll-target="#sec-E05-assumptions">Implementation assumptions</a></li>
+  <li><a href="#sec-E05-m4" id="toc-sec-E05-m4" class="nav-link" data-scroll-target="#sec-E05-m4">M4 Power</a>
+  <ul class="collapse">
+  <li><a href="#eqi-M4-1" id="toc-eqi-M4-1" class="nav-link" data-scroll-target="#eqi-M4-1">M4.1 Electricity demand by sector (last year’s electricity price)</a></li>
+  <li><a href="#eqi-M4-2" id="toc-eqi-M4-2" class="nav-link" data-scroll-target="#eqi-M4-2">M4.2 Generation required</a></li>
+  <li><a href="#eqi-M4-3" id="toc-eqi-M4-3" class="nav-link" data-scroll-target="#eqi-M4-3">M4.3 Variable cost and levelised total investment cost</a></li>
+  <li><a href="#eqi-M4-4" id="toc-eqi-M4-4" class="nav-link" data-scroll-target="#eqi-M4-4">M4.4 Dispatch between coal and gas (logit)</a></li>
+  <li><a href="#eqi-M4-5" id="toc-eqi-M4-5" class="nav-link" data-scroll-target="#eqi-M4-5">M4.5 Capacity</a></li>
+  <li><a href="#eqi-M4-6" id="toc-eqi-M4-6" class="nav-link" data-scroll-target="#eqi-M4-6">M4.6 Investment allocation (logit with scale-up limits)</a></li>
+  <li><a href="#eqi-M4-7" id="toc-eqi-M4-7" class="nav-link" data-scroll-target="#eqi-M4-7">M4.7 End-user electricity price</a></li>
+  <li><a href="#eqi-M4-8" id="toc-eqi-M4-8" class="nav-link" data-scroll-target="#eqi-M4-8">M4.8 Existing electricity tax removed</a></li>
+  <li><a href="#eqi-M4-9" id="toc-eqi-M4-9" class="nav-link" data-scroll-target="#eqi-M4-9">M4.9 Electricity VAT normalisation</a></li>
+  <li><a href="#eqi-M4-10" id="toc-eqi-M4-10" class="nav-link" data-scroll-target="#eqi-M4-10">M4.10 Phase-out of a power technology</a></li>
+  </ul></li>
+  <li><a href="#sec-E05-a4" id="toc-sec-E05-a4" class="nav-link" data-scroll-target="#sec-E05-a4">A4 Power</a>
+  <ul class="collapse">
+  <li><a href="#eqi-A4-1" id="toc-eqi-A4-1" class="nav-link" data-scroll-target="#eqi-A4-1">A4.1 Generation types of the country</a></li>
+  <li><a href="#eqi-A4-2" id="toc-eqi-A4-2" class="nav-link" data-scroll-target="#eqi-A4-2">A4.2 Power year paths</a></li>
+  <li><a href="#eqi-A4-3" id="toc-eqi-A4-3" class="nav-link" data-scroll-target="#eqi-A4-3">A4.3 Power parameters and system shares</a></li>
+  <li><a href="#eqi-A4-4" id="toc-eqi-A4-4" class="nav-link" data-scroll-target="#eqi-A4-4">A4.4 Derived constants of the generation types, user and demand groups</a></li>
+  <li><a href="#eqi-A4-5" id="toc-eqi-A4-5" class="nav-link" data-scroll-target="#eqi-A4-5">A4.5 Scenario settings of the generation types, variable and levelised variable cost</a></li>
+  <li><a href="#eqi-A4-6" id="toc-eqi-A4-6" class="nav-link" data-scroll-target="#eqi-A4-6">A4.6 Power cost breakdown (memo)</a></li>
+  <li><a href="#eqi-A4-7" id="toc-eqi-A4-7" class="nav-link" data-scroll-target="#eqi-A4-7">A4.7 Electricity excise and renewable subsidies of the scenario</a></li>
+  <li><a href="#eqi-A4-8" id="toc-eqi-A4-8" class="nav-link" data-scroll-target="#eqi-A4-8">A4.8 End-user electricity prices, subsidies and power-sector taxes</a></li>
+  <li><a href="#eqi-A4-9" id="toc-eqi-A4-9" class="nav-link" data-scroll-target="#eqi-A4-9">A4.9 Early retirement and second-round investment</a></li>
+  <li><a href="#eqi-A4-10" id="toc-eqi-A4-10" class="nav-link" data-scroll-target="#eqi-A4-10">A4.10 Capacity target by generation type</a></li>
+  <li><a href="#eqi-A4-11" id="toc-eqi-A4-11" class="nav-link" data-scroll-target="#eqi-A4-11">A4.11 Guarantees on the cost of capital of wind and solar</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E05_power_ets_cbam.html">E5 Power sector, ETS, CBAM and green investment</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-E05" class="quarto-section-identifier">E5 Power sector, ETS, CBAM and green investment</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The equations of <a href="./05_power_ets_cbam.html">chapter 5</a>, each in words, with its implementation assumptions, where Excel-AI computes it and the CPAT Python function that implements it (21 equations). The summary: <a href="./S_summary_equations.html#sec-S05">section S5</a>.</em></p>
+<section id="sec-E05-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E05-assumptions">Implementation assumptions</h2>
+<p><em>The assumptions the implementation makes in this part of the model, beyond the equations below (the implementation notes of <a href="./05_power_ets_cbam.html#sec-notes-05">chapter 5</a> explain them).</em></p>
+<ul>
+<li>Power demand of each subsector grows with the multiple of its demand group, and the demand price is a blend of last year’s residential and industrial end-user prices, so power demand never reads this year’s power price (<a href="./E05_power_ets_cbam.html#eqi-M4-1">M4.1</a>).</li>
+<li>Electricity demand uses the usage elasticity on the autonomous efficiency term and applies the income factor once (legacy bugs L2, L3 fixed); services grow with the services multiple in every year (L1) (<a href="./E05_power_ets_cbam.html#eqi-M4-1">M4.1</a>).</li>
+<li>The 2023-2024 demand shock of legacy’s GHGs data applies to power demand as to fuels (Settings C19, on by default; issue MId5) (<a href="./E05_power_ets_cbam.html#eqi-M4-1">M4.1</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-2">A4.2</a>).</li>
+<li>Required generation is demand times one plus the base-year shares of net exports, statistical differences with transfers and distribution losses, own use and the residual, held at their base-year values (<a href="./E05_power_ets_cbam.html#eqi-M4-2">M4.2</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-3">A4.3</a>).</li>
+<li>Country data take the country value of a generation type where it is positive and the world value otherwise, for every type (L52); the capacity factor is the actual base-year one within the CFOverride bounds, else the studies value (L53) (<a href="./E05_power_ets_cbam.html#eqi-A4-1">A4.1</a>).</li>
+<li>The fuel price for power is the trailing average of the price before new policies over <span class="math inline">\(t-4..t\)</span>, or the spot price if <code>SpotPow</code> is on (L126) (<a href="./E05_power_ets_cbam.html#eqi-M4-3">M4.3</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-5">A4.5</a>).</li>
+<li>The levelised variable cost discounts the variable cost of the remaining years to 2041 at the type’s WACC and is computed before the year loop, because variable costs depend on prices and policies only (<a href="./E05_power_ets_cbam.html#eqi-M4-3">M4.3</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-5">A4.5</a>).</li>
+<li>Only coal and gas are dispatched by the logit; nuclear, oil, wind, solar, hydro, other renewables and biomass run at their capacity factors; each of coal and gas has its own maximum capacity factor (<a href="./E05_power_ets_cbam.html#eqi-M4-4">M4.4</a>).</li>
+<li>A PPA share of coal and gas runs at its capacity factor scaled to the need, whatever its cost, and does not retire early (<a href="./E05_power_ets_cbam.html#eqi-M4-4">M4.4</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-9">A4.9</a>).</li>
+<li>Capacity bought in year <span class="math inline">\(t\)</span> is available in <span class="math inline">\(t+1\)</span>; investment is sized for next year’s requirement estimated with this year’s growth (L67) (<a href="./E05_power_ets_cbam.html#eqi-M4-5">M4.5</a>, <a href="./E05_power_ets_cbam.html#eqi-M4-6">M4.6</a>).</li>
+<li>Hydro does not retire when <code>HydroDoesntRetire</code> is Yes; planned retirement data replace the exponential retirement for any type whose switch is on (<a href="./E05_power_ets_cbam.html#eqi-M4-5">M4.5</a>).</li>
+<li>Early coal retirement compares the coal variable cost with the levelised investment cost of wind and solar, is capped at <code>EarlyMaxShare</code> (0.8) of effective coal capacity, and is 0 in scenario 1 unless <code>EarlyRetirementInBaseline</code> is Yes (<a href="./E05_power_ets_cbam.html#eqi-A4-9">A4.9</a>).</li>
+<li>The investment logit is normalised by the cheapest permitted type (L6) and capped by scale-up limits on total effective capacity; what is left goes to the cheapest types with room, and any remaining deficit to gas only if <code>PwDeficitGas</code> is Yes (<a href="./E05_power_ets_cbam.html#eqi-M4-6">M4.6</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-9">A4.9</a>).</li>
+<li>A capacity target replaces the logit for its type: the type follows a linear path to the target and the logit sizes only the remaining need (<a href="./E05_power_ets_cbam.html#eqi-A4-10">A4.10</a>); a phased-out technology gets no new investment from its phase-out year unless it has a capacity target (<a href="./E05_power_ets_cbam.html#eqi-M4-10">M4.10</a>).</li>
+<li>The supply cost of end-user prices is last year’s generation-weighted average generation cost plus the transmission cost of the user group (<a href="./E05_power_ets_cbam.html#eqi-M4-7">M4.7</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-8">A4.8</a>).</li>
+<li>After the last historical year end-user prices move by the pass-through times the change in supply cost, producer subsidy, consumer-subsidy phase-out and residual, with VAT held; new policy costs and the excise are added with VAT; the price is floored at <code>MinPostSubsidyPowerPrice</code> (<a href="./E05_power_ets_cbam.html#eqi-M4-7">M4.7</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-8">A4.8</a>).</li>
+<li>The rebate returns the carbon cost per kWh generated with fixed base-year shares (L9); the renewable subsidy inputs are deflated from nominal to real (L114) (<a href="./E05_power_ets_cbam.html#eqi-A4-5">A4.5</a>, <a href="./E05_power_ets_cbam.html#eqi-A4-7">A4.7</a>).</li>
+<li>The coal implicit cost enters the coal variable cost and, with <code>PwCoalICTariff</code> = Yes (default), the generation cost and tariffs (<a href="./E05_power_ets_cbam.html#eqi-A4-5">A4.5</a>).</li>
+<li>The new ETS price is the fast estimate in log form on the cap with offsets, with the volatility adjustment, or the override row; no goal seek runs (<a href="./E02_inputs_policies.html#eqi-A1-1">A1.1</a>, <a href="./E02_inputs_policies.html#eqi-M1-11">M1.11</a>); a price floor applies once the ETS starts (<a href="./E02_inputs_policies.html#eqi-M1-10">M1.10</a>).</li>
+<li>In covered sectors the ETS replaces the carbon tax; its auctioned part is a price wedge on fuels and power generation and its free part a shadow price on the efficiency margin, with one auctioned share for every sector (issue I21) (<a href="./E02_inputs_policies.html#eqi-M1-3">M1.3</a>, <a href="./E02_inputs_policies.html#eqi-M1-4">M1.4</a>).</li>
+<li>Power revenues by generation type count the ETS at the permit price on the auctioned part and the renewable subsidies once per kWh generated (L108) (<a href="./E08_revenue_macro_gdp.html#eqi-A6-1">A6.1</a>).</li>
+<li>The CBAM products block has no equation in the summary list; CBAM paid is a memo and is not taken off GDP. The products’ process emissions replace their share of the inventory in total GHG, every product’s whether priced or not, and a product whose parent sub-sector has no energy in the balance responds to its own carbon price (2.2.2; switches <code>CbamProcPrice</code>, <code>CbamProcGhg</code>, Yes by default). The green public investment block is not built.</li>
+<li>In the CBAM Policy Tool’s mode (Excel-AI 2.2.3) the CBAM products are fuel use of their parent sub-sector, not emission factors: their fuel use (output x energy intensity) replaces the parent’s for iron and steel and cement and raises it to at least theirs for aluminium and the fertilisers, in the parent’s base-year fuel mix, before CO2, GHG, revenue and air pollution (EQ-A1.13; issues I215-I219).</li>
+</ul>
+</section>
+<section id="sec-E05-m4" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E05-m4">M4 Power</h2>
+<p><em>Core equations.</em></p>
+<p>Electricity demand, generation, capacity and prices: the engineer model (standard-CPAT). Generation types <span class="math inline">\(f\)</span>: coal, gas, oil, nuclear, wind, solar, hydro, other renewables, biomass.</p>
+<section id="eqi-M4-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-1">M4.1 Electricity demand by sector (last year’s electricity price)</h3>
+<p><strong>In words.</strong> Electricity demand of each sector grows from last year as fuel use does (efficiency gains, demand shock, income), but responds to a blend of last year’s residential and industrial end-user electricity prices, so demand does not depend on this year’s power price. Road electricity comes from the road engineer model.</p>
+<p><span class="math display">\[
+\frac{E_{s,t}}{E_{s,t-1}} = \left(\frac{1}{1 + \alpha_{d} + \alpha^{+}_{t}}\right)^{1 + \epsilon_{U,d}} \Psi_t \left(\frac{Y_t}{Y_{t-1}}\right)^{\epsilon_{Y,d}\, inc_t} \left(\frac{\bar{p}^{T}_{d,t}}{\bar{p}^{T}_{d,t-1}}\right)^{\epsilon_{U,d} + \epsilon_{F,d} + \epsilon_{U,d}\epsilon_{F,d}}, \qquad \bar{p}^{T}_{d,t} = w_d\,p^{T}_{res,t-1} + (1 - w_d)\,p^{T}_{ind,t-1}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{dem}_{s,t} = \mathtt{dem}_{s,t-1}\cdot \mathtt{mult}_{d(s),t}, \qquad \mathtt{pdem}_{d,t} = w_d\,\mathtt{rp}_{res,t-1} + (1 - w_d)\,\mathtt{rp}_{ind,t-1}
+\]</span></p>
+<p><strong>Over:</strong> sectors <span class="math inline">\(s\)</span>; <span class="math inline">\(d = d(s)\)</span> the demand group (transport, residential, industry, services), <span class="math inline">\(w_d\)</span> its price weight</p>
+<p><strong>Implementation assumptions:</strong> The methodology’s form, with Excel-AI’s timing: the demand price <span class="math inline">\(\bar{p}^T\)</span> is a blend of last year’s residential and industrial end-user prices, so power demand does not depend on this year’s power price. The methodology writes the GDP elasticity <span class="math inline">\(\epsilon_G\)</span> (undefined there); Excel-AI uses <span class="math inline">\(\epsilon_Y\)</span> with the income factor. Road electricity comes from the road engineer model.</p>
+<p><strong>Excel-AI:</strong> E52-E54 (LAMBDA DEMANDMULT)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._mult</code>, <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.demand_multiplier</code>, <code>cpat_model.mitigation.power.equations.demand_price</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Engineer model &gt; Power demand</p>
+</section>
+<section id="eqi-M4-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-2">M4.2 Generation required</h3>
+<p><strong>In words.</strong> The generation the power sector must supply: total electricity demand grossed up, at base-year shares, for net imports, losses and statistical differences, the energy industry’s own use and a residual. Dispatch and investment have to meet this quantity.</p>
+<p><span class="math display">\[
+g_t = \sum_s E_{s,t}\left(1 + net_{t_0} + eiu_{t_0} + \Delta^{dif}_{t_0}\right)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{req}_t = \mathtt{demtot}_t \cdot (1 + \mathtt{net}^{\dagger} + \mathtt{eiu}^{\dagger} + \mathtt{dif}^{\dagger})
+\]</span></p>
+<p><strong>Excel-AI:</strong> E57</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.required_generation</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Engineer model &gt; Power demand</p>
+</section>
+<section id="eqi-M4-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-3">M4.3 Variable cost and levelised total investment cost</h3>
+<p><strong>In words.</strong> The costs that drive power choices: each generation type’s variable cost (operation, the recent average fuel price over efficiency, implicit costs and new carbon prices per kWh) and its levelised total investment cost (the levelised variable cost over the remaining years plus the levelised fixed cost). Dispatch uses the first (<a href="./E05_power_ets_cbam.html#eqi-M4-4">M4.4</a>), investment the second (<a href="./E05_power_ets_cbam.html#eqi-M4-6">M4.6</a>).</p>
+<p><span class="math display">\[
+vc_{f,t} = vop_{f,t} + \frac{\bar{p}_{f,t}}{\nu_f} + ip_{f,t} + ncp_{f,t}, \qquad tic_{f,t} = \overline{vc}_{f,t} + fix^{fl}_{f,t}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{tvc}_{f,t} = \mathtt{vop}^{\dagger}_{f,t} + \frac{\mathtt{fpp}_{f,t}}{\mathtt{nuu}_f} + \mathtt{ipc}^{\dagger}_{f,t} + \mathtt{ccp}_{f,t}, \qquad \mathtt{tic}_{f,t} = \mathtt{lvc}_{f,t} + \mathtt{lfx}_{f,t}
+\]</span></p>
+<p><strong>Over:</strong> generation types <span class="math inline">\(f\)</span></p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(\bar{p}\)</span> is the fuel price averaged over <span class="math inline">\([t-4, t]\)</span>; <span class="math inline">\(\overline{vc}\)</span> the levelised variable cost, a discounted average of <span class="math inline">\(vc\)</span> from <span class="math inline">\(t\)</span> to the last year (computed before the year loop: it depends on prices and policies only).</p>
+<p><strong>Excel-AI:</strong> E37-E43, E46</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._cax</code>, <code>cpat_model.mitigation.power.block.prepare</code>, <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.averaged</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Power prices &gt; Concepts 1-2</p>
+</section>
+<section id="eqi-M4-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-4">M4.4 Dispatch between coal and gas (logit)</h3>
+<p><strong>In words.</strong> How generation is shared between coal and gas plants: a logit on their variable costs relative to the cheaper one, so the cheaper fuel gets the larger but not the whole share, with the sensitivity set by the dispatch parameter. Other types run at their capacity factors. A carbon price shifts generation from coal to gas here.</p>
+<p><span class="math display">\[
+\lambda_f = \frac{e^{-K_{dispatch} H_f}}{\sum_{f'} e^{-K_{dispatch} H_{f'}}}, \qquad H_f = \frac{vc_f}{vc^{lc}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{lgd}_{f} = \frac{\exp(-\mathtt{K\_dispatch}^{\dagger}\cdot \mathtt{tvc}_f/\min(\mathtt{tvc}))}{\sum_{f'}\exp(-\mathtt{K\_dispatch}^{\dagger}\cdot \mathtt{tvc}_{f'}/\min(\mathtt{tvc}))}
+\]</span></p>
+<p><strong>Over:</strong> <span class="math inline">\(f \in\)</span> {coal, gas}; other types run at their capacity factors</p>
+<p><strong>Excel-AI:</strong> E57-E60 (LAMBDAs DISPATCH, LOGITW)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._gen_mwy</code>, <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.cheapest</code>, <code>cpat_model.mitigation.power.equations.dispatch_weight</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Engineer model &gt; Dispatch decision</p>
+</section>
+<section id="eqi-M4-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-5">M4.5 Capacity</h3>
+<p><strong>In words.</strong> The capacity of each generation type: last year’s capacity less retirement plus investment, with retirement equal to capacity over the type’s lifetime. Coal retirements follow plant data where available, plus cost-based early retirement (<a href="./E05_power_ets_cbam.html#eqi-A4-9">A4.9</a>).</p>
+<p><span class="math display">\[
+cap_{f,t} = cap_{f,t-1} - ret_{f,t-1} + inv_{f,t-1}, \qquad ret_{f,t} = \frac{cap_{f,t}}{lif_f}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cap}_{f,t} = \mathtt{cap}_{f,t-1} - \mathtt{ret}_{f,t-1} + \mathtt{nim}_{f,t-1}, \qquad \mathtt{ret}_{f,t} = \mathtt{cap}_{f,t} / \mathtt{lif}^{\dagger}_f
+\]</span></p>
+<p><strong>Over:</strong> generation types <span class="math inline">\(f\)</span></p>
+<p><strong>Implementation assumptions:</strong> The methodology writes the stock equation with <span class="math inline">\(g\)</span>; it is capacity. Coal retirements follow plant data where available, plus cost-based early retirement (appendix A4).</p>
+<p><strong>Excel-AI:</strong> E56, E61, E62</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._cap</code>, <code>cpat_model.mitigation.power.block._cap0</code>, <code>cpat_model.mitigation.power.block._ret_rec</code>, <code>cpat_model.mitigation.power.block._rr</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Engineer model &gt; Retirement and capacity needed</p>
+</section>
+<section id="eqi-M4-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-6">M4.6 Investment allocation (logit with scale-up limits)</h3>
+<p><strong>In words.</strong> How new investment is shared among generation types: a logit on their levelised total investment cost relative to the cheapest, weighted by scale-up limits. What the limits leave unallocated goes to the cheapest types in a second round (<a href="./E05_power_ets_cbam.html#eqi-A4-9">A4.9</a>). Carbon prices tilt new capacity towards low-carbon types through this equation.</p>
+<p><span class="math display">\[
+\frac{ivp_{f,t}}{\sum_{f'} ivp_{f',t}} = \zeta_{f}\,\frac{e^{-K_i H_{i,f}}}{\sum_{f'} e^{-K_i H_{i,f'}}}, \qquad H_{i,f} = \frac{tic_{f}}{tic^{lc}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{lgi}_{f,t} = \mathtt{zeta}^{\dagger}_f\,\frac{\exp(-\mathtt{K\_inv}^{\dagger}\cdot\mathtt{tic}_f/\min(\mathtt{tic}))}{\sum_{f'}\exp(-\mathtt{K\_inv}^{\dagger}\cdot\mathtt{tic}_{f'}/\min(\mathtt{tic}))}
+\]</span></p>
+<p><strong>Over:</strong> generation types <span class="math inline">\(f\)</span></p>
+<p><strong>Implementation assumptions:</strong> A second round allocates what the scale-up limits leave unallocated to the cheapest types (appendix A4).</p>
+<p><strong>Excel-AI:</strong> E63-E67 (LAMBDAs FIRSTROUND, CHEAPFILL)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.cheapest</code>, <code>cpat_model.mitigation.power.equations.first_round</code>, <code>cpat_model.mitigation.power.equations.investment_need</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Engineer model &gt; Investment decision</p>
+</section>
+<section id="eqi-M4-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-7">M4.7 End-user electricity price</h3>
+<p><strong>In words.</strong> The electricity price paid by residential and industrial users: changes in the supply cost (last year’s average generation cost plus transmission) pass into the price before new policies at the pass-through rate, and the new carbon cost per kWh (net of rebate if chosen) and the power excise are added, with VAT. It drives electricity demand the next year (<a href="./E05_power_ets_cbam.html#eqi-M4-1">M4.1</a>).</p>
+<p><span class="math display">\[
+sp^{T}_{g,t} = gnc^{av}_{t-1} + tmc_g, \qquad p^{0,T}_{g,t} = p^{0,T}_{g,t-1} + pcc_g\left(sp^{T}_{g,t} - sp^{T}_{g,t-1}\right)(1 + vatrate_g), \qquad p^{T}_{g,t} = p^{0,T}_{g,t} + \left(ncp^{av}_t\, pcc_g\,(1 - reb) + pex_{g,t}\right)(1 + vatrate_g)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{sc}_{g,t} = \mathtt{gncav}_{t-1} + \mathtt{tmc}^{\dagger}_g, \quad \mathtt{rppre}_{g,t} = \mathtt{rppre}_{g,t-1} + \mathtt{rp.ctrl}_g\,(\mathtt{sc}_{g,t} - \mathtt{sc}_{g,t-1})(1 + \mathtt{vatr}^{\dagger}_g), \quad \mathtt{rp}_{g,t} = \mathtt{rppre}_{g,t} + (\mathtt{ccpav}_t\,\mathtt{rp.ctrl}_g\,(1 - \mathtt{rbs}) + \mathtt{pex}_{g,t})(1 + \mathtt{vatr}^{\dagger}_g)
+\]</span></p>
+<p><strong>Over:</strong> user groups <span class="math inline">\(g\)</span> (residential, industry); <span class="math inline">\(gnc^{av} = \sum_f gns_f\,gnc_f\)</span> the generation-weighted generation cost</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI’s form (data up to the last historical year, then cost changes passed through at <span class="math inline">\(pcc_g\)</span>; the supply cost uses last year’s generation cost). The methodology instead adds a markup <span class="math inline">\(mu^T\)</span> calibrated to historical retail prices; Excel-AI’s subsidy gap <span class="math inline">\(p^0/(1+vatrate) - sp^T\)</span> plays that role (appendix A4). <span class="math inline">\(reb\)</span> is the rebate switch, <span class="math inline">\(pex\)</span> the power excise.</p>
+<p><strong>Excel-AI:</strong> E48-E51</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.end_user_price</code>, <code>cpat_model.mitigation.power.equations.generation_cost</code>, <code>cpat_model.mitigation.power.equations.price_before_policies</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Power prices &gt; Concept 4</p>
+</section>
+<section id="eqi-M4-8" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-8">M4.8 Existing electricity tax removed</h3>
+<p><strong>In words.</strong> After the last historical year, the part of the positive existing electricity tax that is not kept (<a href="./E02_inputs_policies.html#eqi-M1-12">M1.12</a>) is removed for each user group. It enters the electricity excise added to the price before VAT.</p>
+<p><span class="math display">\[
+x^{e}_{u,t} = -\mathbb{1}[t &gt; T_{hist}]\,(1 - \xi_{ecy,t})\max(tx^e_{u,t}, 0)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{xte}_{u,t}
+\]</span></p>
+<p><strong>Over:</strong> electricity users <span class="math inline">\(u\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.43); in the excise of the price before VAT (pex).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 10 (xte, pex)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.existing_tax_removed</code></p>
+</section>
+<section id="eqi-M4-9" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-9">M4.9 Electricity VAT normalisation</h3>
+<p><strong>In words.</strong> The extra electricity VAT per kWh when electricity’s VAT is brought up to the general rate (<a href="./E02_inputs_policies.html#eqi-M1-13">M1.13</a>): the phase-in share times the rate gap, applied to the price before new policies and the carbon cost passed on net of rebates, expressed before VAT. It is added to the electricity excise.</p>
+<p><span class="math display">\[
+v^{e}_{u,t} = \nu_{ecy,t}\,\max(0, \bar{v}_t - v_u)\left(\frac{p^{pre}_{u,t}}{1 + v_u} + c_t\,\pi\,(1 - r)\right)\Big/(1 + v_u)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{vte}_{u,t};\quad \mathtt{pex} = \text{excise} + \mathtt{xte} + \mathtt{vte}
+\]</span></p>
+<p><strong>Over:</strong> electricity users <span class="math inline">\(u\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.44): per kWh before VAT, as pex is taxed at the VAT rate; <span class="math inline">\(c_t\,\pi\,(1 - r)\)</span> is the carbon cost passed on net of rebates.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 10 (vte, pex)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._spe_rp_sgap</code>, <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.electricity_vat_normalisation</code></p>
+</section>
+<section id="eqi-M4-10" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M4-10">M4.10 Phase-out of a power technology</h3>
+<p><strong>In words.</strong> The phase-out of coal, gas, oil or nuclear power: from the chosen start year the technology gets no new investment, so its capacity declines as plants retire. A capacity target for the same technology (<a href="./E05_power_ets_cbam.html#eqi-A4-10">A4.10</a>) takes precedence.</p>
+<p><span class="math display">\[
+inv_{k,t} = \begin{cases} \text{No} &amp; \text{phase-out ticked},\ t \ge T^{po}_k,\ \text{no capacity target} \\ inv^{set}_k &amp; \text{else} \end{cases}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{invs}_{k,t},\ \mathtt{perm}_{k,t} = \text{"No"} \text{ if } \mathtt{PowPhoOn}_k \wedge t \ge \mathtt{PowPhoStart}_k \wedge \neg\mathtt{PowCapOn}_k
+\]</span></p>
+<p><strong>Over:</strong> power technologies <span class="math inline">\(k\)</span> (page D2: coal, gas, oil, nuclear)</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI 2.0.2 (wireframe v22: a tick and the year the phase-out begins, no year for reaching zero). From that year the technology gets no new investment; its capacity declines with retirement. A capacity target of the technology wins (it keeps the setting Manual).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 3 (invs, perm)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._phx_invs</code>, <code>cpat_model.mitigation.power.block.prepare</code>, <code>cpat_model.mitigation.power.equations.permitted</code>, <code>cpat_model.mitigation.power.equations.permitted_if_present</code></p>
+</section>
+</section>
+<section id="sec-E05-a4" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E05-a4">A4 Power</h2>
+<p><em>Mitigation adjustments.</em></p>
+<p>To complete: capacity factors and overrides; vintages of capital cost and storage (E34-E36); VRE share and storage (methodology: <span class="math inline">\(sst = 9v^2\)</span>, long-term storage above 75%); early coal retirement (E62); investment need (E63, <span class="math inline">\(Req_t^2/Req_{t-1}\)</span>); second-round investment; manual capacity; PPAs; supply cost lag (E48); subsidy gap; renewable subsidies and rebates.</p>
+<section id="eqi-A4-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-1">A4.1 Generation types of the country</h3>
+<p><strong>In words.</strong> The data of each generation type for the country: costs, lifetime, capacity factor, efficiency and cost of capital (country values where available, else world values), with efficiency and capacity factor from the base-year energy balance and capacity within bounds, and whether and from when investment in the type is permitted.</p>
+<p><span class="math display">\[
+x_k = \begin{cases} x^{country}_k &amp; x^{country}_k &gt; 0 \\ x^{world}_k &amp; \text{otherwise} \end{cases}, \quad \eta_k = \frac{Out_k}{In_k\,\kappa} \ (\ge \eta^{min}), \quad cf_k = \frac{Gen_k}{IC_k} \ (\text{within the bounds, else the studies value})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cax0}, \mathtt{life}, \mathtt{opfx}, \mathtt{vop}, \mathtt{cf}, \mathtt{eff}, \mathtt{wacc}, \mathtt{dlf} = \frac{1 - (1+r)^{-N}}{1 - (1+r)^{-1}}
+\]</span></p>
+<p><strong>Over:</strong> generation types <span class="math inline">\(k\)</span> (coal, gas, oil, nuclear, wind, solar, hydro, other renewables, biomass)</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. Costs, lifetime and capacity factor of the legacy Power table (country where positive, else world); efficiency and capacity factor from the base-year energy balance and installed capacity; WACC by WACCSource (country rate plus the coal or technology premium of the income group, the studies value, a user or income-group rate, at least MinimumWACC). Investment permitted (If Present*: when the type has more than InvPresentShare of capacity) and its first year (hydro from the base year when it has more than HydInvShare of generation).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Inputs_ptech, Inputs_pset (build_inputs_powerdata)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.power.data.power_tech</code></p>
+</section>
+<section id="eqi-A4-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-2">A4.2 Power year paths</h3>
+<p><strong>In words.</strong> Year paths of the power block: the decline of capital costs by technology, storage costs, the income factor of demand (a polynomial in log GDP per capita), the 2023-2024 demand shock and planned coal retirements.</p>
+<p><span class="math display">\[
+\text{capex time factors } \tau_{k,t}, \quad \text{storage costs}, \quad \iota_t = \max\!\left(0, P_4(\min(\ln y^{pc}_{t-1}, \bar{\ell}))\right)/n
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{tcf}_{k,t}, \mathtt{cbat}_t, \mathtt{cel}_t, \mathtt{incp}_t, \mathtt{incf}_t, \mathtt{shock}_t, \mathtt{pret}_{coa,t}
+\]</span></p>
+<p><strong>Over:</strong> years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. Capex time factors of the RenewableCostDeclineRate scenario for renewables (missing series: the old series for wind and solar, medium otherwise), medium for the others; income factor a quartic polynomial in log GDP per capita of the previous year; demand shock of 2023-2024 (GHGs data); planned coal retirement where the data flag it.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Inputs_ppath (build_inputs_powerdata)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.power.data.power_paths</code></p>
+</section>
+<section id="eqi-A4-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-3">A4.3 Power parameters and system shares</h3>
+<p><strong>In words.</strong> The shares that turn final electricity demand into required generation (<a href="./E05_power_ets_cbam.html#eqi-M4-2">M4.2</a>): net imports, losses and statistical differences, the energy industry’s own use and a residual, each relative to base-year final electricity demand from the energy balance.</p>
+<p><span class="math display">\[
+s_{nxp} = -\frac{M + X}{D}, \quad s_{tsd} = -\frac{SD + TR + DL}{D}, \quad s_{eou} = -\frac{OU}{D}, \quad s_{add} = \frac{G}{D} - 1 - s_{nxp} - s_{tsd} - s_{eou}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{req\_factor} = (1 + s_{nxp} + s_{tsd} + s_{eou} + s_{add})\,\kappa \cdot 1000 / 8760
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. <span class="math inline">\(D\)</span> final electricity demand of the base year (energy balance), <span class="math inline">\(G\)</span> base-year generation (ktoe).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Inputs_ppar; Inputs rows 254-263</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.power.data.power_params</code></p>
+</section>
+<section id="eqi-A4-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-4">A4.4 Derived constants of the generation types, user and demand groups</h3>
+<p><strong>In words.</strong> Constants derived from the data of the generation types: annualised and levelised capital costs per kWh, fuel input and CO2 per kWh from efficiency; and, for the user and demand groups, transmission costs, pass-through, VAT, elasticities and base-year electricity demand by subsector.</p>
+<p><span class="math display">\[
+acap_k = \frac{1/N_k + r_k\,\bar{s}}{cf_k \cdot 8760}, \quad lcap_k = \frac{1}{cf_k \cdot 8760 \cdot dlf_k}, \quad k^{fuel}_k = \frac{0.0036}{\eta_k}, \quad ef^{kWh}_k = ef_k\,k^{fuel}_k
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{acap}, \mathtt{afix}, \mathtt{lcap}, \mathtt{lfix}, \mathtt{k}, \mathtt{efk}, \mathtt{xcp0}; \quad \mathtt{aeef}_d = (1 + \alpha_d + a)^{-(1+\epsilon^U_d)}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation: <span class="math inline">\(\bar{s}\)</span> the average outstanding share of capital (CapAvgShr). User groups (residential, industry): transmission cost, pass-through, VAT and historical prices; demand groups (transport, residential, industry, services): electricity elasticities and the efficiency multiple; base-year demand by subsector from the energy balance or EnergyCons (BalancesOrConsumption).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Inputs rows 204-252 (build_inputs_power)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.power.data.power_types</code></p>
+</section>
+<section id="eqi-A4-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-5">A4.5 Scenario settings of the generation types, variable and levelised variable cost</h3>
+<p><strong>In words.</strong> The variable cost of each generation type in the scenario: operation cost, its fuel’s price before new policies (averaged over recent years) per kWh, the change in existing carbon pricing, coal’s implicit cost, new carbon taxes, ETS cost and excises, and the shadow price with its rebate. The levelised cost discounts the remaining years.</p>
+<p><span class="math display">\[
+tvc_{k,t} = vfix_k + \bar{p}^{f}_{k,t}\,k^{fuel}_k + xck_{k,t} + cic_t\,\mathbb{1}[k = coal] + xac_{k,t} + shk_{k,t} + reb_t, \qquad lvc_{k,t} = \frac{\sum_{\tau \ge t} (1+r_k)^{t_0 - \tau}\,tvc_{k,\tau}}{\sum_{\tau \ge t} (1+r_k)^{t_0 - \tau}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{tvc}_{k,t} = \mathtt{vbc} + \mathtt{xac} + \mathtt{shk} + \mathtt{reb}, \quad \mathtt{lvc}_{k,t} = \frac{d_t\,\mathtt{tvcx}_t + (\mathtt{dsum}_t - d_t)\,\mathtt{lvc}_{t+1}}{\mathtt{dsum}_t}
+\]</span></p>
+<p><strong>Over:</strong> generation types <span class="math inline">\(k\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. The scenario’s A0 settings: capacity factor (actual within CFOverride bounds, else the studies value), efficiency (actual above MinimumThermalEfficiency), WACC by WACCSource. <span class="math inline">\(\bar{p}^f\)</span>: the price before new policies of the type’s fuel, the average over the year and up to PwAvgLag years before (spot prices if chosen); <span class="math inline">\(xck\)</span> the change in existing carbon pricing against the price data, <span class="math inline">\(cic\)</span> the coal implicit cost (GoalSeekCoal, short to long term by CoalICYr), <span class="math inline">\(xac\)</span> new carbon tax, ETS cost and the new taxes of the fuel price reform per kWh, <span class="math inline">\(shk\)</span> the shadow price, <span class="math inline">\(reb\)</span> the rebate of the shadow price. The levelised variable cost discounts the remaining years at the type’s WACC.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 4 (A0, B, C, D)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.equations.base_variable_cost</code>, <code>cpat_model.mitigation.power.equations.capacity_factor</code>, <code>cpat_model.mitigation.power.equations.carbon_intensity</code>, <code>cpat_model.mitigation.power.equations.coal_implicit_cost</code></p>
+</section>
+<section id="eqi-A4-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-6">A4.6 Power cost breakdown (memo)</h3>
+<p><strong>In words.</strong> A memo breakdown of each generation type’s cost per kWh into capital, operation and maintenance, fuel (with existing carbon pricing), new policy costs and the renewable subsidy, with a check against the cost the model uses.</p>
+<p><span class="math display">\[
+cost_k = capex_k + O\&amp;M_k + fuel_k + sys_k + policy_k + rns_k
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{pcbcap}, \mathtt{pcbom}, \mathtt{pcbfu}, \mathtt{pcbcp}, \mathtt{pcbrns}, \mathtt{pcbchk}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation: levelised capital cost, fixed and variable O&amp;M, fuel and existing carbon pricing, new policy costs, renewable subsidy; the check against the cost used.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 4 (cost breakdown)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._cost_breakdown</code>, <code>cpat_model.mitigation.power.equations.breakdown_capital</code>, <code>cpat_model.mitigation.power.equations.breakdown_fuel</code>, <code>cpat_model.mitigation.power.equations.breakdown_om</code></p>
+</section>
+<section id="eqi-A4-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-7">A4.7 Electricity excise and renewable subsidies of the scenario</h3>
+<p><strong>In words.</strong> The new electricity excise of each user group in policy scenarios (a manual path and the fuel price reform of electricity) and the renewable subsidy per kWh (the baseline subsidy plus any additional subsidy, phased out over its period), in real terms. They enter electricity prices and power-sector costs.</p>
+<p><span class="math display">\[
+entx_{u,t} = \mathbb{1}[o \ne B]\left(\text{manual excise}_{u,t}\,\delta_t + FPR_{ecy,u,t}\right), \qquad rns_{k,t} = -\left(s^{BL} + s^{add}_t\right)\nu_t
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{entx}_{u,t}, \mathtt{rnsp}_t, \mathtt{rns}_{k,t}, \mathtt{exs}_t = \mathtt{gint}\cdot \mathtt{cptraj}_t \cdot \mathbb{1}[\text{electricity excise scenario}]
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. The manual excise path applies with AdditionalExcise (nominal inputs deflated); the additional renewable subsidy phases out over RenSubsidyAddPhaseoutYrs from its start year; hydro by RenewableSubsidyHydro.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 4 (entxd, entx, rnsp, rns, exs)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._rns</code>, <code>cpat_model.mitigation.power.equations.carbon_excise</code>, <code>cpat_model.mitigation.power.equations.electricity_excise</code>, <code>cpat_model.mitigation.power.equations.renewable_subsidy</code></p>
+</section>
+<section id="eqi-A4-8" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-8">A4.8 End-user electricity prices, subsidies and power-sector taxes</h3>
+<p><strong>In words.</strong> End-user electricity prices after the last historical year: the price before new policies moves with the supply cost, the producer subsidy, the consumer-subsidy phase-out and other residuals at the pass-through rate; new policy costs (rebated if chosen) and the scenario’s excise are added, with VAT, above a minimum price.</p>
+<p><span class="math display">\[
+rp_{u,t} = \max\!\left(rp^{pre}_{u,t} + (\bar{c}_t\,\pi\,(1 - rb) + pex_{u,t})(1 + vat_u),\ p^{min}\right), \quad rp^{pre}_{u,t} = rp^{pre}_{u,t-1} + \pi\,\Delta(sc + ps + csd + ores)_{u,t}(1 + vat_u)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{rp}_{u,t}, \mathtt{rppre}_{u,t}, \mathtt{sc}_{u,t} = \mathtt{gncav}_{t-1} + \mathtt{tmc}_u, \mathtt{pseu}, \mathtt{ores}, \mathtt{csd}, \mathtt{txe}, \mathtt{rpnv}
+\]</span></p>
+<p><strong>Over:</strong> user groups <span class="math inline">\(u\)</span> (residential, industry)</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. Historical years: the data price; after the last historical year the price moves with the supply cost (average generation cost of last year plus transmission), the producer subsidy per kWh, the consumer subsidy phase-out and the other residual, passed through at PowerSectorPriceChangePassOn; new policy costs (<span class="math inline">\(\bar{c}\)</span> the share-weighted policy cost per kWh, rebated if chosen) and the excise of the scenario. Producer subsidies are split between the groups by their supply-cost gap (floor PsElFloor).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 4 (G1, G2)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.consumer_subsidy</code>, <code>cpat_model.mitigation.power.equations.consumption</code>, <code>cpat_model.mitigation.power.equations.existing_tax</code></p>
+</section>
+<section id="eqi-A4-9" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-9">A4.9 Early retirement and second-round investment</h3>
+<p><strong>In words.</strong> Coal plants retire early, up to a maximum share of their capacity, as far as cheaper wind and solar can grow. The investment need left after the logit allocation (<a href="./E05_power_ets_cbam.html#eqi-M4-6">M4.6</a>) goes to the cheapest permitted types with room under their scale-up limits, and any remainder to gas where chosen.</p>
+<p><span class="math display">\[
+early_t = \frac{\max\!\left(0, \min(K^{eff}_{coal,t}\,\bar{e}, g^{re}_t)(1 - s^{ec}_t)\right)}{cf_{coal}}\,f^{early}(1 - ppa_t), \quad second_k = \min\!\left(space_k,\ deficit - \sum_{j: tic_j &lt; tic_k} space_j\right)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{early}, \mathtt{egrow}, \mathtt{ecshr}, \mathtt{second}, \mathtt{deficit}, \mathtt{dgas}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation: coal retires early up to EarlyMaxShare of its effective capacity, as far as wind and solar can grow and are cheaper (logit share <span class="math inline">\(s^{ec}\)</span>); the investment need left after the logit allocation goes to the cheapest permitted types with space under their scale-up limit (ties broken by the type order), the rest to gas if PwDeficitGas.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 4 (K4, K5, investment)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block._rate</code>, <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.deficit</code>, <code>cpat_model.mitigation.power.equations.early_retirement</code></p>
+</section>
+<section id="eqi-A4-10" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-10">A4.10 Capacity target by generation type</h3>
+<p><strong>In words.</strong> A capacity target for a generation type: capacity moves linearly from its base-year level to the target in the target year, then continues the line or holds the target. The type builds what it needs to follow the path after retirement, and the investment need left for the logit allocation (<a href="./E05_power_ets_cbam.html#eqi-M4-6">M4.6</a>) falls by that amount.</p>
+<p><span class="math display">\[
+w_{k,t} = \begin{cases} \dfrac{\max(0, t - t_0)}{\max(1, T_k - t_0)} &amp; \text{Linear} \\ \min\!\left(1, \dfrac{\max(0, t - t_0)}{\max(1, T_k - t_0)}\right) &amp; \text{Constant} \end{cases}, \quad \overline{cap}_{k,t} = \max\!\left(0,\ cap_{k,t_0} + (1000\,G_k - cap_{k,t_0})\,w_{k,t}\right), \quad inv^{man}_{k,t} = \max\!\left(0,\ \overline{cap}_{k,t+1} - \overline{cap}_{k,t} + ret_{k,t}\right) cf_k
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{cty}_k = \mathtt{PowCapYear}_k, \quad \mathtt{ctsh}_{k,t}, \quad \mathtt{ctp}_{k,t} = \max\!\left(0,\ \mathtt{cap0}_k + (\mathtt{PowCap}_k\cdot\mathtt{Thousand} - \mathtt{cap0}_k)\,\mathtt{ctsh}_{k,t}\right) \ (-1 \text{ if off}), \quad \mathtt{mancap}_{k,t} = \mathtt{ctp}_{k,t}, \quad \mathtt{mani}_{k,t} = \max(0, \mathtt{ctp}_{k,t+1} - \mathtt{mancap}_{k,t} + \mathtt{ret}_{k,t})\,\mathtt{cfu}_k, \quad \mathtt{needm}_t = \max(\mathtt{need}_t - \textstyle\sum_k \mathtt{mani}_{k,t}, 0)
+\]</span></p>
+<p><strong>Over:</strong> generation types <span class="math inline">\(k\)</span> with the target on (<code>PowCapOn&lt;Type&gt;</code>), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.61, user 2026-11-17, D5; page D2). The path runs from base-year (<span class="math inline">\(t_0\)</span>) capacity <span class="math inline">\(cap_{k,t_0}\)</span> (MW) to the target <span class="math inline">\(G_k\)</span> (GW, <code>PowCap&lt;Type&gt;</code>) by the target year <span class="math inline">\(T_k\)</span> (<code>PowCapYear&lt;Type&gt;</code>, default 2035), then continues the line (Linear) or holds the target (Constant; <code>PowCapCont&lt;Type&gt;</code>, default Constant). A type with a target has the investment setting Manual (invs): the manual capacity follows the path, its investment (in generation, at the capacity factor used) is what reaches next year’s target after retirement (none in the last year), and the investment need left for the logit allocation (<a href="./E05_power_ets_cbam.html#eqi-M4-6">M4.6</a>) is reduced by it. Without a target ctp is -1 and the type keeps its NewInv setting.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 4 (cty, ctsh, ctp, invs, mancap, mani, needm)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.capacity_target_path</code>, <code>cpat_model.mitigation.power.equations.capacity_target_share</code>, <code>cpat_model.mitigation.power.equations.manual_investment</code></p>
+</section>
+<section id="eqi-A4-11" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A4-11">A4.11 Guarantees on the cost of capital of wind and solar</h3>
+<p><span class="math display">\[
+g_{w,t} = c\,s_w\,[S_w \le t \le E_w], \quad wacc_{w,t} = \max(0,\ wacc_w - g_{w,t})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{guar}_{w,t} = \mathtt{PowGuarCut}\cdot\mathtt{PowGuarShare}_w\cdot[\mathtt{PowGuarStart}_w \le t \le \mathtt{PowGuarEnd}_w], \quad \mathtt{wac}_{w,t} = \max(0, \mathtt{wac}_w - \mathtt{guar}_{w,t})
+\]</span></p>
+<p><strong>Over:</strong> wind and solar <span class="math inline">\(w\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (2.2.0, user 2026-11-24; page D3): a guarantee lowers the WACC of wind and solar by the cut for a fully guaranteed investment <span class="math inline">\(c\)</span> (<code>PowGuarCut</code>, default 4 points) times the guaranteed share <span class="math inline">\(s_w\)</span>, from the start to the target year; the WACC used never goes below 0. A guarantee is not a fiscal cost.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 1 (guar), section 3 (wac)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.equations.guarantee_cut</code>, <code>cpat_model.mitigation.power.equations.guaranteed_wacc</code></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./E04_energy_demand.html" class="pagination-link" aria-label="E4 Energy demand, regulations and feebates">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">E4 Energy demand, regulations and feebates</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./E06_road_engineer.html" class="pagination-link" aria-label="E6 Road transport: the engineer model">
+        <span class="nav-page-text">E6 Road transport: the engineer model</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

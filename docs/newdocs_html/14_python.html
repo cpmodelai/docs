@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>14&nbsp; CPAT Python integration – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./S_summary_equations.html" rel="next">
+<link href="./13_excel_ai.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01_overview.html">Part I: Documentation</a></li><li class="breadcrumb-item"><a href="./14_python.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-nb-py-what" id="toc-sec-nb-py-what" class="nav-link active" data-scroll-target="#sec-nb-py-what"><span class="header-section-number">14.1</span> What CPAT Python is</a></li>
+  <li><a href="#sec-nb-py-layout" id="toc-sec-nb-py-layout" class="nav-link" data-scroll-target="#sec-nb-py-layout"><span class="header-section-number">14.2</span> The package</a></li>
+  <li><a href="#sec-nb-py-run" id="toc-sec-nb-py-run" class="nav-link" data-scroll-target="#sec-nb-py-run"><span class="header-section-number">14.3</span> How a run works</a></li>
+  <li><a href="#sec-nb-py-running" id="toc-sec-nb-py-running" class="nav-link" data-scroll-target="#sec-nb-py-running"><span class="header-section-number">14.4</span> How to run it</a></li>
+  <li><a href="#sec-nb-py-speed" id="toc-sec-nb-py-speed" class="nav-link" data-scroll-target="#sec-nb-py-speed"><span class="header-section-number">14.5</span> Speed</a></li>
+  <li><a href="#sec-nb-py-excel" id="toc-sec-nb-py-excel" class="nav-link" data-scroll-target="#sec-nb-py-excel"><span class="header-section-number">14.6</span> Stored outputs and how Python results reach Excel</a></li>
+  <li><a href="#sec-nb-py-tests" id="toc-sec-nb-py-tests" class="nav-link" data-scroll-target="#sec-nb-py-tests"><span class="header-section-number">14.7</span> Testing</a></li>
+  <li><a href="#sec-nb-py-norms" id="toc-sec-nb-py-norms" class="nav-link" data-scroll-target="#sec-nb-py-norms"><span class="header-section-number">14.8</span> Norms</a></li>
+  <li><a href="#sec-nb-py-change" id="toc-sec-nb-py-change" class="nav-link" data-scroll-target="#sec-nb-py-change"><span class="header-section-number">14.9</span> Changing the model in Python</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01_overview.html">Part I: Documentation</a></li><li class="breadcrumb-item"><a href="./14_python.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch14" class="quarto-section-identifier"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The model in Python: Coded CPAT, how it relates to Excel-AI, its package, how to run and test it.</em></p>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+In this chapter
+</div>
+</div>
+<div class="callout-body-container callout-body">
+
+</div>
+</div>
+<p>This chapter describes CPAT Python (Coded CPAT): the Python implementation of the CPAT-AI model in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/README.md"><code>coded/</code></a>. It covers how it relates to Excel-AI, the package and where each chapter of this book sits in it, how a run works, how to run it, its speed, how its results reach Excel, its tests and norms, and how the model is changed in Python. The rules are in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/NORMS.md"><code>coded/NORMS.md</code></a>; open work is in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/TODO.md"><code>coded/TODO.md</code></a>.</p>
+<section id="sec-nb-py-what" class="level2" data-number="14.1">
+<h2 data-number="14.1" class="anchored" data-anchor-id="sec-nb-py-what"><span class="header-section-number">14.1</span> What CPAT Python is</h2>
+<p>CPAT Python computes what Excel-AI computes, number for number: the mitigation model, the distribution module, the transport co-benefits module (modes Legacy and Engineer) and the air pollution module as the unified workbook links it. It is written to be read first: each equation is one small function. One entry point, <code>cpat_model.run(scenarios, settings)</code>, serves the command line, the Shiny app and the tests.</p>
+<p><strong>One model, two implementations.</strong> Excel-AI is the specification (<code>coded/NORMS.md</code> 0.1): where the methodology, legacy CPAT and Excel-AI disagree, the code follows Excel-AI and the difference is in the register. The two implementations share:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Shared</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The equations</td>
+<td>One equation list, <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/cpat_documentation/equations/equations.yaml"><code>coded/cpat_documentation/equations/equations.yaml</code></a> (180 equations), each with its Excel-AI location. The code cites each id in the function that computes it (<code>EQ-M2.3</code> for equation <a href="./E03_prices.html#eqi-M2-3">M2.3</a>); part III of this book is generated from the list and these citations</td>
+</tr>
+<tr class="even">
+<td>The codes</td>
+<td>Input names (<code>NameOfParameter</code>), variable codes and output codes are those of Excel-AI and its codes map; <code>cpat_model/core/excel_ai/variables.csv</code> lists every Excel-AI row with its output code. Python never invents a second name for a quantity that has a code (NORMS 0.4)</td>
+</tr>
+<tr class="odd">
+<td>The data</td>
+<td>The same editions (<code>data/editions.csv</code>), read as tidy CSV from <code>data/&lt;edition&gt;/tidy/</code>, the tables from which Excel-AI’s data workbook is written</td>
+</tr>
+<tr class="even">
+<td>The scenarios</td>
+<td>Excel-AI’s scenario table, <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/data/inputs/scenarios_excel_ai.csv"><code>data/inputs/scenarios_excel_ai.csv</code></a>: the MTInputs rows, one column per scenario (<code>BASE</code>, <code>P1</code>-<code>P10</code>, <code>U1</code>)</td>
+</tr>
+<tr class="odd">
+<td>The register</td>
+<td>One register of bugs and issues for both (<code>excel_ai/bugs_and_legacy/register/issues_register.py</code>)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Version.</strong> The version is <code>&lt;Excel-AI version&gt;p&lt;Python version&gt;</code> (decision D14), stated once in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/cpat_model/__init__.py"><code>coded/cpat_model/__init__.py</code></a> (<code>EXCEL_AI_VERSION</code>, <code>PYTHON_VERSION</code>, <code>__version__</code>, with the versions of the distribution, transport co-benefits and air pollution modules replicated). For example, <code>2.2.3p2.25</code> is Python version 2.25 of the replication of Excel-AI 2.2.3 (with Distribution 0.8.3, transport co-benefits 0.2.3 and air pollution 0.2.3). A release in which only Python changes raises the <code>p</code> part. <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/CHANGELOG.md"><code>coded/CHANGELOG.md</code></a> has one row per release with the largest difference against Excel-AI.</p>
+<p><strong>Parity.</strong> Python equals Excel-AI to a relative difference of 1e-9 (absolute 1e-9 near zero) unless a difference is explained and registered (NORMS 7.2). The tests compare every output code for Egypt’s scenarios 1 and 2, every year 2022-2041, with values extracted from the Excel-AI release. The figure on the website’s home page, 7,458 result codes per scenario equal within 1e-9, dates from release 0.9.2p0.1 (7,472 reference codes per scenario, 7,458 with values). The comparison has grown since: at 1.9.60p2.3, 18,124 Mitigation reference codes of Excel-AI 1.9.60 (Egypt, scenarios 1-2) within 1e-9; at 2.0.6p2.5, every output code and every AirPollution row of Egypt’s groups 1-2 as Excel-AI 2.0.6, within 1e-9, with 189 tests passed and 11 skipped (<code>coded/CHANGELOG.md</code>). The last check against release values was 2.2.2p2.24 against Excel-AI 2.2.2 (the main, engineer, unified and variant references, Distribution 0.8.2, transport co-benefits 0.2.2; 2026-12-12): 348 tests passed, 0 failed. The tests read the data edition <code>Main</code>. The 2.2.3 references follow the 2.2.3 build.</p>
+</section>
+<section id="sec-nb-py-layout" class="level2" data-number="14.2">
+<h2 data-number="14.2" class="anchored" data-anchor-id="sec-nb-py-layout"><span class="header-section-number">14.2</span> The package</h2>
+<p>The model is the package <code>cpat_model</code> in <code>coded/cpat_model/</code>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Path</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>__init__.py</code></td>
+<td><code>run()</code>, <code>run_settings()</code> and the versions</td>
+</tr>
+<tr class="even">
+<td><code>settings.py</code>, <code>settings_runs.py</code></td>
+<td>Run settings (database, countries, years; what Excel-AI holds on <code>Settings</code> and the run chooses); sensitivity runs over settings</td>
+</tr>
+<tr class="odd">
+<td><code>paths.py</code></td>
+<td>Every folder outside <code>coded/</code> that the code reads (<code>data/</code>, <code>excel_ai/</code>, <code>docs/</code>): the one file to change when those move</td>
+</tr>
+<tr class="even">
+<td><code>cli.py</code></td>
+<td>The command line (<code>run_model.py</code>, <code>cpat-run</code>)</td>
+</tr>
+<tr class="odd">
+<td><code>inputs/</code></td>
+<td>Scenario sets by <code>NameOfParameter</code> (<code>scenarios.py</code>), their validation (<code>validate.py</code>), settings runs</td>
+</tr>
+<tr class="even">
+<td><code>data/</code></td>
+<td>The database: loads the tidy tables an edition’s <code>_manifest.csv</code> lists, and reshapes them; it computes nothing</td>
+</tr>
+<tr class="odd">
+<td><code>core/</code></td>
+<td>The run loop and the rows of a block (<code>runner/</code>: <code>loop.py</code>, <code>run.py</code>, <code>rows.py</code>), the names of codes and their parts (<code>vocab/</code>), Excel-AI’s structure tables (<code>excel_ai/</code>: <code>variables.csv</code>, <code>constants.csv</code>, <code>input_kinds.csv</code>, <code>stored_indicators.csv</code>, <code>codes.py</code>), the module values and the Pigouvian store</td>
+</tr>
+<tr class="even">
+<td><code>mitigation/</code></td>
+<td>One folder per block of Excel-AI’s <code>Mitigation</code> sheet: <code>header</code>, <code>policies</code>, <code>pigouvian</code>, <code>prices</code>, <code>power</code>, <code>fuel_use</code>, <code>road</code>, <code>cbam</code>, <code>measures</code>, <code>totals</code>, <code>emissions</code>, <code>tecp</code>, <code>gdp</code>, <code>externalities</code>, <code>welfare</code>. Each holds <code>block.py</code> (the block functions), <code>equations.py</code> (its equations), <code>codes.py</code> (its row codes) and <code>data.py</code> or other <code>*_data.py</code> (its data steps). <code>chain.py</code> is the only place the order of the blocks is written</td>
+</tr>
+<tr class="odd">
+<td><code>distribution/</code></td>
+<td><code>mapping.py</code> (the DistMapping data), <code>incidence.py</code> (the Distribution sheet)</td>
+</tr>
+<tr class="even">
+<td><code>air_pollution/</code></td>
+<td><code>data.py</code>, <code>equations.py</code>, <code>module.py</code></td>
+</tr>
+<tr class="odd">
+<td><code>transport_cobenefits/</code></td>
+<td><code>equations.py</code>, <code>module.py</code></td>
+</tr>
+<tr class="even">
+<td><code>results/</code></td>
+<td><code>Results</code> (<code>results.py</code>: results by output code), the export in the MT’s StoredResults layout (<code>stored.py</code>), the stored baseline table (<code>baseline_store.py</code>)</td>
+</tr>
+<tr class="odd">
+<td><code>forms/</code></td>
+<td>Switchable equation forms (<code>ModelForm</code>); only the CPAT form exists</td>
+</tr>
+</tbody>
+</table>
+<p>Beside the package: <code>cpat_shiny/</code> and <code>app.py</code> (the app), <code>cpat_testing/</code> (the tests), <code>cpat_documentation/</code> (spec, equation list, user texts), <code>deploy/</code> (the app on shinyapps.io).</p>
+<p><strong>Where each chapter of this book is in the code:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chapter</th>
+<th>Code (<code>coded/cpat_model/</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2 Inputs, scenarios and policies</td>
+<td><code>inputs/</code>, <code>settings.py</code>; <code>mitigation/policies/</code> (policy paths)</td>
+</tr>
+<tr class="even">
+<td>3 Prices, taxes and subsidies</td>
+<td><code>mitigation/prices/</code>; <code>mitigation/pigouvian/</code> (Pigouvian taxes); the price rows of <code>mitigation/fuel_use/</code> (<code>prepare</code>)</td>
+</tr>
+<tr class="odd">
+<td>4 Energy demand, regulations and feebates</td>
+<td><code>mitigation/fuel_use/</code> (fuel use, leakage); <code>mitigation/measures/</code> (the measures adjustment); <code>mitigation/totals/</code> (energy totals)</td>
+</tr>
+<tr class="even">
+<td>5 Power sector, ETS, CBAM and green investment</td>
+<td><code>mitigation/power/</code>; the ETS paths and the benchmark-based instruments in <code>mitigation/policies/</code>; <code>mitigation/cbam/</code> (the CBAM products); green spending in <code>mitigation/gdp/</code></td>
+</tr>
+<tr class="odd">
+<td>6 Road transport: the engineer model</td>
+<td><code>mitigation/road/</code></td>
+</tr>
+<tr class="even">
+<td>7 Emissions, NDCs and co-benefits</td>
+<td><code>mitigation/emissions/</code> (CO2, other gases, local pollutants, carbon pricing, NDC); <code>mitigation/tecp/</code> (TCP and TECP)</td>
+</tr>
+<tr class="odd">
+<td>8 Revenue, macro and GDP effects</td>
+<td><code>mitigation/header/</code> (macro series); revenue totals in <code>mitigation/totals/</code>; <code>mitigation/gdp/</code>; <code>mitigation/externalities/</code>, <code>mitigation/welfare/</code>; <code>results/</code></td>
+</tr>
+<tr class="even">
+<td>9 Distribution</td>
+<td><code>distribution/</code></td>
+</tr>
+<tr class="odd">
+<td>10 Air pollution</td>
+<td><code>air_pollution/</code></td>
+</tr>
+<tr class="even">
+<td>11 Transport co-benefits</td>
+<td><code>transport_cobenefits/</code></td>
+</tr>
+</tbody>
+</table>
+<p>Each function names its equation id, so part III links every equation to the function that computes it.</p>
+</section>
+<section id="sec-nb-py-run" class="level2" data-number="14.3">
+<h2 data-number="14.3" class="anchored" data-anchor-id="sec-nb-py-run"><span class="header-section-number">14.3</span> How a run works</h2>
+<p><code>cpat_model.run(scenarios, settings)</code> runs a scenario set in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/cpat_model/core/runner/loop.py"><code>core/runner/loop.py</code></a>:</p>
+<ol type="1">
+<li><strong>Settings and inputs.</strong> The database (an edition), the countries and the years 2022-2041. Every input value is checked against its kind (number, percent, switch, option, text) before the model runs; a wrong value stops the run with one message listing each. Inputs that Excel-AI reads from the baseline column for every scenario are run settings (D16).</li>
+<li><strong>Data step.</strong> The data steps (<code>*_data.py</code>) compute, per country, from the tidy tables, what Excel-AI computes in its data step (the <code>Inputs_*</code> blocks of tab <code>Mappings</code>). Their results are cached.</li>
+<li><strong>Baseline first, then each policy scenario</strong> (D15). Each Mitigation scenario runs in three stages over the blocks of <code>mitigation/chain.py</code>:</li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>When</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prepare (before the year loop)</td>
+<td>Once, for all years: nothing here reads a model quantity</td>
+<td>Module values (which feed the Pigouvian taxes), macro series, policy paths, prices before new policies, power costs, fuel prices by subsector, Pigouvian taxes, road data</td>
+</tr>
+<tr class="even">
+<td>Year loop</td>
+<td>For t = 2022 … 2041, every year block in order, each reading only year t and earlier</td>
+<td>GDP level; road engineer model; power; fuel use; totals; price averages; CO2, other gases, local pollutants; revenues; carbon-pricing indicators; TCP and TECP; air pollution costs; GDP effects; external balance; transport externalities; welfare; the steps of the modules</td>
+</tr>
+<tr class="odd">
+<td>Finish</td>
+<td>Once, after the year loop</td>
+<td>The NDC rows (they read the baseline at the target year)</td>
+</tr>
+</tbody>
+</table>
+<ol start="4" type="1">
+<li><strong>Modules after Mitigation.</strong> Air pollution (Mitigation’s air rows read it back, as in the unified workbook), then transport co-benefits (it reads the air pollution module’s VSL, earnings and deflator), then distribution: every scenario against the baseline in the analysis year (<code>YearDistn</code>).</li>
+<li><strong>Results.</strong> <code>Results</code> reads the states of all scenarios: <code>by_code(country)</code> (Mitigation rows by output code and year), <code>distribution_by_code</code>, <code>tcb_by_code</code>, <code>air_by_code</code>.</li>
+</ol>
+<p>Apart from a block’s own lagged rows, the only link from one year to the next is the GDP effect: revenue of year t moves GDP from t+1. A row is one Excel-AI row (variable, sector, fuel; values by country and year); a block writes its rows with <code>R.put</code> (all years) or <code>R.set</code> (one year) and reads them with <code>R.of</code> and <code>R.at</code>; <code>Y.ref</code> is the baseline’s value in the same year, as Excel-AI’s <code>.ref</code> rows. The values that Excel-AI stores rather than computes, because a formula would be circular, are read from the edition’s <code>inputs/</code>: <code>baseline_co2.csv</code> (the baseline values every scenario reads) and <code>pigouvian_store.csv</code> (the Pigouvian charges).</p>
+</section>
+<section id="sec-nb-py-running" class="level2" data-number="14.4">
+<h2 data-number="14.4" class="anchored" data-anchor-id="sec-nb-py-running"><span class="header-section-number">14.4</span> How to run it</h2>
+<p>From <code>coded/</code> (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/README.md"><code>coded/README.md</code></a>), with Python 3.12:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">conda</span> env create <span class="at">-f</span> environment.yml <span class="kw">&amp;&amp;</span> <span class="ex">conda</span> activate cpat_p    <span class="co"># or: pip install -r requirements.txt -r dev-requirements.txt</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> run_model.py                                     <span class="co"># Excel-AI's scenario set for Egypt; results to outputs/</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> run_model.py my_set.csv <span class="at">--scenarios</span> 1 2 <span class="at">--xlsx</span>   <span class="co"># a scenario-set file; also one workbook</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">shiny</span> run app.py                                        <span class="co"># the app (http://127.0.0.1:8000)</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">pytest</span>                                                  <span class="co"># the tests</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>The command line writes, per country, <code>mitigation_&lt;ISO&gt;.csv</code> (one row per output code, then the years) and <code>distribution_&lt;ISO&gt;.csv</code> (the basket and deciles 1-10). <code>--countries</code> runs several countries in one call; <code>--settings-runs</code> runs the set once per settings run (sensitivity) and <code>--settings-table</code> runs each scenario under its settings code. The edition is chosen with <code>CPAT_DATA_EDITION</code>, else the default of <code>data/editions.csv</code>.</p>
+<p>From Python:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> cpat_model</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> cpat_model.inputs <span class="im">import</span> read_scenario_set</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>results <span class="op">=</span> cpat_model.run(read_scenario_set())</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>results.by_code(<span class="st">'EGY'</span>).loc[<span class="st">'egy.mit.co2.tot.tot.2'</span>]     <span class="co"># CO2 of scenario 2 by year</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><strong>As a package.</strong> <code>coded/</code> installs as the package <code>cpat</code> (<code>pip install "git+https://github.com/cpmodelai/cpat_ai.git#subdirectory=coded"</code>, with <code>[app]</code> for the app); it holds no data, so <code>CPAT_DATA_DIR</code> points to a data folder in the layout of <code>data/</code>; the command is then <code>cpat-run</code>. Installing needs read access to the repository.</p>
+<p><strong>The Shiny app</strong> (<code>cpat_shiny/</code>) has the tabs <em>User-defined scenario</em> (Excel-AI’s page of the same name, its controls generated from Excel-AI’s page specification by <code>python -m cpat_shiny.user_defined.build_page</code>), <em>Scenarios and run</em> (the countries and the run settings: values of Excel-AI’s tab Settings, one for every scenario, among them whether the chart “Effective carbon price across sectors” shows the TCP, the default, or the TECP), <em>Data</em> (upload tidy tables or an edition), <em>Dashboard</em> and <em>Results</em>. Its one adapter to the model is <code>cpat_shiny/server_logic/run_model.py</code>. The deployed app (<code>coded/deploy/</code>, shinyapps.io) uses the public edition <code>Default</code> only. <code>coded/deploy/make_shinylive.py</code> (2.2.3) exports the app as a static Shinylive site that runs in the visitor’s browser; every file goes to the visitor, so it carries the <code>Open</code> edition only. It is not published yet (<code>coded/deploy/SHINYLIVE.md</code>).</p>
+</section>
+<section id="sec-nb-py-speed" class="level2" data-number="14.5">
+<h2 data-number="14.5" class="anchored" data-anchor-id="sec-nb-py-speed"><span class="header-section-number">14.5</span> Speed</h2>
+<p>The target is one country with two scenarios in under a second for the user interface, with the data and the baseline cached (NORMS 7.4, decision D11). The first run in a session takes about 3 seconds (reading the data and running the baseline); after that, a run of one country and two scenarios takes under a second, and six unchanged scenarios rerun in about 0.15 s (the CPAT Python book, <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/docs/CPAT_coded_documentation_qmd/02_How_it_works.qmd"><code>docs/CPAT_coded_documentation_qmd/</code></a>). The caches are kept for the Python session:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cache</th>
+<th>Key</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Baseline run</td>
+<td>The scenario-1 inputs, the database, the settings</td>
+<td>A run with the same baseline does not recompute it</td>
+</tr>
+<tr class="even">
+<td>Data steps</td>
+<td>The same, plus the step</td>
+<td>Shared by every scenario of that baseline</td>
+</tr>
+<tr class="odd">
+<td>Scenario runs</td>
+<td>The baseline, the scenario number, its inputs</td>
+<td>A rerun computes only the scenarios that changed</td>
+</tr>
+<tr class="even">
+<td>Database tables</td>
+<td>The folder</td>
+<td>Each table is read once per session</td>
+</tr>
+</tbody>
+</table>
+<p><code>cpat_testing/test_speed.py</code> checks that a cached two-scenario run equals a fresh run exactly and takes under 0.75 of a fresh run on the same computer (<code>CACHED_SHARE</code>; measured 0.26-0.46). Several countries run together in one call, each equal to its run alone within 1e-9 (<code>test_multi_country.py</code>). The blocks work on NumPy rows for speed; labelled arrays (<code>xarray</code>) are built only when something outside the blocks reads a quantity.</p>
+</section>
+<section id="sec-nb-py-excel" class="level2" data-number="14.6">
+<h2 data-number="14.6" class="anchored" data-anchor-id="sec-nb-py-excel"><span class="header-section-number">14.6</span> Stored outputs and how Python results reach Excel</h2>
+<p><strong>Runs pasted into the MT.</strong> <code>python -m cpat_model.results.stored</code> writes Coded CPAT’s runs in the layout of the MT’s tab <code>StoredResults</code>: one row per country, scenario ID and code stem (the 745 stems of <code>core/excel_ai/stored_indicators.csv</code>, Excel-AI’s Output Data rows), years 2022-2041 across, plus a run index:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> cpat_model.results.stored <span class="at">--countries</span> EGY MAR <span class="at">--ids</span> BASE P1 P2 P3 <span class="at">--first-run</span> 5 <span class="at">--out</span> stored_results.csv</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>The rows are pasted as values into the MT (<a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/1.%20Latest%20Cpat/checks/Copy_from_Coded_CPAT.md"><code>excel_ai/1. Latest Cpat/checks/Copy_from_Coded_CPAT.md</code></a>); the MT’s views (<code>OneScenario</code>, <code>OneCountry</code>, <code>ManyCountries</code>, <code>Comparison</code>) then read them like runs the MT stored itself, and the Stored column records the date, the Coded CPAT version and the data edition. The values equal the unified Excel-AI workbook’s within 1e-6.</p>
+<p><strong>The plan.</strong> <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/plans/Coded_store_and_MT_views_plan.md"><code>excel_ai/core/plans/Coded_store_and_MT_views_plan.md</code></a> makes Coded CPAT the source of the stored outputs and the MT the place of the CPAT views. Its first step is done (the exporter, the Scenario View on it, the MT hook); the next phases add the remaining Mitigation stems, then air pollution, transport co-benefits and distribution for every scenario. Quantities computed by Python only would sit in a separate layer that reads the replicated results and never changes a replicated row, flagged <code>engine = coded</code>, so the parity test against Excel-AI is untouched.</p>
+<p><strong>Stored tables that Excel-AI reads.</strong> Two tables of stored values are computed by Coded CPAT for every country of an edition and read by both implementations:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Table</th>
+<th>Script</th>
+<th>Read by Excel-AI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>data/&lt;edition&gt;/inputs/baseline_co2.csv</code>: the baseline CO2 by ETS sector, the calibration base and the baseline methane rows (Excel-AI tab <code>BaselineCO2</code>)</td>
+<td><code>data/scripts/build_baseline_co2.py</code> (plan <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/excel_ai/core/plans/BaselineCO2_from_Python.md"><code>BaselineCO2_from_Python.md</code></a>)</td>
+<td>The mitigation build fills every other country’s rows from it</td>
+</tr>
+<tr class="even">
+<td><code>data/&lt;edition&gt;/inputs/pigouvian_store.csv</code>: the outputs of the air pollution and transport co-benefits modules for every country (the air pollution value per ug/m3 <code>air.vpm</code> by year, the road costs per km, the coefficients per tonne of the emission factors, and since 2.2.3 the concentration coefficients <code>kappa</code> by pollutant and sector)</td>
+<td><code>data/scripts/build_pigouvian_store.py</code></td>
+<td>The unified build (<code>direct_links.py</code>), and the standalone Mitigation build on its tabs <code>FromAP</code> and <code>FromTrans</code> (2.2.3)</td>
+</tr>
+</tbody>
+</table>
+<p>Both are stored rather than computed because every scenario reads them as baseline values: as formulas they would make the model circular. <code>results/baseline_store.py</code> computes the same table from a run, for data uploaded in the app.</p>
+</section>
+<section id="sec-nb-py-tests" class="level2" data-number="14.7">
+<h2 data-number="14.7" class="anchored" data-anchor-id="sec-nb-py-tests"><span class="header-section-number">14.7</span> Testing</h2>
+<p><code>pytest</code> runs from <code>coded/</code> (about one minute; the browser tests of the app are marked apart). The daily tier of <code>excel_ai/core/tools/run_checks.py</code> runs the tests except the browser tests; the weekly tier adds the browser tests. Ruff and mypy run on every push (<code>.github/workflows/coded-lint.yml</code>).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Level</th>
+<th>Tests</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The comparison with Excel-AI</td>
+<td><code>test_mitigation.py</code> (each block against Excel-AI, scenarios 1 and 2), <code>test_road_engineer.py</code> (scenario 2 on the engineer road model), <code>test_tecp.py</code> (TCP and TECP: the main reference code for code, and the acceptance rule that a carbon tax on every fuel adds its rate), <code>test_instruments.py</code>, <code>test_benchmark_instruments.py</code>, <code>test_cbam.py</code>, <code>test_measures.py</code>, <code>test_step4.py</code>, <code>test_distribution_incidence.py</code>, <code>test_air_pollution.py</code>, <code>test_transport_cobenefits.py</code>, <code>test_stored_outputs_export.py</code></td>
+</tr>
+<tr class="even">
+<td>Behaviour</td>
+<td><code>test_policies.py</code> (each policy one at a time against the baseline), <code>test_presets.py</code> (the pre-defined scenarios), <code>test_multi_country.py</code>, <code>test_speed.py</code>, unit tests of the equations (<code>test_*_equations.py</code>)</td>
+</tr>
+<tr class="odd">
+<td>The code against its norms</td>
+<td><code>test_equation_ids.py</code> (every id the code cites exists in <code>equations.yaml</code>; ids without a function are reported), <code>test_row_codes.py</code> (every row written is a code of the registry), <code>test_code_scope.py</code>, <code>test_excel_names.py</code>, <code>test_markers.py</code></td>
+</tr>
+<tr class="even">
+<td>Interfaces</td>
+<td><code>test_run_model.py</code>, <code>test_package.py</code>, <code>test_shiny_app.py</code>, <code>test_app_browser.py</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>References.</strong> The reference values are extracted from the Excel-AI release named by <code>EXCEL_AI_VERSION</code> into CSV files in <code>cpat_testing/compare/reference/</code>, so the tests read no workbook. Releases store values to 2035 only, so the later years come from the release activated as the MT does and recalculated in LibreOffice (<code>cpat_testing/compare/make_recalc_reference.py</code>; <code>extract_excel_ai.py</code>, <code>make_ap_reference.py</code> for the other parts). <code>cpat_testing/compare/compare.py</code> compares code by code and year by year.</p>
+<p><strong>Known differences.</strong> <code>cpat_testing/compare/known_differences.py</code> lists the codes where Python differs from Excel-AI on purpose (an Excel-AI bug fixed in Python and still open in the prototype). A test fails if a listed code matches (the entry is out of date) or if an unlisted code differs. A failing comparison is never loosened to pass: it is fixed or registered (NORMS 7.5).</p>
+</section>
+<section id="sec-nb-py-norms" class="level2" data-number="14.8">
+<h2 data-number="14.8" class="anchored" data-anchor-id="sec-nb-py-norms"><span class="header-section-number">14.8</span> Norms</h2>
+<p><a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/NORMS.md"><code>coded/NORMS.md</code></a> adds to the repository-wide Excel-AI norms (sections 0, 4, 6, 6b, 7 and 8 apply to Python as written). The main rules:</p>
+<ul>
+<li><strong>Bugs are not replicated; issues are.</strong> A prototype bug (<code>M</code>: Excel-AI does not compute what it means to) is never replicated in Python. It is registered the same day, its fix goes on the Excel-AI TODO list, Python writes the correct formula (<code># bug M&lt;n&gt; fixed</code> at the line), the codes that then differ are listed in <code>known_differences.py</code>, and the prototype is fixed to align. A legacy issue is replicated and tracked, as in Excel-AI. A defect of Python’s own code is a Coded CPAT bug (<code>CB</code>), fixed with a test; Excel-AI is not affected.</li>
+<li><strong>One equation, one function</strong>, named after the quantity it computes. Its docstring gives, in order: the equation id and what it computes, the equation, <code>Years:</code>, <code>Args:</code> (shape, unit, row code), <code>Returns:</code> and <code>Excel-AI:</code> (sheet, section and row codes, never row numbers). Equation functions are pure; arguments carry the equation’s symbols.</li>
+<li><strong>The package follows the model:</strong> a folder per block, <code>chain.py</code> the only place of the order, no <code>Old/</code> or <code>_v2</code> files, data never in <code>coded/</code>.</li>
+<li><strong>Model structure:</strong> the baseline first; three stages; no equation reads a later model year; countries as an array dimension; modules talk through declared interfaces.</li>
+<li><strong>Codes:</strong> results are keyed by Excel-AI output codes; codes and their parts are named constants (<code>core/vocab/</code>), checked by tests.</li>
+<li><strong>Inputs</strong> are validated once, in <code>inputs/</code>; <strong>loaders read, never compute</strong>; proprietary data and results from them are never committed.</li>
+<li><strong>Planned, placeholder and unclear code</strong> is marked <code>PLANNED</code>, <code>PLACEHOLDER</code> or <code>UNCLEAR</code> with its TODO item.</li>
+<li><strong>Python conventions:</strong> Python 3.12, PEP 8 with 120-character lines, ruff and mypy.</li>
+<li><strong>Bookkeeping:</strong> every finished task gets an entry in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/CAVEATS.md"><code>coded/CAVEATS.md</code></a> with measured results; <code>TODO.md</code> is ticked; a release adds its row to <code>CHANGELOG.md</code>.</li>
+</ul>
+</section>
+<section id="sec-nb-py-change" class="level2" data-number="14.9">
+<h2 data-number="14.9" class="anchored" data-anchor-id="sec-nb-py-change"><span class="header-section-number">14.9</span> Changing the model in Python</h2>
+<ol type="1">
+<li><strong>Start</strong> from <code>dev</code> on a branch <code>feature/coded-&lt;topic&gt;</code> or <code>fix/coded-&lt;topic&gt;</code>.</li>
+<li><strong>Find the Excel-AI rows</strong> the change concerns: the formulas in <code>excel_ai/mitigation/docs/Formulas.md</code>, the rows and codes in <code>core/excel_ai/variables.csv</code>.</li>
+<li><strong>Change the equation function</strong> in the block’s <code>equations.py</code>, keeping its id, or add one with a new id. A new block gets its folder and its place in <code>chain.py</code>, and its rows join the block tests of <code>test_mitigation.py</code>.</li>
+<li><strong>Test.</strong> New behaviour gets a test in the same task; a fix gets a test that fails before it and passes after it. If Excel-AI changed too, re-extract the reference values first; then run <code>pytest</code>.</li>
+<li><strong>Keep Excel-AI in step:</strong> the same equation and codes in the Excel-AI builder, so both carry the same Excel-AI version at the release (<a href="13_excel_ai.html#sec-nb-xl-change" class="quarto-xref"><span>Section 13.10</span></a>). A change in Python only raises the <code>p</code> part of the version.</li>
+<li><strong>Record it:</strong> a <code>CAVEATS.md</code> entry, the <code>TODO.md</code> update, and a <code>CHANGELOG.md</code> row at the release.</li>
+</ol>
+<p><strong>The documentation is part of the model.</strong> A change to the model changes its documentation in the same pull request: the equation in <a href="https://github.com/cpmodelai/cpat_ai/blob/dev/coded/cpat_documentation/equations/equations.yaml"><code>equations.yaml</code></a> (then <code>python make_equations.py</code> in <code>coded/cpat_documentation/equations/</code>), the chapter text in its source book or in <code>docs/newdocs/src/</code>, and the implementation notes of the chapter. The equation list and the method chapters describe the current model only (NORMS 8.4).</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./13_excel_ai.html" class="pagination-link" aria-label="Excel-AI integration">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./S_summary_equations.html" class="pagination-link" aria-label="Summary equations">
+        <span class="nav-page-text">Summary equations</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

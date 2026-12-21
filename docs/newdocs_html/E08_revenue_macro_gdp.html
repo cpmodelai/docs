@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>E8 Revenue, macro and GDP effects – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./E09_distribution.html" rel="next">
+<link href="./E07_emissions_cobenefits.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E08_revenue_macro_gdp.html">E8 Revenue, macro and GDP effects</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-E08-assumptions" id="toc-sec-E08-assumptions" class="nav-link active" data-scroll-target="#sec-E08-assumptions">Implementation assumptions</a></li>
+  <li><a href="#sec-E08-m0" id="toc-sec-E08-m0" class="nav-link" data-scroll-target="#sec-E08-m0">M0 Header: macro series</a>
+  <ul class="collapse">
+  <li><a href="#eqi-M0-1" id="toc-eqi-M0-1" class="nav-link" data-scroll-target="#eqi-M0-1">M0.1 Macro series past the last data year</a></li>
+  <li><a href="#eqi-M0-2" id="toc-eqi-M0-2" class="nav-link" data-scroll-target="#eqi-M0-2">M0.2 Inflation and deflator indices, real GDP, exchange rate</a></li>
+  </ul></li>
+  <li><a href="#sec-E08-m6" id="toc-sec-E08-m6" class="nav-link" data-scroll-target="#sec-E08-m6">M6 Revenues</a>
+  <ul class="collapse">
+  <li><a href="#eqi-M6-1" id="toc-eqi-M6-1" class="nav-link" data-scroll-target="#eqi-M6-1">M6.1 Revenue from new policies</a></li>
+  <li><a href="#eqi-M6-2" id="toc-eqi-M6-2" class="nav-link" data-scroll-target="#eqi-M6-2">M6.2 Revenue from existing taxes and cost of existing subsidies</a></li>
+  <li><a href="#eqi-M6-3" id="toc-eqi-M6-3" class="nav-link" data-scroll-target="#eqi-M6-3">M6.3 Total revenue</a></li>
+  <li><a href="#eqi-M6-4" id="toc-eqi-M6-4" class="nav-link" data-scroll-target="#eqi-M6-4">M6.4 Revenue of the non-energy instruments</a></li>
+  </ul></li>
+  <li><a href="#sec-E08-m8" id="toc-sec-E08-m8" class="nav-link" data-scroll-target="#sec-E08-m8">M8 GDP</a>
+  <ul class="collapse">
+  <li><a href="#eqi-M8-1" id="toc-eqi-M8-1" class="nav-link" data-scroll-target="#eqi-M8-1">M8.1 Fiscal space and impulse</a></li>
+  <li><a href="#eqi-M8-2" id="toc-eqi-M8-2" class="nav-link" data-scroll-target="#eqi-M8-2">M8.2 GDP effect of the revenue and of its use</a></li>
+  <li><a href="#eqi-M8-3" id="toc-eqi-M8-3" class="nav-link" data-scroll-target="#eqi-M8-3">M8.3 GDP feedback, one year later</a></li>
+  <li><a href="#eqi-M8-4" id="toc-eqi-M8-4" class="nav-link" data-scroll-target="#eqi-M8-4">M8.4 Share of the excess revenue recycled</a></li>
+  <li><a href="#eqi-M8-5" id="toc-eqi-M8-5" class="nav-link" data-scroll-target="#eqi-M8-5">M8.5 Green spending in the fiscal accounts</a></li>
+  <li><a href="#eqi-M8-6" id="toc-eqi-M8-6" class="nav-link" data-scroll-target="#eqi-M8-6">M8.6 GDP effect of green spending</a></li>
+  </ul></li>
+  <li><a href="#sec-E08-a6" id="toc-sec-E08-a6" class="nav-link" data-scroll-target="#sec-E08-a6">A6 Revenues</a>
+  <ul class="collapse">
+  <li><a href="#eqi-A6-1" id="toc-eqi-A6-1" class="nav-link" data-scroll-target="#eqi-A6-1">A6.1 Power-sector revenues by generation type</a></li>
+  <li><a href="#eqi-A6-2" id="toc-eqi-A6-2" class="nav-link" data-scroll-target="#eqi-A6-2">A6.2 Revenue by policy instrument</a></li>
+  </ul></li>
+  <li><a href="#sec-E08-a8" id="toc-sec-E08-a8" class="nav-link" data-scroll-target="#sec-E08-a8">A8 GDP and results</a>
+  <ul class="collapse">
+  <li><a href="#eqi-A8-1" id="toc-eqi-A8-1" class="nav-link" data-scroll-target="#eqi-A8-1">A8.1 Fiscal multipliers by lag</a></li>
+  <li><a href="#eqi-A8-2" id="toc-eqi-A8-2" class="nav-link" data-scroll-target="#eqi-A8-2">A8.2 External balance</a></li>
+  <li><a href="#eqi-A8-3" id="toc-eqi-A8-3" class="nav-link" data-scroll-target="#eqi-A8-3">A8.3 Air pollution costs and PM2.5 concentration from the module</a></li>
+  <li><a href="#eqi-A8-4" id="toc-eqi-A8-4" class="nav-link" data-scroll-target="#eqi-A8-4">A8.4 Transport externalities per unit of road fuel</a></li>
+  <li><a href="#eqi-A8-5" id="toc-eqi-A8-5" class="nav-link" data-scroll-target="#eqi-A8-5">A8.5 Welfare gains</a></li>
+  <li><a href="#eqi-A8-6" id="toc-eqi-A8-6" class="nav-link" data-scroll-target="#eqi-A8-6">A8.6 Fossil fuel subsidies and efficient prices</a></li>
+  <li><a href="#eqi-A8-7" id="toc-eqi-A8-7" class="nav-link" data-scroll-target="#eqi-A8-7">A8.7 Efficient price of other oil products</a></li>
+  </ul></li>
+  <li><a href="#sec-E08-a9" id="toc-sec-E08-a9" class="nav-link" data-scroll-target="#sec-E08-a9">A9 Additional metrics (2.0.4, the expanded graph set)</a>
+  <ul class="collapse">
+  <li><a href="#eqi-A9-1" id="toc-eqi-A9-1" class="nav-link" data-scroll-target="#eqi-A9-1">A9.1 Existing carbon pricing by instrument</a></li>
+  <li><a href="#eqi-A9-2" id="toc-eqi-A9-2" class="nav-link" data-scroll-target="#eqi-A9-2">A9.2 Electricity VAT before new policies, per kWh</a></li>
+  <li><a href="#eqi-A9-3" id="toc-eqi-A9-3" class="nav-link" data-scroll-target="#eqi-A9-3">A9.3 Non-biomass renewable final energy</a></li>
+  <li><a href="#eqi-A9-4" id="toc-eqi-A9-4" class="nav-link" data-scroll-target="#eqi-A9-4">A9.4 Elasticities in use</a></li>
+  <li><a href="#eqi-A9-5" id="toc-eqi-A9-5" class="nav-link" data-scroll-target="#eqi-A9-5">A9.5 Fiscal multipliers by horizon</a></li>
+  <li><a href="#eqi-A9-6" id="toc-eqi-A9-6" class="nav-link" data-scroll-target="#eqi-A9-6">A9.6 Carbon price needed for 2C (global average)</a></li>
+  <li><a href="#eqi-A9-7" id="toc-eqi-A9-7" class="nav-link" data-scroll-target="#eqi-A9-7">A9.7 Net-zero emissions pathway</a></li>
+  <li><a href="#eqi-A9-8" id="toc-eqi-A9-8" class="nav-link" data-scroll-target="#eqi-A9-8">A9.8 GDP effect by year of the reform</a></li>
+  <li><a href="#eqi-A9-9" id="toc-eqi-A9-9" class="nav-link" data-scroll-target="#eqi-A9-9">A9.9 Output by subsector (legacy’s GVA)</a></li>
+  <li><a href="#eqi-A9-10" id="toc-eqi-A9-10" class="nav-link" data-scroll-target="#eqi-A9-10">A9.10 Average emission factors by sector</a></li>
+  <li><a href="#eqi-A9-11" id="toc-eqi-A9-11" class="nav-link" data-scroll-target="#eqi-A9-11">A9.11 Air pollution Dashboard rows (deaths by source, by area, fossil share, cessation lag)</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E08_revenue_macro_gdp.html">E8 Revenue, macro and GDP effects</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-E08" class="quarto-section-identifier">E8 Revenue, macro and GDP effects</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The equations of <a href="./08_revenue_macro_gdp.html">chapter 8</a>, each in words, with its implementation assumptions, where Excel-AI computes it and the CPAT Python function that implements it (32 equations). The summary: <a href="./S_summary_equations.html#sec-S08">section S8</a>.</em></p>
+<section id="sec-E08-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E08-assumptions">Implementation assumptions</h2>
+<p><em>The assumptions the implementation makes in this part of the model, beyond the equations below (the implementation notes of <a href="./08_revenue_macro_gdp.html#sec-notes-08">chapter 8</a> explain them).</em></p>
+<ul>
+<li>The macro series are the WEO’s up to their last data year; after it the US deflator continues its last step, the US CPI and the exchange rate are held, real GDP grows with its growth rate, nominal GDP with its last growth rate and population with its last growth factor; a euro-area country takes the euro area’s exchange rate (<a href="./E08_revenue_macro_gdp.html#eqi-M0-1">M0.1</a>).</li>
+<li>Real GDP growth past the data is held at its last value, or, when it was falling, eases off: at least half the average of the last three years (<a href="./E08_revenue_macro_gdp.html#eqi-M0-1">M0.1</a>).</li>
+<li>Population is the WEO’s to 2025, then grows with the UN WPP growth where the UN has the year (<a href="./E08_revenue_macro_gdp.html#eqi-M0-1">M0.1</a>).</li>
+<li>All money is real, in USD of the results year: the CPI index converts nominal domestic prices and policy inputs, the deflator index international prices (<a href="./E08_revenue_macro_gdp.html#eqi-M0-2">M0.2</a>).</li>
+<li>Real GDP in USD is converted from nominal GDP in the historical years and grown with real growth from the base year; the exchange rate is real GDP in local currency over real GDP in USD, constant in real terms (<a href="./E08_revenue_macro_gdp.html#eqi-M0-1">M0.1</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M0-2">M0.2</a>).</li>
+<li>Revenue in USD million is fuel use (ktoe) times PJ per ktoe times a price component in USD/GJ, for every subsector and fuel with its own rates, use and coverage (<a href="./E08_revenue_macro_gdp.html#eqi-M6-1">M6.1</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M6-2">M6.2</a>).</li>
+<li>Subsidies are negative numbers; existing revenue net of subsidies is taxes plus subsidies (<a href="./E08_revenue_macro_gdp.html#eqi-M6-2">M6.2</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M6-3">M6.3</a>).</li>
+<li>Only the auctioned share of the ETS permits brings revenue (<a href="./E08_revenue_macro_gdp.html#eqi-M6-1">M6.1</a>, <a href="./E08_revenue_macro_gdp.html#eqi-A6-1">A6.1</a>, <a href="./E08_revenue_macro_gdp.html#eqi-A6-2">A6.2</a>).</li>
+<li>Total revenue adds power-sector revenue, subsidy reform, producer subsidies, the methane fee and the non-energy instruments; existing taxes in the revenue by policy are the remainder after the other lines (<a href="./E08_revenue_macro_gdp.html#eqi-M6-3">M6.3</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M6-4">M6.4</a>, <a href="./E08_revenue_macro_gdp.html#eqi-A6-2">A6.2</a>).</li>
+<li>Transport revenues of the road engineer model and the revenue lost to price controls are not counted (<a href="./E08_revenue_macro_gdp.html#eqi-A6-2">A6.2</a>).</li>
+<li>The fiscal space is total revenue of the scenario less that of the baseline, as a share of baseline real GDP; the baseline has no GDP effect (<a href="./E08_revenue_macro_gdp.html#eqi-M8-1">M8.1</a>).</li>
+<li>The impulse is the change in the revenue gain in USD over this year’s GDP, 0 before <code>GDPStartYear</code>; the revenue uses act on the impulse from <code>CPIntro</code> (<a href="./E08_revenue_macro_gdp.html#eqi-M8-1">M8.1</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>).</li>
+<li>Each impulse acts for 20 years (lags 0-19), lag 0 in the impulse year; the revenue itself acts as an energy-tax increase with the excise multiplier (<a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>).</li>
+<li>The effect of each revenue use is its share times the recycled share times the sum of impulse times multiplier over the lags; the rest of the excess revenue reduces the deficit (<a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M8-4">M8.4</a>).</li>
+<li>Green spending is paid from the revenue before recycling; green investment acts at the public-investment multiplier and green subsidies at the current-spending multiplier, not scaled by the recycled share (<a href="./E08_revenue_macro_gdp.html#eqi-M8-5">M8.5</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M8-6">M8.6</a>). The measures’ subsidies count as green subsidies and their budget cash (budget capex and PPP availability payments) as green investment (<a href="./E08_revenue_macro_gdp.html#eqi-M8-5">M8.5</a>, <a href="./E02_inputs_policies.html#eqi-A1-12">A1.12</a>).</li>
+<li>The revenue of the non-energy instruments is part of the fiscal space (<a href="./E08_revenue_macro_gdp.html#eqi-M8-1">M8.1</a>).</li>
+<li>The GDP effect reaches GDP one year later as a change of level, never of the growth rate; no same-year GDP effect reaches same-year demand (<a href="./E08_revenue_macro_gdp.html#eqi-M8-3">M8.3</a>).</li>
+<li>The GDP effect is applied only when <code>GDPEndogenous</code> = Yes (<a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M8-6">M8.6</a>).</li>
+<li>Multipliers are the MFMod medians of the country’s income group (or global); low and high add minus or plus one standard deviation; lags after 11 hold the lag-11 value (<a href="./E08_revenue_macro_gdp.html#eqi-A8-1">A8.1</a>).</li>
+<li>The change in net energy imports is the change in fuel use against the baseline at the supply price, times the share of a change in use that is traded: a setting per fuel group, 1 by default (a fuel traded at world prices: the unit not used is imported less or exported more) (<a href="./E08_revenue_macro_gdp.html#eqi-A8-2">A8.2</a>).</li>
+<li>The current account is the WEO’s, held after the last data year; its change as a share of GDP is over the model’s real GDP, as every share of GDP (<a href="./E08_revenue_macro_gdp.html#eqi-A8-2">A8.2</a>).</li>
+<li>Air-pollution costs per unit of fuel are weighted by the current year’s fuel use; road-transport costs per unit of fuel come from the cost per vehicle-km of the transport co-benefits module (<a href="./E08_revenue_macro_gdp.html#eqi-A8-3">A8.3</a>, <a href="./E08_revenue_macro_gdp.html#eqi-A8-4">A8.4</a>).</li>
+<li>Climate damages are the social cost of carbon times GHGs excluding LULUCF; the efficiency cost is the average of the scenario’s and the baseline’s tax wedge times the change in use (trapezoid), so subsidies count (<a href="./E08_revenue_macro_gdp.html#eqi-A8-5">A8.5</a>).</li>
+<li>The methane-fee cost is the area under each source’s abatement curve, with the fee capped where abatement reaches 1 (<a href="./E08_revenue_macro_gdp.html#eqi-A8-5">A8.5</a>).</li>
+<li>The measures’ net cost (uptake times potential times the annualized cost per unit, a saving where negative) is a welfare cost, shown with the efficiency cost (<a href="./E08_revenue_macro_gdp.html#eqi-A8-5">A8.5</a>, <a href="./E02_inputs_policies.html#eqi-A1-12">A1.12</a>).</li>
+<li>Efficient prices are the supply cost plus the Pigouvian taxes plus VAT; other oil products carry no VAT and are not in the averages (<a href="./E08_revenue_macro_gdp.html#eqi-A8-6">A8.6</a>, <a href="./E08_revenue_macro_gdp.html#eqi-A8-7">A8.7</a>).</li>
+<li>The additional metrics read the model and change no other row; the net-zero path stays at zero after the target year, and the GDP effect by reform year sums to the GDP effect while the reform is at most 12 years old (<a href="./E08_revenue_macro_gdp.html#eqi-A9-1">A9.1</a>-A9.11).</li>
+</ul>
+</section>
+<section id="sec-E08-m0" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E08-m0">M0 Header: macro series</h2>
+<p><em>Core equations.</em></p>
+<p>The macro series of the country and the header rows that read them (Excel-AI sheet Inputs_macro, legacy Mitigation rows 417-467). Quantity-free: computed for all years before the year loop.</p>
+<section id="eqi-M0-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M0-1">M0.1 Macro series past the last data year</h3>
+<p><strong>In words.</strong> Extends each macro series of the country (US deflator and CPI, real GDP growth, real and nominal GDP, exchange rate, population) past its last WEO data year, each by its own rule. Real GDP growth is held when it was rising; when it was falling it keeps falling linearly, but not below half its average of the last three years.</p>
+<p><span class="math display">\[
+x_t = \begin{cases} x^{WEO}_t &amp; t \le T^{WEO}_x \\ \text{extension rule of } x &amp; t &gt; T^{WEO}_x \end{cases} \qquad
+g_t = \begin{cases} g_{t-1} &amp; g_{t-1} \ge g_{t-2} \\ \max\!\left(\tfrac{1}{2}\,\bar{g}_{t-3..t-1},\ 2g_{t-1} - g_{t-2}\right) &amp; g_{t-1} &lt; g_{t-2} \end{cases}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{gdp\_usd}_t = \begin{cases} \mathtt{ngdp}_t / \mathtt{xr}_t \cdot \mathtt{deflidx}_t &amp; t &lt; \mathtt{BaseYr} \\ \mathtt{gdp\_usd}_{t-1}\,(1 + \mathtt{gdp\_growth}_t) &amp; t \ge \mathtt{BaseYr} \end{cases}, \qquad \mathtt{gdp\_lcu}_t = \mathtt{ngdp\_r}_t
+\]</span></p>
+<p><strong>Over:</strong> macro years 2018-2045; series <span class="math inline">\(x\)</span>: US deflator and CPI, real GDP growth, real and nominal GDP, exchange rate, population</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation. Extensions: US deflator linear (<span class="math inline">\(2x_{t-1} - x_{t-2}\)</span>); US CPI, exchange rate flat; real GDP grown with <span class="math inline">\(g\)</span>; nominal GDP with its last growth rate, held from the last data year of nominal GDP (Excel-AI: the growth of the last data year is the year before’s); population with its last growth factor. The exchange rate of a euro country is the euro area’s (WEO G163).</p>
+<p><strong>Excel-AI:</strong> Inputs_macro (build_inputs_macro)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.header.block._extend</code>, <code>cpat_model.mitigation.header.block._macro_series</code>, <code>cpat_model.mitigation.header.block.prepare</code>, <code>cpat_model.mitigation.header.equations.gdp_usd_history</code></p>
+</section>
+<section id="eqi-M0-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M0-2">M0.2 Inflation and deflator indices, real GDP, exchange rate</h3>
+<p><strong>In words.</strong> The header indices that every block reads: the CPI index and the deflator index (the US CPI and GDP deflator of the results year over those of year <span class="math inline">\(t\)</span>) and the exchange rate (GDP in local currency over GDP in USD). The CPI index turns nominal domestic prices and policy inputs into real values, the deflator index international prices.</p>
+<p><span class="math display">\[
+\nu_t = \frac{CPI^{US}_{R}}{CPI^{US}_t}, \qquad \delta_t = \frac{D^{US}_{R}}{D^{US}_t}, \qquad e_t = \frac{Y^{LCU}_t}{Y^{USD}_t}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{infl}_t = \mathtt{CPIRes} / \mathtt{pcpi}_t, \qquad \mathtt{defl}_t = \mathtt{DeflRes} / \mathtt{ngdp\_d}_t, \qquad \mathtt{xr}_t = \mathtt{gdp.lcu}_t / \mathtt{gdp.usd}_t
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(R\)</span> is the results year (MTInputs ResultsYear, read from the baseline column). <span class="math inline">\(\nu_t\)</span> converts nominal domestic prices and policy inputs to real, <span class="math inline">\(\delta_t\)</span> international prices. Excel-AI notation.</p>
+<p><strong>Excel-AI:</strong> Mitigation rows 8-13 (section 1)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.header.block.prepare</code>, <code>cpat_model.mitigation.header.equations.exchange_rate</code>, <code>cpat_model.mitigation.header.equations.index</code></p>
+</section>
+</section>
+<section id="sec-E08-m6" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E08-m6">M6 Revenues</h2>
+<p><em>Core equations.</em></p>
+<p>Revenue in USD million: fuel use in ktoe times <span class="math inline">\(\theta\)</span> (PJ per ktoe) times a price component in USD/GJ.</p>
+<section id="eqi-M6-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M6-1">M6.1 Revenue from new policies</h3>
+<p><strong>In words.</strong> Revenue from the new policies by sector and fuel: fuel use times the new carbon tax, the new excise and the auctioned part of the ETS cost per unit, plus the VAT on all three. The power sector adds its own terms (<a href="./E08_revenue_macro_gdp.html#eqi-A6-1">A6.1</a>).</p>
+<p><span class="math display">\[
+rev^{new}_{s,f} = \theta\,F_{s,f}\left(nct_{s,f} + nexc_{s,f} + \rho\,netsp_{s,f} + vatrate\,(nct_{s,f} + netsp_{s,f} + nexc_{s,f})\right)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{rnew}_{s,f} = \theta\,\mathtt{ener}_{s,f}\,\big(\mathtt{ctxnew}_{s,f} + \mathtt{ntx}_{s,f} + \mathtt{ets.rf}\cdot\mathtt{ets}_{s,f} + \mathtt{vatr}^{\dagger}\,(\mathtt{ctxnew}_{s,f} + \mathtt{ets}_{s,f} + \mathtt{ntx}_{s,f})\big)
+\]</span></p>
+<p><strong>Over:</strong> sectors <span class="math inline">\(s\)</span>, fuels <span class="math inline">\(f\)</span> (power adds its own terms, appendix A6)</p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(\rho\)</span> the ETS revenue factor (auctioned part; Excel-AI notation).</p>
+<p><strong>Excel-AI:</strong> E73</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.fuel_use.equations.new_policy_revenue</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Fiscal revenues &gt; Overview (<span class="math inline">\(rev = F\,\varphi\,ncp\)</span>)</p>
+</section>
+<section id="eqi-M6-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M6-2">M6.2 Revenue from existing taxes and cost of existing subsidies</h3>
+<p><strong>In words.</strong> Revenue from existing taxes (positive taxes and VAT, plus the change in existing carbon pricing with its VAT) and the cost of existing subsidies, by sector and fuel: fuel use times the amount per unit. Subsidies enter as negative revenue.</p>
+<p><span class="math display">\[
+revExi_{s,f} = \theta\,F_{s,f}\left(txo^{+} + vat + \Delta xcp_{s,f}(1 + vatrate)\right), \qquad cs_{s,f} = \theta\,F_{s,f}\,txo^{-}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{rtx}_{s,f} = \theta\,\mathtt{ener}_{s,f}\,(\mathtt{etx} + \mathtt{vat} + \mathtt{xcpd}_{s,f}\,(1 + \mathtt{vatr}^{\dagger})), \qquad \mathtt{rsub}_{s,f} = \theta\,\mathtt{ener}_{s,f}\,\mathtt{esub}
+\]</span></p>
+<p><strong>Over:</strong> sectors <span class="math inline">\(s\)</span>, fuels <span class="math inline">\(f\)</span></p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(txo^{+}\)</span> and <span class="math inline">\(txo^{-}\)</span> are the positive (taxes) and negative (subsidies, negative) parts.</p>
+<p><strong>Excel-AI:</strong> E71, E72</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.fuel_use.equations.existing_tax_revenue</code>, <code>cpat_model.mitigation.fuel_use.equations.vat_revenue</code></p>
+<p><strong>Methodology:</strong> 03_Mitigation, Fiscal revenues &gt; Total revenues raised by policy</p>
+</section>
+<section id="eqi-M6-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M6-3">M6.3 Total revenue</h3>
+<p><strong>In words.</strong> Total fiscal revenue from energy: existing taxes net of existing subsidies, new policy revenue, power-sector revenue and the methane fee. <a href="./E08_revenue_macro_gdp.html#eqi-A6-2">A6.2</a> splits it by policy instrument.</p>
+<p><span class="math display">\[
+rev = \sum_{s,f}\left(revExi_{s,f} + cs_{s,f} + rev^{new}_{s,f}\right) + rev^{pow} + rev^{mf}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{rtot} = \mathtt{rnet} + \mathtt{rnew} + \mathtt{rmf}, \qquad \mathtt{rnet} = \mathtt{rtx} + \mathtt{rsub}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> <span class="math inline">\(rev^{pow}\)</span> power-sector revenue (appendix A6), <span class="math inline">\(rev^{mf}\)</span> methane fee (appendix A7).</p>
+<p><strong>Excel-AI:</strong> E75, E76</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.totals.block.revenues</code>, <code>cpat_model.mitigation.totals.equations.share_of_gdp</code>, <code>cpat_model.mitigation.totals.equations.total_revenue</code></p>
+</section>
+<section id="eqi-M6-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M6-4">M6.4 Revenue of the non-energy instruments</h3>
+<p><strong>In words.</strong> Revenue of the price instruments on non-energy greenhouse gases: the taxes on the remaining emissions, less the cost of the subsidies per tonne abated, plus the Article 5 inflow for land use. It is part of total revenue and of revenue by policy.</p>
+<p><span class="math display">\[
+R^{ne}_t = \sum_j \left(T^{ne}_{j,t} + S^{ne}_{j,t}\right) + A_t
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{rne} = \sum_j \mathtt{ghg.ntx}_j + \sum_j \mathtt{ghg.nsb}_j + \mathtt{ghg.na5}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.53): taxes, the subsidy cost (negative) and the Article 5 inflow; in the total revenue rtot and the revenue by policy (line ne).</p>
+<p><strong>Excel-AI:</strong> Mitigation section 12 (rne, rtot, rpol.ne)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.totals.block._non_energy_revenue</code>, <code>cpat_model.mitigation.totals.equations.non_energy_revenue</code></p>
+</section>
+</section>
+<section id="sec-E08-m8" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E08-m8">M8 GDP</h2>
+<p><em>Core equations.</em></p>
+<p>Excel-AI notation throughout: the methodology describes the multipliers but gives no in-model equation.</p>
+<section id="eqi-M8-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M8-1">M8.1 Fiscal space and impulse</h3>
+<p><strong>In words.</strong> The fiscal space is the change in the fiscal balance of energy taxes and subsidies against the baseline, as a share of baseline GDP; the fiscal impulse is its change from the year before (zero before the GDP start year). The revenue includes the non-energy instruments (<a href="./E08_revenue_macro_gdp.html#eqi-M6-4">M6.4</a>). The multipliers of <a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a> act on the impulse.</p>
+<p><span class="math display">\[
+fs_t = \frac{rev_t - rev^{B}_t}{Y^{0}_t}, \qquad imp_t = fs_t - fs_{t-1}\,\frac{Y^{0}_{t-1}}{Y^{0}_t} \ (t \ge t^{GDP};\ 0 \text{ before})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fis.rev} = \mathtt{rnet} + \mathtt{rnew} + \mathtt{rsr} + \mathtt{rpsu} + \mathtt{ch4.rev} + \mathtt{rne}, \quad \mathtt{fis.sp}_t = \frac{\mathtt{fis.rev}_t - \mathtt{fis.ref}_t}{\mathtt{gdp.usd}_t \cdot 1000}, \quad \mathtt{fis.imp}_t = \mathtt{fis.sp}_t - \mathtt{fis.sp}_{t-1}\frac{\mathtt{gdp.usd}_{t-1}}{\mathtt{gdp.usd}_t}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation: the revenue is the whole fiscal balance of the energy taxes and subsidies (existing, new, price-control wedges, producer subsidies, methane fee; since 2.2.5 the non-energy instruments of page E1, rne), against the baseline (<span class="math inline">\(\mathtt{fis.ref}\)</span>); the impulse starts in GDPStartYear (in the base year it is the whole fiscal space). <span class="math inline">\(\mathtt{fis.impp}\)</span> is the impulse from the carbon-pricing start year (CPIntro), used for the recycled revenue. <span class="math inline">\(\mathtt{fis.lag}_{l}\)</span>, <span class="math inline">\(\mathtt{fis.lagp}_{l}\)</span> hold the impulses of the 19 earlier years.</p>
+<p><strong>Excel-AI:</strong> E91, E92; Mitigation section 16</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.gdp.block._fis_imp</code>, <code>cpat_model.mitigation.gdp.block.effects</code>, <code>cpat_model.mitigation.gdp.equations.fiscal_impulse</code>, <code>cpat_model.mitigation.gdp.equations.fiscal_revenue</code></p>
+</section>
+<section id="eqi-M8-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M8-2">M8.2 GDP effect of the revenue and of its use</h3>
+<p><strong>In words.</strong> The GDP effect of a reform: the impulse of the extra revenue lowers GDP through the excise multiplier, while the recycled revenue raises it through the multiplier of each chosen use (labour or corporate tax cuts, public investment, goods and services, transfers), each summed over 20 years of lags. It applies only when GDP is endogenous.</p>
+<p><span class="math display">\[
+\varepsilon^{GDP}_t = -\sum_{k=0}^{19} imp_{t-k}\, m_{exc}(k) + \sum_i \frac{sh_i}{100} \sum_{k=0}^{19} imp^{p}_{t-k}\, m_i(k)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{gdp.eff}_t = \textstyle\sum_i \mathtt{fis.eff}_{i,t}\,[\mathtt{GDPEndogenous}], \quad \mathtt{fis.eff}_{exc,t} = -\textstyle\sum_{k}\mathtt{fis.imp}_{t-k}\,m_{exc}(k), \quad \mathtt{fis.eff}_{i,t} = \frac{\mathtt{EXP}_i}{100}\textstyle\sum_{k}\mathtt{fis.impr}_{t-k}\,m_i(k)
+\]</span></p>
+<p><strong>Over:</strong> uses of revenue <span class="math inline">\(i\)</span> (labour tax cut EXPLabortax, corporate tax cut EXPCIT, public investment EXPCapex, goods and services EXPGoodsandserv, transfers EXPTransfers); the revenue itself with the excise multiplier</p>
+<p><strong>Implementation assumptions:</strong> Multipliers <span class="math inline">\(m_i(k)\)</span> by lag from appendix <a href="./E08_revenue_macro_gdp.html#eqi-A8-1">A8.1</a>. Since 1.9.61 the recycled impulse <span class="math inline">\(imp^p\)</span> is the residual after green spending (fis.impr, <a href="./E08_revenue_macro_gdp.html#eqi-M8-5">M8.5</a>) and green spending adds its own effect (<a href="./E08_revenue_macro_gdp.html#eqi-M8-6">M8.6</a>). Applied only if GDPEndogenous = Yes. <span class="math inline">\(\mathtt{gdpg}_{i,t} = (1 + g^0_t)(\mathtt{fis.eff}_{i,t-1} - \mathtt{fis.eff}_{i,t-2}) / \mathtt{gdp.lvl}_{t-1}\)</span>: each instrument’s contribution to GDP growth (memo).</p>
+<p><strong>Excel-AI:</strong> E93, E94; Mitigation section 16</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.gdp.block._fis_eff</code>, <code>cpat_model.mitigation.gdp.block._gdp_by_reform_year</code>, <code>cpat_model.mitigation.gdp.block.effects</code>, <code>cpat_model.mitigation.gdp.equations.contribution_by_lag</code></p>
+<p><strong>Methodology:</strong> 04_Multipliers</p>
+</section>
+<section id="eqi-M8-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M8-3">M8.3 GDP feedback, one year later</h3>
+<p><strong>In words.</strong> GDP responds one year later: the GDP level factor is one plus last year’s GDP effect, real GDP is baseline GDP times this factor and GDP growth is adjusted to match. It is the only link from one year to the next besides each block’s own lags; the adjusted growth enters the income term of energy demand (<a href="./E04_energy_demand.html#eqi-M3-1">M3.1</a>).</p>
+<p><span class="math display">\[
+lvl_t = 1 + \varepsilon^{GDP}_{t-1}, \qquad Y_t = Y^{0}_t\,lvl_t, \qquad 1 + g_t = (1 + g^{0}_t)\frac{lvl_t}{lvl_{t-1}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{gdp.lvl}_t = 1 + \mathtt{gdp.eff}_{t-1}, \qquad \mathtt{gdp.pos.usd}_t = \mathtt{gdp.usd}^{0}_t\,\mathtt{gdp.lvl}_t, \qquad 1 + \mathtt{gdp.pos.pct}_t = (1 + \mathtt{gdp.base}_t)\,\frac{\mathtt{gdp.lvl}_t}{\mathtt{gdp.lvl}_{t-1}}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> The only link from year <span class="math inline">\(t\)</span> to year <span class="math inline">\(t+1\)</span> other than lags of a block’s own quantities. Revenue of year <span class="math inline">\(t\)</span> moves GDP from <span class="math inline">\(t+1\)</span> (root NORMS 5c).</p>
+<p><strong>Excel-AI:</strong> E95</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.gdp.block.start</code>, <code>cpat_model.mitigation.gdp.equations.demand_shock</code>, <code>cpat_model.mitigation.gdp.equations.gdp_growth</code>, <code>cpat_model.mitigation.gdp.equations.gdp_level</code></p>
+</section>
+<section id="eqi-M8-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M8-4">M8.4 Share of the excess revenue recycled</h3>
+<p><strong>In words.</strong> The share of the extra revenue that is recycled, set by the chosen use of revenues (normal budget 1, deficit reduction 0, half recycled 0.5; 1 when the user sets the uses, whose shares then say what is recycled); the rest reduces the deficit. It scales the GDP effect of each use of revenue (<a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>).</p>
+<p><span class="math display">\[
+\psi = \psi_{use} \text{ (the use of revenues: normal budget 1, deficit reduction 0, half recycled 0.5; user-defined 1)}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fis.ru};\quad \mathtt{fis.eff}_i = \mathtt{share}_i / 100 \times \mathtt{fis.ru} \times \sum_l m_{i,l}\,\mathtt{imp}_{t-l}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.47): the rest of the excess revenue reduces the deficit. Since 2.2.2 the user’s share (RevUseShare) is gone: with the use User-defined, <span class="math inline">\(\psi\)</span> is 1 and the shares of the uses say what is recycled.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 16 (fis.ru, fis.eff)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.gdp.block._fis_eff</code>, <code>cpat_model.mitigation.gdp.block._recycled_share</code>, <code>cpat_model.mitigation.gdp.block.effects</code>, <code>cpat_model.mitigation.gdp.equations.recycling_effect</code></p>
+</section>
+<section id="eqi-M8-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M8-5">M8.5 Green spending in the fiscal accounts</h3>
+<p><strong>In words.</strong> Green spending paid from the revenue: each item (investment in grid, storage, rail, retrofits, hydrogen; clean-cooking subsidies) spends its yearly amount over its build period, paid at once from the budget or as availability payments over a PPP term. The measures’ subsidies and budget cash (<a href="./E02_inputs_policies.html#eqi-A1-12">A1.12</a>) are added. The yearly changes, as shares of GDP, are taken off the recycled impulse before <a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a> applies.</p>
+<p><span class="math display">\[
+G_{j,t} = A_j\,a_j\,\chi_j\,\max\!\left(0,\ \min(t, T_{1,j}) - \max(T_{0,j},\ t - n_j + 1) + 1\right), \quad \chi_j = \begin{cases} 1 &amp; \text{Budget } (n_j = 1) \\ \dfrac{r}{1 - (1+r)^{-N}} &amp; \text{PPP } (n_j = N) \end{cases}, \quad gs_t = \frac{G^{sub}_t - G^{sub}_{t-1}}{Y^{0}_t}, \ gi_t = \frac{G^{inv}_t - G^{inv}_{t-1}}{Y^{0}_t}, \quad imp^{r}_t = imp^{p}_t - gs_t - gi_t
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fis.gpn}_j = n_j, \quad \mathtt{fis.gsp}_{j,t} = \mathtt{SpAmt}_j\,\mathtt{SpApply}_j\,(\mathtt{PppCrf} \text{ if PPP})\,\mathtt{vint}_{j,t}, \quad \mathtt{fis.gsub} = \textstyle\sum_{j \in sub}\mathtt{fis.gsp}_j + \mathtt{msm\_subtot}, \ \mathtt{fis.ginv} = \textstyle\sum_{j \in inv}\mathtt{fis.gsp}_j + \mathtt{msm\_cash}, \quad \mathtt{fis.gis}_t = \frac{\mathtt{fis.gsub}_t - \mathtt{fis.gsub}_{t-1}}{\mathtt{gdp.usd}_t \cdot 1000}, \ \mathtt{fis.gii}_t \text{ likewise}, \quad \mathtt{fis.impr} = \mathtt{fis.impp} - \mathtt{fis.gis} - \mathtt{fis.gii}
+\]</span></p>
+<p><strong>Over:</strong> green spending items <span class="math inline">\(j\)</span> (investment: grid, storage, rail, retrofits, hydrogen; subsidy: clean cooking, always Budget), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.61, user 2026-11-17, D13; page G3). Each item’s yearly amount <span class="math inline">\(A_j\)</span> (USD m, <code>Sp&lt;Item&gt;Amt</code>; text or blank is 0), applied if <span class="math inline">\(a_j\)</span> (<code>Sp&lt;Item&gt;Apply</code>), built from <span class="math inline">\(T_0\)</span> to <span class="math inline">\(T_1\)</span> (<code>Sp&lt;Item&gt;Start</code>, <code>Sp&lt;Item&gt;End</code>; defaults 2027, 2035). Budget pays the year’s capex; PPP (<code>Sp&lt;Item&gt;Fin</code>) pays the availability payment, the capital recovery factor PppCrf of PppWacc <span class="math inline">\(r\)</span> and PppYears <span class="math inline">\(N\)</span> (constants 0.08 and 20 where the pinned tables lack them), for <span class="math inline">\(N\)</span> years per year built (vint counts the vintages paid this year). The spending is paid from the revenue before recycling: the impulses are 0 before GDPStartYear, and the recycled impulse of <a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a> is the residual <span class="math inline">\(imp^r\)</span>. Since 2.2.5 the measures of page F5 add their subsidies (msm_subtot) to the green subsidies and their budget cash (msm_cash) to the green investments (<a href="./E02_inputs_policies.html#eqi-A1-12">A1.12</a>). Since 2.2.8 (build plan phase 5) only clean cooking stays here (Sp<item>Apply, SpCookAmt from MsmStart to SpCookYear); the other items are page F3’s spending of the measures layer (<a href="./E02_inputs_policies.html#eqi-A1-16">A1.16</a>), its budget cash and subsidies entering through msm_cash and msm_subtot.</item></p>
+<p><strong>Excel-AI:</strong> Mitigation section 16 (fis.gpn, fis.gsp, fis.gsub, fis.ginv, fis.gis, fis.gii, fis.impr)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.gdp.block._fis_gsp</code>, <code>cpat_model.mitigation.gdp.equations.capital_recovery_factor</code>, <code>cpat_model.mitigation.gdp.equations.green_cost</code>, <code>cpat_model.mitigation.gdp.equations.green_impulse</code></p>
+</section>
+<section id="eqi-M8-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-M8-6">M8.6 GDP effect of green spending</h3>
+<p><strong>In words.</strong> Adds the GDP effect of green spending to <a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>: green investment at the public-investment multiplier and green subsidies at the goods-and-services multiplier, by lag. These effects are not scaled by the recycled share (<a href="./E08_revenue_macro_gdp.html#eqi-M8-4">M8.4</a>) or the shares of the uses of revenue.</p>
+<p><span class="math display">\[
+\varepsilon^{GDP}_t = \text{M8.2 with } imp^{r} + \sum_{k=0}^{19} gi_{t-k}\,m_{capt}(k) + \sum_{k=0}^{19} gs_{t-k}\,m_{gnfs}(k)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fis.effg}_{capt,t} = \textstyle\sum_k \mathtt{fis.gii}_{t-k}\,m_{capt}(k), \quad \mathtt{fis.effg}_{gnfs,t} = \textstyle\sum_k \mathtt{fis.gis}_{t-k}\,m_{gnfs}(k), \quad \mathtt{gdp.eff}_t = \left(\textstyle\sum_i \mathtt{fis.eff}_{i,t} + \mathtt{fis.effg}_{capt,t} + \mathtt{fis.effg}_{gnfs,t}\right)[\mathtt{GDPEndogenous}]
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (1.9.61, D13). Green investment at the public-investment multiplier (capt), green subsidies at the current-spending (goods and services) multiplier (gnfs), by lag (<a href="./E08_revenue_macro_gdp.html#eqi-A8-1">A8.1</a>; lags in fis.lgii, fis.lgis); not scaled by the recycled share (<a href="./E08_revenue_macro_gdp.html#eqi-M8-4">M8.4</a>) or the revenue-use shares.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 16 (fis.effg, gdp.eff)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.gdp.block._gdpg</code>, <code>cpat_model.mitigation.gdp.equations.gdp_effect</code>, <code>cpat_model.mitigation.gdp.equations.green_effect</code></p>
+</section>
+</section>
+<section id="sec-E08-a6" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E08-a6">A6 Revenues</h2>
+<p><em>Mitigation adjustments.</em></p>
+<p>To complete: power-sector revenues (E75: fuel taxes of generation, excise, VAT on electricity, subsidy gap, renewable subsidies, rebates); subsidy reform revenue; producer subsidies; price-control losses (memo).</p>
+<section id="eqi-A6-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A6-1">A6.1 Power-sector revenues by generation type</h3>
+<p><strong>In words.</strong> Power-sector revenue by generation type: existing taxes and subsidies on the fuels used for generation, the new policy cost of generation less the part of the ETS that earns no revenue, existing carbon pricing, and renewable subsidies. These are the power terms of total revenue (<a href="./E08_revenue_macro_gdp.html#eqi-M6-3">M6.3</a>).</p>
+<p><span class="math display">\[
+R^{tax}_k = PE_k\,\kappa\,(etx + vat)_{f(k)}, \quad R^{new}_k = G_k\,c^{new}_k - CO2_k\,etr\,(1 - rf), \quad R^{xcp}_k = CO2_k\,(XCT\,\phi^{CT} + XETS\,\phi^{ETS})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{prtx}, \mathtt{prsub}, \mathtt{prxc}, \mathtt{prnew}, \mathtt{prxl}, \mathtt{prrns}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation: existing taxes and subsidies on power fuels, the new policy cost of generation less the free part of the ETS, existing carbon pricing, renewable subsidies.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 4 (revenues)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.power.block.step</code>, <code>cpat_model.mitigation.power.equations.existing_pricing_revenue</code>, <code>cpat_model.mitigation.power.equations.fuel_tax_revenue</code>, <code>cpat_model.mitigation.power.equations.new_policy_revenue</code></p>
+</section>
+<section id="eqi-A6-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A6-2">A6.2 Revenue by policy instrument</h3>
+<p><strong>In words.</strong> Revenue split by policy instrument: the carbon tax on covered CO2 (with electricity rebates and the excise surplus), excises, VAT, the ETS at its auctioned share, producer subsidies, renewable subsidies and the methane fee, with existing taxes as the remainder; also revenue by fuel and as a share of GDP.</p>
+<p><span class="math display">\[
+R^{ct} = \sum_e CO2^{cov}_e\,ct_e + R^{reb} + R^{xs}, \quad R^{ets} = \rho \sum_e CO2_e\,etr_e, \quad R^{exi} = R - R^{mf} - R^{ct} - R^{exc} - R^{vat} - R^{ets} - R^{psu} - R^{ren}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{covct}_e = \textstyle\sum_f \mathtt{co2}_{e,f}\,\mathtt{ctcov}_f\,[\mathtt{ctr}_e &gt; 0], \ \mathtt{rpol}_{ct,exc,exi,vat,ets,psu,ren,mf,trs,ctp,etp,tot}, \ \mathtt{rfu}_f, \ \mathtt{rfg}_{pow,f}, \ \mathtt{rpct} = R / GDP, \ \mathtt{rpolp}_k = \mathtt{rpol}_k / GDP
+\]</span></p>
+<p><strong>Over:</strong> coverage sectors <span class="math inline">\(e\)</span>, fuels <span class="math inline">\(f\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (Mitigation section 12). Carbon tax on covered CO2 (power: coal, gas, oil), electricity rebates and excise surplus; excises net of the power carbon tax and ETS; VAT; ETS at the auctioned share <span class="math inline">\(\rho\)</span>; producer subsidies and the power subsidy gap; renewable subsidies; the methane fee; existing taxes as the remainder. Revenue by fuel and by power fuel; shares of GDP (since Excel-AI 2.2.5 each line of revenue by policy too, rpolp: the revenue panel of tab Fiscal, F6); nominal GDP from WEO divided by Billion (the WEO values are already in billions).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 12; covct section 17</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.totals.block.revenues</code>, <code>cpat_model.mitigation.totals.equations.covered_co2</code>, <code>cpat_model.mitigation.totals.equations.other_existing</code>, <code>cpat_model.mitigation.totals.equations.producer_subsidy_revenue</code></p>
+</section>
+</section>
+<section id="sec-E08-a8" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E08-a8">A8 GDP and results</h2>
+<p><em>Mitigation adjustments.</em></p>
+<p>GDP multipliers, external balance, the inputs of the modules (section 17b), welfare, subsidies and efficient prices (section 18).</p>
+<section id="eqi-A8-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A8-1">A8.1 Fiscal multipliers by lag</h3>
+<p><strong>In words.</strong> The fiscal multipliers of each instrument (excise, income and corporate taxes, VAT, capital and current spending, transfers, wages) at each lag up to 19 years: the median for the country’s income group (or global), optionally plus or minus one standard deviation for the low and high cases. They drive the GDP effects (<a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M8-6">M8.6</a>).</p>
+<p><span class="math display">\[
+m_{i}(k) = \bar{m}_{g,i}(\min(k, k^{last})) + s\,\sigma_{g,i}(\min(k, k^{last})), \quad k = 0, \dots, 19
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fis.grp} = \text{global | est | man by MultipliersSource, else the income group}, \quad \mathtt{fis.key} = g|\text{FmAdj}|, \quad s = 0, -1, +1 \ (\text{base, low, high})
+\]</span></p>
+<p><strong>Over:</strong> instruments <span class="math inline">\(i\)</span> (exc, pit, cit, vat, capt, gnfs, trns, wage), lags <span class="math inline">\(k\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (Inputs rows 456-486): MFMOD median and standard deviation by income group (or global); lags past the last data lag (11) hold its value. Country-estimated and manual multipliers (Est<em>, Man</em>) are not in Coded CPAT yet.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Inputs rows 454-486</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.mitigation.gdp.block._multipliers</code></p>
+</section>
+<section id="eqi-A8-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A8-2">A8.2 External balance</h3>
+<p><strong>In words.</strong> The external balance: the change in fuel use against the baseline at the supply price, times the trade share of the fuel’s group (from base-year imports, exports and production), gives the change in net imports; the energy trade balance is valued at international prices, and the current account is adjusted by the change in net imports.</p>
+<p><span class="math display">\[
+\Delta NIM_f = \Delta F_f\,\theta\,sp_f\,ts_{g(f)}, \quad TB_g = -(M_g + X_g)\,\theta\,p^{int}_g, \quad CA^{p} = CA\,\pi - \sum_g \Delta NIM_g, \quad ca^{p} = ca + 100 \sum_g \frac{-\Delta NIM_g}{Y}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{xnim}_{all,f}, \ \mathtt{xnim}_{grp,g}, \ \mathtt{xtb}_{all,g}, \ \mathtt{xtbp} = \mathtt{xtb} - \mathtt{xnim}, \ \mathtt{bca.r} = \mathtt{bca}\cdot\mathtt{infl}, \ \mathtt{bca.p}, \ \mathtt{bca.dp}_g = \mathtt{bca.d}_g\,\mathtt{PctPerUnit} / \mathtt{gdp.usd}, \ \mathtt{bca.pp} = \mathtt{bca.gdp} + \textstyle\sum_g \mathtt{bca.dp}_g
+\]</span></p>
+<p><strong>Over:</strong> fuels <span class="math inline">\(f\)</span>, trade groups <span class="math inline">\(g\)</span> (oil products, gas, coal), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (Mitigation section 16b; Inputs_macro trade rows, legacy rows 741-743). Base-year imports <span class="math inline">\(M\)</span>, production <span class="math inline">\(P\)</span>, exports <span class="math inline">\(X\)</span> (negative) from the energy balance; the change in use against the baseline (echg) at the supply price; the trade balance at the real international price of scenario 1’s source (GJ per barrel, MMBtu, tonne). The share traded <span class="math inline">\(ts_g\)</span> is a setting (Excel-AI constants TradedOil, TradedGas, TradedCoal; 1 by default since Excel-AI 2.2.5, user 2026-12-14: a fuel traded at world prices, the marginal unit is imported or exported; legacy’s base-year average shares of gas and coal are legacy bug L266). The current account is WEO’s (USD bn and % of GDP), held after the last data year; bca.n (current prices) is 0 after it (issue I130). Its change as a share of GDP divides by the model’s real GDP <span class="math inline">\(Y\)</span> (gdp.usd), as the trade balance (Excel-AI 2.2.5; legacy divides by the GDP implied by WEO’s current account and its share, legacy bug L265). Excel-AI and Coded CPAT read WEO for any country.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 16b; Inputs_macro</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.gdp.block._trade_data</code>, <code>cpat_model.mitigation.gdp.block.external</code>, <code>cpat_model.mitigation.gdp.equations.current_account_share</code>, <code>cpat_model.mitigation.gdp.equations.net_import_change</code></p>
+</section>
+<section id="eqi-A8-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A8-3">A8.3 Air pollution costs and PM2.5 concentration from the module</h3>
+<p><strong>In words.</strong> The air pollution cost per unit of each price code, as in <a href="./E02_inputs_policies.html#eqi-A1-2">A1.2</a> but weighted by the current year’s fuel use, and the PM2.5 concentration by source from emissions and the air pollution module’s concentration coefficients. Results for welfare and efficient prices.</p>
+<p><span class="math display">\[
+c^{ap}_{c,t} = \frac{\sum_{s \in c} mc^{ap}_{s,f,t}\,F_{s,f,t}}{\sum_{s \in c} F_{s,f,t}}, \quad PM_{src,t} = 1000 \sum_p AP_{src,p,t}\,\kappa_{p,src}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{airpol.cost}_c, \ \mathtt{airpol.cost.gj}_c, \ \mathtt{fus}_{s,f} = \mathtt{ener}_{s,f}, \ \mathtt{fuq}_{S,f}, \ \mathtt{air.con.pm2}_{src}
+\]</span></p>
+<p><strong>Over:</strong> price codes <span class="math inline">\(c\)</span>, sector groups <span class="math inline">\(S\)</span>, sources (coal, gas and other power plants, road, ground level, other, food), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (Mitigation section 18). As <a href="./E02_inputs_policies.html#eqi-A1-2">A1.2</a> but weighted by the current year’s fuel use (the plain average where it is 0); per unit for oil products, per GJ in airpol.cost.gj; residential coal only above ApCoalResMin of buildings use. The concentration coefficients <span class="math inline">\(\kappa\)</span> are the module’s (stored per country, <a href="./E02_inputs_policies.html#eqi-A1-3">A1.3</a>).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 18</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.externalities.block.air</code>, <code>cpat_model.mitigation.externalities.equations.concentration</code>, <code>cpat_model.mitigation.externalities.equations.residential_coal_cost</code>, <code>cpat_model.mitigation.externalities.equations.use_weighted_cost</code></p>
+</section>
+<section id="eqi-A8-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A8-4">A8.4 Transport externalities per unit of road fuel</h3>
+<p><strong>In words.</strong> Accident, congestion and road-damage costs per unit of road fuel: the module’s cost per vehicle-km times the average fuel economy, times the share of a change in fuel use that is a change in distance driven (from the usage and efficiency elasticities) and the road share of the fuel; road damage counts only freight’s share.</p>
+<p><span class="math display">\[
+c^{k}_{f,t} = c^{k}_{km,t}\,\overline{fe}_{f,t}\,\mu_{f,t}\,\rho_{f,t}\,(\phi_{f,t})^{[k = rdm]}, \qquad \mu_f = \frac{\epsilon^{U}_{die} + w_f(\epsilon^{U}_{gso} - \epsilon^{U}_{die})}{\epsilon^{U}_{die} + \epsilon^{F}_{die} + w_f(\epsilon^{U}_{gso} + \epsilon^{F}_{gso} - \epsilon^{U}_{die} - \epsilon^{F}_{die})}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{tran.}k\mathtt{.cost}_f = \mathtt{tran.}k\mathtt{.km}\cdot\mathtt{traf}_f\cdot\mathtt{tran.mrg}_f\cdot\mathtt{tran.rsh}_f\,(\cdot\,\mathtt{tran.fsh}_f), \quad \mathtt{tran.wcl}_f = 1 - \frac{\mathtt{trfcf}^{B}_f}{\mathtt{tran.cls}^{B}_f}, \quad \mathtt{tran.}k\mathtt{.gj} = \mathtt{tran.}k\mathtt{.cost} / gj
+\]</span></p>
+<p><strong>Over:</strong> kinds <span class="math inline">\(k\)</span> (accidents, congestion, road damage), road fuels <span class="math inline">\(f\)</span> (gasoline, diesel, LPG, gas, electricity), years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (Mitigation section 18, rows 8510-8556). The cost per vehicle-km of the transport co-benefits module times the average fuel economy of the road engineer model (km per liter or kWh), the marginal share of distance in a change of fuel use (<span class="math inline">\(w_f\)</span>: the passenger share of the fuel’s use in the baseline; gasoline 1), the road share of the fuel; road damage only for the freight share <span class="math inline">\(\phi_f\)</span>, and for diesel with freight vehicle-km per litre of freight diesel (<span class="math inline">\(\mathtt{trkmf} / \mathtt{trfcf}_{die}\)</span>) in place of the average fuel economy (legacy bug L242, fixed in 2.2.5 as in the transport co-benefits module). Per GJ for gasoline, diesel and LPG (<a href="./E08_revenue_macro_gdp.html#eqi-A8-5">A8.5</a>).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 18</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.externalities.block.transport</code>, <code>cpat_model.mitigation.externalities.equations.car_share</code>, <code>cpat_model.mitigation.externalities.equations.distance_share</code>, <code>cpat_model.mitigation.externalities.equations.external_cost</code></p>
+</section>
+<section id="eqi-A8-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A8-5">A8.5 Welfare gains</h3>
+<p><strong>In words.</strong> The domestic welfare gain of a scenario against the baseline: lower climate damage at the national social cost of carbon, lower air pollution damage, lower road accident, congestion and damage costs, less the efficiency cost of the change in fuel use (at the average fuel tax), the abatement cost of the methane fee and the net cost of the measures (<a href="./E02_inputs_policies.html#eqi-A1-12">A1.12</a>). In USD and percent of GDP.</p>
+<p><span class="math display">\[
+W = (D^{B} - D) + v^{PM}(PM^{B} - PM) + \sum_k c^{k}_{km}(km^{B} - km) - \sum_f \tfrac{1}{2}(w_f + w^{B}_f)(F^{B}_f - F_f) - MC - NC, \qquad D = SCC\cdot GHG
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{wel.all.usd} = \mathtt{wcli.all.nat} + \mathtt{wel.air.usd} + \textstyle\sum \mathtt{wel.rod.*.usd} - \mathtt{eff.tot.tot} - \mathtt{mfc.tot.tot} - \mathtt{wel.all.msm}, \quad \mathtt{wel.all.msm} = \mathtt{msm\_costtot} / 1000, \quad \mathtt{eff}_f = -\tfrac{1}{2}(\mathtt{wdg}_f + \mathtt{wdg}^{B}_f)\,\mathtt{echg}_f / 1000, \quad \mathtt{wdg}_f = \frac{\mathtt{rfu}_f + \mathtt{rfg.pow}_f}{\mathtt{ener}_f}
+\]</span></p>
+<p><strong>Over:</strong> fuels <span class="math inline">\(f\)</span>, methane sources, years <span class="math inline">\(t\)</span>; in USD bn and in % of GDP (wel.*.pct)</p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (Mitigation section 19, rows 8566-8671, 9063). Climate at the national social cost of carbon; air pollution at the value of PM2.5 concentration (module); road transport at the module’s cost per km of the change in distance (road engineer model); the efficiency cost at the average fuel tax per ktoe of the scenario and the baseline (methodology: <span class="math inline">\(ddw = \tfrac{1}{2}(nc - xcp)(F_P - F_B)\)</span>); the abatement cost of the methane fee (marginal price capped at the source’s full abatement, times <span class="math inline">\(b/(1+b)\)</span> of the abatement); since 2.2.5 the net cost of the measures’ transformations (<a href="./E02_inputs_policies.html#eqi-A1-12">A1.12</a>), shown with the efficiency cost (wel.all.eff). Also the environmental gain of the change in fossil fuel use at the global climate cost plus the air pollution and transport costs per GJ (env.ffs.cost, wel.ffs). Averted deaths from PM2.5, interim: avd = wel.air.usd x MperBn / vsl, with vsl the air pollution module’s value of a statistical life (its store, Excel-AI tab FromAP; since Excel-AI 2.2.5, was VslGdpMult x GDP per capita).</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 19</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.welfare.block.step</code>, <code>cpat_model.mitigation.welfare.equations.abatement_cost</code>, <code>cpat_model.mitigation.welfare.equations.averted_deaths</code>, <code>cpat_model.mitigation.welfare.equations.climate_cost_per_gj</code></p>
+</section>
+<section id="eqi-A8-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A8-6">A8.6 Fossil fuel subsidies and efficient prices</h3>
+<p><strong>In words.</strong> Fossil fuel subsidies and efficient prices: explicit subsidies (the price below the supply cost) and implicit subsidies (the price below the efficient price, the supply cost plus external costs, with VAT) times use, by fuel and user, and the efficient price of each price code with the gap of the actual price to it.</p>
+<p><span class="math display">\[
+S^{exp}_{i} = \max(0, sp_i - p_i)\,Q_i, \qquad S^{imp}_{i} = [p_i \le p^{*}_i]\,(p^{*}_i - \max(p_i, sp_i))\,Q_i, \qquad p^{*}_i = (sp_i + ext_i)(1 + vat_i)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{expsub.con}_i, \ \mathtt{impsub.con}_i, \ \mathtt{effprice} = \mathtt{supcost} + \mathtt{extcost} + \mathtt{vatext}; \quad \mathtt{eff.price}_c = \mathtt{sup.cost}_c + \mathtt{pig}_c + \mathtt{vat.cost}_c, \ \mathtt{tgap}_c = \mathtt{rp.eff}_c - \mathtt{eff.price}_c, \ \mathtt{pig.co2e}_c = \mathtt{pig}_c\,\frac{SCC^{glo}}{\mathtt{scc.cost}_c}
+\]</span></p>
+<p><strong>Over:</strong> price rows <span class="math inline">\(i\)</span> (oil products; gas, coal and electricity by industry, residential, power and other: the use-weighted average), price codes <span class="math inline">\(c\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (Mitigation section 19, rows 8675-9059). Subsidies: supply cost of the year, external cost (global climate, air pollution, road transport per GJ), VAT at the general rate (VAT_WEO of 2022, Excel-AI VatGen) on both where consumers pay VAT (oil products times the household share); use in PJ (GWh). Efficient prices per price unit: the baseline supply cost, the Pigouvian taxes (air pollution, climate cost of the price code, road transport), VAT on the supply cost and, where ExternalityAddVAT, on the Pigouvian taxes; the averages weighted by use.</p>
+<p><strong>Kind:</strong> adjustment</p>
+<p><strong>Excel-AI:</strong> Mitigation section 19</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.welfare.block._efficient_price</code>, <code>cpat_model.mitigation.welfare.block.step</code>, <code>cpat_model.mitigation.welfare.equations.air_cost_per_unit</code>, <code>cpat_model.mitigation.welfare.equations.air_share</code></p>
+</section>
+<section id="eqi-A8-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A8-7">A8.7 Efficient price of other oil products</h3>
+<p><strong>In words.</strong> The efficient price of other oil products per litre: the supply cost plus the air pollution cost and the climate cost per litre, without VAT. It is reported on its own line and left out of the averages.</p>
+<p><span class="math display">\[
+p^{eff}_{oop,t} = \left(sp^{ref}_{oop,t} + AP_{oop,t}\right) u + \frac{CC_{oop,t}}{L}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{eff.price}_{oop} = \mathtt{sup.cost} + \mathtt{pig} + \mathtt{vat.cost}\ (0),\quad \mathtt{pig} = \mathtt{airpol.cost.s} + \mathtt{scc.cost}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI notation (line oop.all of section 19): per litre (<span class="math inline">\(u\)</span> GJ per barrel / litres per barrel <span class="math inline">\(L\)</span>); air pollution the use-weighted average per GJ, the climate cost of the price code per barrel / <span class="math inline">\(L\)</span>; no VAT; not in the averages.</p>
+<p><strong>Excel-AI:</strong> Mitigation section 19 (sup.cost … txo.co2e, line oop.all)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.mitigation.welfare.block._other_oil_efficient_price</code>, <code>cpat_model.mitigation.welfare.block.step</code></p>
+</section>
+</section>
+<section id="sec-E08-a9" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E08-a9">A9 Additional metrics (2.0.4, the expanded graph set)</h2>
+<p><em>Mitigation adjustments.</em></p>
+<p>Quantities for the expanded Dashboard graphs, computed beside their inputs; they read the model and change no other row. Coded CPAT first (engine coded in stored_indicators.csv), Excel-AI next (plans/Additional_metrics_plan.md).</p>
+<section id="eqi-A9-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-1">A9.1 Existing carbon pricing by instrument</h3>
+<p><strong>In words.</strong> Existing carbon pricing per unit of energy split into its two instruments, the existing carbon tax and the existing ETS: the emission factor times each instrument’s price in the data and its growth factor. For graphs.</p>
+<p><span class="math display">\[
+xct_{s,f,t} = ef_{s,f}\,XCT_{s,f,t}\,xct^p_t,\quad xets_{s,f,t} = ef_{s,f}\,XETS_{s,f,t}\,xets^p_t,\quad xcp = xct + xets
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{xctx},\ \mathtt{xetsx}
+\]</span></p>
+<p><strong>Over:</strong> subsectors <span class="math inline">\(s\)</span>, fuels <span class="math inline">\(f\)</span></p>
+<p><strong>Implementation assumptions:</strong> The two terms of xcp: the existing carbon tax and the existing ETS of the data (ECP), with their factors.</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (Mitigation fuel use); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-2">A9.2 Electricity VAT before new policies, per kWh</h3>
+<p><strong>In words.</strong> The VAT paid per kWh of electricity before new policies, by user group (the price before new policies times its VAT share), as for the fuels; the VAT on the new components is counted in new revenue.</p>
+<p><span class="math display">\[
+vat^{e}_{u,t} = p^{pre}_{u,t}\, vshare_u
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{vatk}_{u,\mathrm{ecy}}
+\]</span></p>
+<p><strong>Over:</strong> users <span class="math inline">\(u\)</span> (residential, industrial)</p>
+<p><strong>Implementation assumptions:</strong> As the fuels’ vat (VAT payment before new policies), per kWh; the VAT on the new components is in rnvat.</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (power G); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-3">A9.3 Non-biomass renewable final energy</h3>
+<p><strong>In words.</strong> Renewable final energy other than biomass: the renewable fuels of aviation and navigation, the model’s only renewable final use, since there is no self-generation in buildings or industry.</p>
+<p><span class="math display">\[
+F^{ren}_t = F_{avi,ren,t} + F_{nav,ren,t}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{enrn}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> The model’s only renewable final use (renewable fuels of aviation and navigation); no self-generation rows in buildings or industry (as Excel-AI and legacy).</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (totals); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-4">A9.4 Elasticities in use</h3>
+<p><strong>In words.</strong> The income elasticity actually in effect (the base elasticity times the income factor) and the own-price elasticity used, by subsector and fuel and for the electricity demand groups. Reported for graphs.</p>
+<p><span class="math display">\[
+\eta^{inc}_{s,f,t} = \eta^{y}_{s,f}\, adj_t,\qquad \eta^{p}_{s,f} = \eta^{u}_{s,f}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{iel},\ \mathtt{pel}
+\]</span></p>
+<p><strong>Over:</strong> subsectors and fuels; electricity demand groups (power)</p>
+<p><strong>Implementation assumptions:</strong> The income elasticity in effect, the base elasticity times the income factor inc.ela.adj ((1 + GDPI)^ey = (1 + g)^(ey adj)); the own-price elasticity used.</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (fuel use, power); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-5">A9.5 Fiscal multipliers by horizon</h3>
+<p><strong>In words.</strong> The fiscal multipliers that the GDP effect uses (the country’s group, median or range), by instrument and number of years after the impulse. Reported for graphs.</p>
+<p><span class="math display">\[
+m_{i,h} \text{ in the year column } 2022 + h
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{fmult}_{i}
+\]</span></p>
+<p><strong>Over:</strong> instruments <span class="math inline">\(i\)</span>, lags <span class="math inline">\(h\)</span> = 0-19</p>
+<p><strong>Implementation assumptions:</strong> The multipliers the GDP effect uses (the country’s group, median or range).</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (GDP); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-6">A9.6 Carbon price needed for 2C (global average)</h3>
+<p><strong>In words.</strong> A reference band for the global average carbon price consistent with 2 degrees (High-Level Commission on Carbon Prices: 40-80 USD of 2017, rising to 50-100 over ten years), in real terms of the results year, to compare with the scenario’s carbon price.</p>
+<p><span class="math display">\[
+c^{lo}_t = (40 + 10\,\tfrac{t - t_0 - 1}{10})\,f,\quad c^{hi}_t = (80 + 20\,\tfrac{t - t_0 - 1}{10})\,f,\quad f = \frac{D^{US}_{ResultsYear}}{D^{US}_{2017}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{c2b}_{lo},\ \mathtt{c2b}_{hi}
+\]</span></p>
+<p><strong>Over:</strong> years from the first projection year; none in the base year</p>
+<p><strong>Implementation assumptions:</strong> Legacy Mitigation rows 16123-16125 (High-Level Commission on Carbon Prices: 40-80 and 50-100 USD of 2017). Legacy anchors the path on its first projection column, not on 2020 and 2030 (kept; a question for the user).</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (policies); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-7">A9.7 Net-zero emissions pathway</h3>
+<p><strong>In words.</strong> A straight-line path from base-year greenhouse gas emissions (including LULUCF) to zero in the country’s net-zero target year, held at zero afterwards, for countries with a target. A reference line for the emission graphs.</p>
+<p><span class="math display">\[
+NZ_t = GHG^{inc}_{t_0}\,\max\!\left(0,\ 1 - \frac{t - t_0}{T^{nz} - t_0}\right)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{ghg\_nzp}
+\]</span></p>
+<p><strong>Over:</strong> countries with a net-zero target (table net_zero_targets)</p>
+<p><strong>Implementation assumptions:</strong> Legacy Mitigation rows 18401-18402, 18505 (Net Zero Tracker 2021). Legacy falls below zero after the target year: held at zero (bug fix); a target not after the base year: flat at the base-year level.</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (emissions, NDC); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-8" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-8">A9.8 GDP effect by year of the reform</h3>
+<p><strong>In words.</strong> The GDP effect split by the year of the reform that caused it: the impulses of each reform year, across instruments, carried through the multipliers by lag. The parts add up to the total GDP effect (<a href="./E08_revenue_macro_gdp.html#eqi-M8-2">M8.2</a>, <a href="./E08_revenue_macro_gdp.html#eqi-M8-6">M8.6</a>).</p>
+<p><span class="math display">\[
+e^{(n)}_t = \sum_i I_{i,\tau_n}\, m_{i,t - \tau_n},\quad \tau_n = T^{start} + n - 1,\quad \sum_n e^{(n)}_t = \text{gdp.eff}_t
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{gdp\_yrc}_{y_n},\ \mathtt{gdp\_yr}_{y_n,t} = \mathtt{gdp\_yrc}_{y_n,t-1}
+\]</span></p>
+<p><strong>Over:</strong> reform years <span class="math inline">\(n\)</span> = 1-12 (GDPStartYear = year 1), instruments <span class="math inline">\(i\)</span> (excise, spending, green spending)</p>
+<p><strong>Implementation assumptions:</strong> Legacy Mitigation rows 8055-8249 and 16168-16179. Legacy’s block of year 1 looks the lag up in the row above for every instrument but the excise: every instrument reads the lag here (bug fix).</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (GDP); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-9" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-9">A9.9 Output by subsector (legacy’s GVA)</h3>
+<p><strong>In words.</strong> Output of each CPAT subsector in the base year, from the gross output of the matching GTAP sectors of the input-output data scaled to GDP (legacy calls it gross value added). For graphs.</p>
+<p><span class="math display">\[
+GVA_s = \frac{\sum_{g \in s} Output_g}{\sum_g HHD_g}\, Y^{WEO}_{t_0}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{gva}_{s}
+\]</span></p>
+<p><strong>Over:</strong> CPAT subsectors <span class="math inline">\(s\)</span> (GTAP sectors <span class="math inline">\(g\)</span> by distn_gtap_map); base year</p>
+<p><strong>Implementation assumptions:</strong> Legacy Mitigation rows 15636-15705 and 18746-18771 (equal to legacy’s cached Egypt values). Legacy names it gross value added; it is IO_GTAP’s gross output scaled to GDP. Legacy’s column labels are one series off (its ‘HHD_GDP’ holds HHD).</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (totals); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-10" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-10">A9.10 Average emission factors by sector</h3>
+<p><strong>In words.</strong> Average emission factors of PM2.5, NOx and SO2 by sector: emissions over energy use, in tonnes per ktoe, for the Dashboard.</p>
+<p><span class="math display">\[
+\bar{ef}_{s,p} = \frac{AP_{s,p}\cdot 1000}{F_s}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{efa}_{s,p}
+\]</span></p>
+<p><strong>Over:</strong> subsectors, power (over its fuel input pet) and sector groups; PM2.5, NOx, SO2</p>
+<p><strong>Implementation assumptions:</strong> Emissions (kt) over energy use (ktoe), t per ktoe: the Dashboard’s A-A2 to A-A4.</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (emissions, section 15); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+</section>
+<section id="eqi-A9-11" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-A9-11">A9.11 Air pollution Dashboard rows (deaths by source, by area, fossil share, cessation lag)</h3>
+<p><strong>In words.</strong> Dashboard results of the air pollution module: the averted deaths (ozone and PM2.5) attributed to all seven sources and to urban and rural areas, the fossil share of deaths, and averted deaths spread over time with a cessation lag.</p>
+<p><span class="math display">\[
+\Delta D_{src} = \Delta D^{O3}_{src} + \Delta D^{PM}_{src},\quad \Delta D^{x}_{src} = -A^{x}\,sh^{x}_{src},\quad D^{lag}_t = \sum_{i=0}^{19} w_i\,A_{t-i}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.dchg},\ \mathtt{air.avd},\ \mathtt{air.ffsh},\ \mathtt{air.dths.fos},\ \mathtt{air.avd.lag}
+\]</span></p>
+<p><strong>Over:</strong> the seven module sources (coal, gas, other power, road, buildings, other, food); urban and rural</p>
+<p><strong>Implementation assumptions:</strong> Legacy 468 Air pollution rows 3141-3142, 3223, 3231-3232, 3276-3277, 3347-3445: the attribution of the averted deaths to all seven sources (Excel-AI and Coded had the three power plants); household deaths unapportioned; fossil shares of the baseline (modelled / total O3 and PM2.5: legacy’s background constant = total minus the sources, coal / (coal + biomass) in households); EPA (2013) cessation lag w = 0.3, 0.125 x 4, 0.2/15 x 15. Codes also for the rows that had none: GDP loss (3567-3585), health spending by payer (3595-3598), lost wages (3538-3539).</p>
+<p><strong>Excel-AI:</strong> Coded CPAT (air pollution module); Excel-AI next</p>
+<p><strong>CPAT Python:</strong> the code cites no function for this id</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./E07_emissions_cobenefits.html" class="pagination-link" aria-label="E7 Emissions, NDCs and co-benefits">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">E7 Emissions, NDCs and co-benefits</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./E09_distribution.html" class="pagination-link" aria-label="E9 Distribution">
+        <span class="nav-page-text">E9 Distribution</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

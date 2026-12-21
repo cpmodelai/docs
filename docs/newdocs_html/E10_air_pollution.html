@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>E10 Air pollution – CPAT Documentation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./E11_transport_cobenefits.html" rel="next">
+<link href="./E09_distribution.html" rel="prev">
+<link href="./met/00/media/image1.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E10_air_pollution.html">E10 Air pollution</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT Documentation</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT Documentation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I: Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview of CPAT and CPAT-AI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inputs, scenarios and policies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Prices, taxes and subsidies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Energy demand, regulations and feebates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Power sector, ETS, CBAM and green investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Road transport: the engineer model</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Emissions, NDCs and co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Revenue, macro and GDP effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_air_pollution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Air pollution</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Transport co-benefits</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12_validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Validation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13_excel_ai.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Excel-AI integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14_python.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">CPAT Python integration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II: Summary equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./S_summary_equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Summary equations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III: Equations and implementation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E01_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E1 Overview of CPAT and CPAT-AI</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E02_inputs_policies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E2 Inputs, scenarios and policies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E3 Prices, taxes and subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E04_energy_demand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E4 Energy demand, regulations and feebates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E05_power_ets_cbam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E5 Power sector, ETS, CBAM and green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E06_road_engineer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E6 Road transport: the engineer model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E07_emissions_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E7 Emissions, NDCs and co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E08_revenue_macro_gdp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E8 Revenue, macro and GDP effects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E09_distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E9 Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E10_air_pollution.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">E10 Air pollution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E11_transport_cobenefits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">E11 Transport co-benefits</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X1_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Data sources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./X2_corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Corrections and version history</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title"><strong><em>Chapter Contents</em></strong></h2>
+   
+  <ul>
+  <li><a href="#sec-E10-assumptions" id="toc-sec-E10-assumptions" class="nav-link active" data-scroll-target="#sec-E10-assumptions">Implementation assumptions</a></li>
+  <li><a href="#sec-E10-p1" id="toc-sec-E10-p1" class="nav-link" data-scroll-target="#sec-E10-p1">P1 Air pollution</a>
+  <ul class="collapse">
+  <li><a href="#eqi-P1-1" id="toc-eqi-P1-1" class="nav-link" data-scroll-target="#eqi-P1-1">P1.1 Household exposure projected</a></li>
+  <li><a href="#eqi-P1-2" id="toc-eqi-P1-2" class="nav-link" data-scroll-target="#eqi-P1-2">P1.2 Incidence by age group</a></li>
+  <li><a href="#eqi-P1-3" id="toc-eqi-P1-3" class="nav-link" data-scroll-target="#eqi-P1-3">P1.3 Modelled concentration</a></li>
+  <li><a href="#eqi-P1-4" id="toc-eqi-P1-4" class="nav-link" data-scroll-target="#eqi-P1-4">P1.4 Household solid fuels and the share exposed</a></li>
+  <li><a href="#eqi-P1-5" id="toc-eqi-P1-5" class="nav-link" data-scroll-target="#eqi-P1-5">P1.5 Total concentrations</a></li>
+  <li><a href="#eqi-P1-6" id="toc-eqi-P1-6" class="nav-link" data-scroll-target="#eqi-P1-6">P1.6 Relative risk on the exposure grid</a></li>
+  <li><a href="#eqi-P1-7" id="toc-eqi-P1-7" class="nav-link" data-scroll-target="#eqi-P1-7">P1.7 Ozone and depression risks</a></li>
+  <li><a href="#eqi-P1-8" id="toc-eqi-P1-8" class="nav-link" data-scroll-target="#eqi-P1-8">P1.8 Incidence at the minimum risk</a></li>
+  <li><a href="#eqi-P1-9" id="toc-eqi-P1-9" class="nav-link" data-scroll-target="#eqi-P1-9">P1.9 Attributable burden</a></li>
+  <li><a href="#eqi-P1-10" id="toc-eqi-P1-10" class="nav-link" data-scroll-target="#eqi-P1-10">P1.10 Value of a statistical life</a></li>
+  <li><a href="#eqi-P1-11" id="toc-eqi-P1-11" class="nav-link" data-scroll-target="#eqi-P1-11">P1.11 Cessation lag time factor</a></li>
+  <li><a href="#eqi-P1-12" id="toc-eqi-P1-12" class="nav-link" data-scroll-target="#eqi-P1-12">P1.12 Present value of forgone output</a></li>
+  <li><a href="#eqi-P1-13" id="toc-eqi-P1-13" class="nav-link" data-scroll-target="#eqi-P1-13">P1.13 Health spending per DALY</a></li>
+  <li><a href="#eqi-P1-14" id="toc-eqi-P1-14" class="nav-link" data-scroll-target="#eqi-P1-14">P1.14 Working days lost</a></li>
+  <li><a href="#eqi-P1-15" id="toc-eqi-P1-15" class="nav-link" data-scroll-target="#eqi-P1-15">P1.15 Value of morbidity and the morbidity/mortality ratio</a></li>
+  <li><a href="#eqi-P1-16" id="toc-eqi-P1-16" class="nav-link" data-scroll-target="#eqi-P1-16">P1.16 Value of averted deaths (wel.air)</a></li>
+  <li><a href="#eqi-P1-17" id="toc-eqi-P1-17" class="nav-link" data-scroll-target="#eqi-P1-17">P1.17 Burden per ug/m3</a></li>
+  <li><a href="#eqi-P1-18" id="toc-eqi-P1-18" class="nav-link" data-scroll-target="#eqi-P1-18">P1.18 Unit damage of a fuel</a></li>
+  <li><a href="#eqi-P1-19" id="toc-eqi-P1-19" class="nav-link" data-scroll-target="#eqi-P1-19">P1.19 Country values of the module (population, GDP per capita, VSL grouping)</a></li>
+  <li><a href="#eqi-P1-20" id="toc-eqi-P1-20" class="nav-link" data-scroll-target="#eqi-P1-20">P1.20 Emission factor path of the module</a></li>
+  <li><a href="#eqi-P1-21" id="toc-eqi-P1-21" class="nav-link" data-scroll-target="#eqi-P1-21">P1.21 VSL income elasticity</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./E01_overview.html">Part III: Equations and implementation</a></li><li class="breadcrumb-item"><a href="./E10_air_pollution.html">E10 Air pollution</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-E10" class="quarto-section-identifier">E10 Air pollution</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>The equations of <a href="./10_air_pollution.html">chapter 10</a>, each in words, with its implementation assumptions, where Excel-AI computes it and the CPAT Python function that implements it (21 equations). The summary: <a href="./S_summary_equations.html#sec-S10">section S10</a>.</em></p>
+<section id="sec-E10-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E10-assumptions">Implementation assumptions</h2>
+<p><em>The assumptions the implementation makes in this part of the model, beyond the equations below (the implementation notes of <a href="./10_air_pollution.html#sec-notes-10">chapter 10</a> explain them).</em></p>
+<ul>
+<li>The years are 2022-2041 with base year 2022; the settings are global, the same for every scenario group; money is in constant US dollars of the results year (<a href="./E10_air_pollution.html#eqi-P1-1">P1.1</a>-P1.21).</li>
+<li>Emissions are Mitigation’s by pollutant and source (<code>aps</code>, kt, converted to tonnes); concentrations are linear in emissions, with the coefficients of the selected method (I168); TM5-FASST has one coefficient for every source (<a href="./E10_air_pollution.html#eqi-P1-3">P1.3</a>).</li>
+<li>The default PM2.5 method is <code>Avg. iF and LS FASST*</code>, legacy’s default column (since 2.2.1; legacy 468’s Dashboard has <code>Machine learning no pixel</code>); the default ozone method is TM5-FASST (<a href="./E10_air_pollution.html#eqi-P1-3">P1.3</a>).</li>
+<li>The part of the observed base-year concentration the modelled sources do not explain is a constant residual (<a href="./E10_air_pollution.html#eqi-P1-5">P1.5</a>).</li>
+<li>The household PM2.5 level and the share of households exposed follow quadratic paths of the data, capped at the base year; the rural share keeps its base-year value while it differs from the urban share (<a href="./E10_air_pollution.html#eqi-P1-1">P1.1</a>).</li>
+<li>Household pollution moves with residential biomass and coal use relative to scenario 1, with leakage 0.5 always applied; the share exposed is capped at the larger of the maximum share and the base year’s (L246) (<a href="./E10_air_pollution.html#eqi-P1-4">P1.4</a>).</li>
+<li>The population keeps the GBD base-year age structure, and incidence rates stay at their base-year values (I171); the adult diseases use the incidence of the population over 25 (L258) (<a href="./E10_air_pollution.html#eqi-P1-2">P1.2</a>).</li>
+<li>Relative risks are interpolated linearly on the GBD 2021 exposure grid; beyond the grid, on its largest two points; the rural risks use the rural points (L255) (I172) (<a href="./E10_air_pollution.html#eqi-P1-6">P1.6</a>).</li>
+<li>Ozone (COPD) and depression risks are log-linear in the concentration above a threshold, computed in every year (L253) (<a href="./E10_air_pollution.html#eqi-P1-7">P1.7</a>).</li>
+<li>The incidence at the minimum risk comes from scenario 1’s relative risks in the base year, urban and rural averaged by the urban share (<a href="./E10_air_pollution.html#eqi-P1-8">P1.8</a>).</li>
+<li>The attributable burden is population times (RR − 1) times that incidence; for households exposed to both, the ambient share of the exposure is attributed to ambient pollution; GBD 2021 is the default health-burden source (<a href="./E10_air_pollution.html#eqi-P1-9">P1.9</a>).</li>
+<li>The VSL is transferred from the country’s group (default: in US dollars, so it follows the exchange rate, I169); other methods: GNI × 100 or 160, a manual value (deflated, L260) or the OECD transfer (L259, I167 open) (<a href="./E10_air_pollution.html#eqi-P1-10">P1.10</a>).</li>
+<li>The VSL income elasticity is 0.8 (high income), 1.0 (upper middle), 1.2 (lower middle) or 1.5 (low income) by default in the unified workbook and CPAT Python (MIm6); the standalone module uses 1, legacy’s proportional transfer (<a href="./E10_air_pollution.html#eqi-P1-21">P1.21</a>).</li>
+<li>Averted deaths are spread over years by the cessation lag and discounted, by default at 3% (Robinson 2019); without the lag the time factor is 1 (<a href="./E10_air_pollution.html#eqi-P1-11">P1.11</a>).</li>
+<li>wel.air is the averted deaths (PM2.5 and ozone, adjusted for the joint COPD risk) times the VSL and the time factor, plus the value of averted years lived with disability; averted means scenario 1 minus the group (I174) (<a href="./E10_air_pollution.html#eqi-P1-16">P1.16</a>).</li>
+<li>Morbidity is valued through days of disability at the daily earnings, deflated to the results year (L243), with wage factors by disease (I175) (<a href="./E10_air_pollution.html#eqi-P1-14">P1.14</a>, <a href="./E10_air_pollution.html#eqi-P1-15">P1.15</a>).</li>
+<li>Working days lost, forgone output and health spending are reported but not part of wel.air (I174) (<a href="./E10_air_pollution.html#eqi-P1-12">P1.12</a>-P1.14).</li>
+<li>Unit damages per fuel are average damages from scenario 1’s burden per µg/m³, the same for every scenario; POM = 1.3 × OC of the same year (L254) and other PM2.5 = max(PM2.5 − BC − POM, 0) (<a href="./E10_air_pollution.html#eqi-P1-17">P1.17</a>, <a href="./E10_air_pollution.html#eqi-P1-18">P1.18</a>).</li>
+<li>The country’s population, GDP per capita and VSL grouping (else its income group) are its own data (<a href="./E10_air_pollution.html#eqi-P1-19">P1.19</a>); the emission factors are Mitigation’s local-pollutant factors of the country, else its region, else the world (<a href="./E10_air_pollution.html#eqi-P1-20">P1.20</a>).</li>
+</ul>
+</section>
+<section id="sec-E10-p1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-E10-p1">P1 Air pollution</h2>
+<p><em>Air pollution module.</em></p>
+<section id="eqi-P1-1" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-1">P1.1 Household exposure projected</h3>
+<p><strong>In words.</strong> Projects household air pollution (the level of household PM2.5 exposure and the share of households exposed) from the base year along a quadratic trend from data, kept between zero and the base-year value. These set the household part of the health risk (<a href="./E10_air_pollution.html#eqi-P1-4">P1.4</a>, <a href="./E10_air_pollution.html#eqi-P1-5">P1.5</a>).</p>
+<p><span class="math display">\[
+x_0 = d, \qquad x_t = \min(\max(a y_t^2 + b y_t + c, 0),\ d)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.pm2.hap},\ \mathtt{pm2.hap.prop}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> The level of household PM2.5 and the share of households exposed (urban); rural: the base year while it differed from the urban share, else the urban share. Coefficients a, b, c: ExposureCoefs.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 373-387</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.air_pollution.equations.hap_path</code>, <code>cpat_model.air_pollution.equations.rural_share_path</code></p>
+</section>
+<section id="eqi-P1-2" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-2">P1.2 Incidence by age group</h3>
+<p><strong>In words.</strong> The baseline incidence of deaths, years of life lost and years lived with disability for all ages and for adults 25 and over, as population-weighted averages of the rates by age group. Adult diseases use the 25+ incidence.</p>
+<p><span class="math display">\[
+\lambda^0_{all} = \frac{\sum_a \lambda^0_a\, w_a}{\sum_a w_a}, \qquad \lambda^0_{25+} = \frac{\lambda^0_{25-64} w_{25-64} + \lambda^0_{65+} w_{65+}}{w_{25-64} + w_{65+}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.ir\_dth},\ \mathtt{air.ir\_YLL},\ \mathtt{air.ir\_YLD}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Weights w: the GBD population shares of the base year (row 435). Fix L258: the adult diseases use the 25+ incidence.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 546-573 (columns I, J, S)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.equations.all_ages</code></p>
+</section>
+<section id="eqi-P1-3" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-3">P1.3 Modelled concentration</h3>
+<p><strong>In words.</strong> The PM2.5 and ozone concentration from each source sector: emissions of each pollutant from the mitigation module times the concentration coefficient of the selected method, summed over pollutants and sources.</p>
+<p><span class="math display">\[
+C_{s,p} = E_{s,p}\,\kappa_{s,p}, \qquad C_s = \sum_p C_{s,p}, \qquad C = \sum_s C_s
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.conc.pm2}_s,\ \mathtt{air.con.pm2.all},\ \mathtt{air.conc.o3.fas}_s
+\]</span></p>
+<p><strong>Over:</strong> Module sectors <span class="math inline">\(s\)</span> (cpp, gpp, opp, rod, gro, oth, foo), pollutants <span class="math inline">\(p\)</span>; PM2.5 and ozone</p>
+<p><strong>Implementation assumptions:</strong> Emissions in tonnes (Mitigation aps x tPerKt); kappa: ConcMat of the selected method (TM5-FASST: one coefficient for every sector).</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 896-1050</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.air_pollution.equations.concentration</code>, <code>cpat_model.air_pollution.module.concentrations</code></p>
+</section>
+<section id="eqi-P1-4" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-4">P1.4 Household solid fuels and the share exposed</h3>
+<p><strong>In words.</strong> Household solid fuel use: the change in residential biomass and coal use against the baseline changes the share of households exposed to household air pollution (scaled by leakage and capped) and the household exposure level.</p>
+<p><span class="math display">\[
+\Delta = \frac{F^{bio}+F^{coa}}{F^{bio,B}+F^{coa,B}} - 1, \qquad p^H_t = \min(p^{H}_t (1 + \Delta\,\ell),\ \max(\bar p, p^H_0)), \qquad HAP_t = HAP^0_t\,\Delta
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.ph.oap.urb},\ \mathtt{air.ph.oap.rur}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> F: residential biomass and coal (apen), B: scenario 1; leakage l; fix L246: the cap is the larger of the maximum share and the base year’s.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 1055-1082</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.module.household</code></p>
+</section>
+<section id="eqi-P1-5" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-5">P1.5 Total concentrations</h3>
+<p><strong>In words.</strong> Total concentrations: ambient PM2.5 is the modelled concentration plus a constant residual, the part of the base-year GBD concentration that the modelled sources do not explain; ozone likewise; household exposure adds household air pollution to ambient PM2.5.</p>
+<p><span class="math display">\[
+PM_{urb} = C + Co_{urb}, \quad Co_{urb} = \max(PM^{GBD}_{urb,0} - C_0, 0), \qquad O3 = C^{O3} + Co^{O3}, \qquad PM^{HOP} = PM + HAP
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.con.pm2.oap.urb},\ \mathtt{air.con.o3.oap.all},\ \mathtt{air.con.pm2.hop.urb}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> The residual Co: the GBD concentration of the base year not explained by the modelled sources, constant.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 1085-1118</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.module.totals</code></p>
+</section>
+<section id="eqi-P1-6" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-6">P1.6 Relative risk on the exposure grid</h3>
+<p><strong>In words.</strong> The relative risk of each disease at a given exposure, interpolated linearly between the points of the GBD 2021 exposure-response grid around it (beyond the grid, from the two largest points), for ambient exposure and for ambient plus household exposure.</p>
+<p><span class="math display">\[
+RR(x) = RR_h - \frac{RR_h - RR_l}{x_h - x_l}(x_h - x)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.rr.pm2.oap}_{d,a},\ \mathtt{air.rr.pm2.hop}_{d,a}
+\]</span></p>
+<p><strong>Over:</strong> Diseases <span class="math inline">\(d\)</span> (lri, lun, cop, dme, str, ihd, dne), areas <span class="math inline">\(a\)</span>; x_h, x_l: the GBD 2021 grid points around x</p>
+<p><strong>Implementation assumptions:</strong> Beyond the grid (OAP + HAP): the largest two points. Fix L255: the rural IHD risk uses the rural points.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 1122-1276</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.equations.interpolate</code></p>
+</section>
+<section id="eqi-P1-7" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-7">P1.7 Ozone and depression risks</h3>
+<p><strong>In words.</strong> Relative risks with exponential exposure-response functions: COPD from ozone above its minimum-risk level, and depression from PM2.5 above its counterfactual level (never below 1).</p>
+<p><span class="math display">\[
+RR_{O3} = e^{\beta_{O3}\max(O3 - TMREL, 0)}, \qquad RR_{dep} = \max(1, e^{\beta_{dep}(PM - cf)})
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.rr.o3.oap.cop},\ \mathtt{air.rr.pm2.oap.dep}
+\]</span></p>
+<p><strong>Excel-AI:</strong> AirPollution rows 1281-1287 (fix L253)</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.air_pollution.equations.rr_depression</code>, <code>cpat_model.air_pollution.equations.rr_ozone</code></p>
+</section>
+<section id="eqi-P1-8" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-8">P1.8 Incidence at the minimum risk</h3>
+<p><strong>In words.</strong> The disease incidence that would be observed without pollution: the baseline incidence divided by the relative risk averaged over those exposed and not exposed to household pollution (baseline risks of the base year). The burden of pollution is measured against it.</p>
+<p><span class="math display">\[
+\lambda_{TMREL} = \frac{\lambda^0}{p^H RR_{HOP} + (1 - p^H) RR_{OAP}}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.inc}_{d,a}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> The relative risks of scenario 1 in the base year; urban and rural averaged by the urban share. Ozone: lambda^0 / RR_O3; depression: lambda^0 / RR_dep.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 672-701 (columns M:Z)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.module.lambda_tmrel</code></p>
+</section>
+<section id="eqi-P1-9" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-9">P1.9 Attributable burden</h3>
+<p><strong>In words.</strong> The deaths, years of life lost and years lived with disability attributable to pollution: population times the excess relative risk times the incidence at minimum risk, split between ambient and household pollution for those exposed to both.</p>
+<p><span class="math display">\[
+B = N\,(RR - 1)\,\lambda_{TMREL}\cdot 10^{-5}\cdot \sigma
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.dths.pm2.oap},\ \mathtt{air.yll.pm2.oap},\ \mathtt{air.yld.pm2.oap},\ \mathtt{air.dths.pm2.hap}
+\]</span></p>
+<p><strong>Over:</strong> Metrics (deaths, YLL, YLD), diseases, areas; populations not exposed and exposed to HAP</p>
+<p><strong>Implementation assumptions:</strong> sigma: 1 (not exposed to HAP), the share of OAP or of HAP in the exposure (exposed). Manual-inputs branch where the method is not GBD 2021 (fixes L256, L257, L261, L262).</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 1316-1809</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.air_pollution.equations.burden</code>, <code>cpat_model.air_pollution.module.burden_block</code></p>
+</section>
+<section id="eqi-P1-10" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-10">P1.10 Value of a statistical life</h3>
+<p><strong>In words.</strong> The value of a statistical life of the country and year: the value of its income group transferred by relative GDP per capita, grown with income and adjusted for inflation and purchasing power; other methods can be chosen. It values the deaths averted.</p>
+<p><span class="math display">\[
+VSL_t = VSL_g\,\frac{y_0}{y_g}\cdot\frac{y_t}{y_0}\cdot defl_t\ /\ PPP_t
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{vsl}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Transfer from the income group (USD: over the PPP ratio); other methods: GNI x 100 or 160, manual (fix L260), transfer from the OECD (fix L259). y: GDP per capita PPP.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 734-741</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.air_pollution.equations.vsl_transfer</code>, <code>cpat_model.air_pollution.module.vsl_and_lag</code></p>
+</section>
+<section id="eqi-P1-11" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-11">P1.11 Cessation lag time factor</h3>
+<p><strong>In words.</strong> The time factor of the cessation lag: deaths are averted over several years after exposure falls, so each year’s share is discounted; 1 without a lag. It scales the value of averted deaths.</p>
+<p><span class="math display">\[
+tf = \sum_t \pi_t\,(1 + r)^{-t}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{time\_factor}^\dagger
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> pi: the share of averted deaths in year t after the change; r: the selected discount rate; 1 without cessation lag.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 743-757</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.module.vsl_and_lag</code></p>
+</section>
+<section id="eqi-P1-12" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-12">P1.12 Present value of forgone output</h3>
+<p><strong>In words.</strong> The present value of the output lost when a person of working age dies early: output per working-age person over the remaining working years, weighted by survival, grown with income and discounted. A market-output measure of the cost of mortality.</p>
+<p><span class="math display">\[
+PV_m = W\sum_j S_{m,j}\sum_{k=lo_j}^{hi_j} a^k, \qquad a = \frac{1+g}{1+r}, \qquad W = \alpha Y / N_{15-64}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{pv\_15to24}^\dagger,\ \mathtt{pv\_25to64}^\dagger
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> S: survival from the age group m on; weighted by the probability of death of each age group.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 759-832</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.air_pollution.equations.geometric_sum</code>, <code>cpat_model.air_pollution.module.labour_and_health</code></p>
+</section>
+<section id="eqi-P1-13" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-13">P1.13 Health spending per DALY</h3>
+<p><strong>In words.</strong> Health spending per disability-adjusted life year: total health expenditure times the share of the disease burden, divided by the years of life lost plus the years lived with disability.</p>
+<p><span class="math display">\[
+c^{DALY} = \frac{THE \cdot \sum_d bod_d}{YLL + YLD}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.the}
+\]</span></p>
+<p><strong>Excel-AI:</strong> AirPollution rows 859-876</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.module.labour_and_health</code></p>
+</section>
+<section id="eqi-P1-14" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-14">P1.14 Working days lost</h3>
+<p><strong>In words.</strong> Working days lost to ambient PM2.5 in each area: the share of days lost attributable to the concentration above the minimum-risk level times the days of work lost by the working-age population; valued at daily earnings.</p>
+<p><span class="math display">\[
+WDL = (1 - e^{-\beta (PM - TMREL)})\,D\,s_a
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.wdl.pm2.oap}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> D: days of work lost of the population 15-64; s: the area’s population share; valued at the daily earnings (fix L243).</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 1817-1826</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.equations.working_days_lost</code></p>
+</section>
+<section id="eqi-P1-15" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-15">P1.15 Value of morbidity and the morbidity/mortality ratio</h3>
+<p><strong>In words.</strong> The value of morbidity: years lived with disability turned into days of illness and valued at a share of the wage; its ratio to the value of deaths is the morbidity mark-up of the unit damages (<a href="./E10_air_pollution.html#eqi-P1-18">P1.18</a>).</p>
+<p><span class="math display">\[
+V^{YLD} = \frac{YLD \cdot 365}{\phi}\,w\,\omega, \qquad m = \frac{V^{YLD}/Y}{D\,VSL\,tf / Y}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.val.yld.pm2.hap}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> phi, omega: the YLD and wage factors of the diseases (shares of YLD by disease); m feeds the unit damages.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 1829-1866</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.module.valuation</code></p>
+</section>
+<section id="eqi-P1-16" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-16">P1.16 Value of averted deaths (wel.air)</h3>
+<p><strong>In words.</strong> The welfare gain from cleaner air: deaths averted against scenario 1 (ozone and PM2.5, adjusted for the joint risk of COPD) valued at the value of a statistical life with the cessation lag, plus the change in the value of morbidity. Mitigation reads it back, with its value per unit of PM2.5 reduction.</p>
+<p><span class="math display">\[
+wel.air = (A^{O3} + A^{PM})\,VSL\,tf\cdot 10^{-9} + \Delta V^{YLD}\cdot 10^{-3}, \qquad A = D^B (1 - \mu^B) - D (1 - \mu)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{wel.air.usd},\ \mathtt{avd}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> D: deaths of scenario 1 (B) and of the group; mu: the multi-risk COPD adjustment. Mitigation reads wel.air, air.vpm = wel.air / the reduction of PM2.5, vsl and the averted deaths.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 3353-3523</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.equations.value_of_deaths</code></p>
+</section>
+<section id="eqi-P1-17" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-17">P1.17 Burden per ug/m3</h3>
+<p><strong>In words.</strong> The deaths from ambient PM2.5 per unit of concentration in scenario 1 (zero when the concentration is at or below the minimum-risk level). It turns the concentration a fuel causes into deaths in the unit damage (<a href="./E10_air_pollution.html#eqi-P1-18">P1.18</a>).</p>
+<p><span class="math display">\[
+b = \frac{B}{PM} \ \ (PM &gt; TMREL), \qquad 0 \text{ otherwise}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.dths.pm2.oap.all.all}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> Scenario 1’s burden over the full concentration (issue I-b).</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 3602-3624</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.module.against_scenario1</code></p>
+</section>
+<section id="eqi-P1-18" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-18">P1.18 Unit damage of a fuel</h3>
+<p><strong>In words.</strong> The air pollution damage per unit of each fuel in each sector: emission factors times concentration coefficients give the concentration per unit, valued with the deaths per unit of concentration, the value of a statistical life, the cessation lag and the morbidity mark-up. In USD per ktoe, GJ and litre: the Pigouvian air charge.</p>
+<p><span class="math display">\[
+c_{s,f} = \Big(\sum_p ef_{s,f,p}\,\kappa_{s,p}\Big)\,b\,VSL\,tf\,(1 + m)
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{airpol.cost}_{s,f}
+\]</span></p>
+<p><strong>Over:</strong> Sectors and fuels of the Pigouvian air charge</p>
+<p><strong>Implementation assumptions:</strong> USD per ktoe, per GJ (/ 41,868) and per litre (x calorific value x density); scenario 1 in every group (issue L224); POM = 1.3 OC, OPM = max(PM2.5 - BC - POM, 0).</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 3929-4690 (fixes L189, L191, L254)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.equations.unit_cost</code></p>
+</section>
+<section id="eqi-P1-19" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-19">P1.19 Country values of the module (population, GDP per capita, VSL grouping)</h3>
+<p><strong>In words.</strong> The country values of the module: population (UN WPP), GDP per capita in USD and in purchasing power parity (WEO, grown with mitigation’s real GDP growth after its data), and the country’s VSL grouping (its income group where it has none). They feed the value of a statistical life (<a href="./E10_air_pollution.html#eqi-P1-10">P1.10</a>).</p>
+<p><span class="math display">\[
+N_t = 1000\,N^{WPP}_t, \qquad y^{USD}_t = \frac{10^9\,Y^{USD}_t}{N_t}, \qquad y^{PPP}_t = \begin{cases} y^{PPP,WEO}_t &amp; t \le T^{WEO} \\ y^{PPP}_{t-1}\,(1 + g_t) &amp; t &gt; T^{WEO} \end{cases}, \qquad g^{VSL} = \text{VSL grouping (else income group)}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{unpop}_t,\ \mathtt{r712}_t = \mathtt{ngdpd}_t\cdot 10^9 / \mathtt{unpop}_t,\ \mathtt{ppppc}_t = \mathtt{ppppc}_{t-1}\,(1 + \mathtt{gdp\_growth}_t),\ \mathtt{group}
+\]</span></p>
+<p><strong>Implementation assumptions:</strong> 2.0.1 (issues I185-I187, user 2026-11-17): the values legacy 468 typed for Egypt, the country’s own, each from the legacy row’s source. Population: UN WPP (thousand), the years legacy types; GDP per capita in USD: WEO NGDPD (USD bn) over that population; GDP per capita PPP: WEO PPPPC to its last data year, then grown with Mitigation’s real GDP growth (legacy Mitigation row 426); the VSL grouping of the country (sheet Countries), its income group where it has none, else the constant B52. They feed the VSL (<a href="./E10_air_pollution.html#eqi-P1-10">P1.10</a>). 2.2.5 (I185): the US GDP deflator of the discount index (rows 707-708) is Mitigation’s macro series (WEO NGDP_D, extended linearly) over the WEO value of 2015.</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 417, 712, 713, B52; FromMitigation ppppc.a, usa.ngdp_d.a; ApConst K707</p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.air_pollution.data.country_typed</code>, <code>cpat_model.air_pollution.module.add_typed</code></p>
+</section>
+<section id="eqi-P1-20" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-20">P1.20 Emission factor path of the module</h3>
+<p><strong>In words.</strong> The emission factors of local pollutants by sector and fuel: they move from base-year towards final-year values with a weight that rises linearly over time, scaled by the chosen share, as in the mitigation module (<a href="./E07_emissions_cobenefits.html#eqi-A7-6">A7.6</a>).</p>
+<p><span class="math display">\[
+EF_{s,f,p,t} = EF^{in}_{s,f,p} + (EF^{fin}_{s,f,p} - EF^{in}_{s,f,p})\,w_t, \qquad w_t = \omega\,\frac{t - t_0}{T^{EF} - t_0}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{air.ef}_{s,f,p,t},\quad w_t = \mathtt{EFFinShare}\cdot\frac{t - \mathtt{BaseYr}}{\mathtt{EFEndYear} - \mathtt{BaseYr}}
+\]</span></p>
+<p><strong>Over:</strong> sectors <span class="math inline">\(s\)</span>, fuels <span class="math inline">\(f\)</span>, local pollutants <span class="math inline">\(p\)</span>, years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> 2.0.1: FromMitigation air.ef, Mitigation’s local-pollutant factor of the country (else its region, else the world; t/ktoe; <a href="./E07_emissions_cobenefits.html#eqi-A7-1">A7.1</a>), base-year <span class="math inline">\(EF^{in}\)</span> and final <span class="math inline">\(EF^{fin}\)</span>, weighted as Mitigation (<a href="./E07_emissions_cobenefits.html#eqi-A7-6">A7.6</a>). <span class="math inline">\(\omega\)</span> from EFSel of the baseline: constant 0, Variable 1, otherwise 0.5; <span class="math inline">\(w_t\)</span> is not capped after EFEndYear.</p>
+<p><strong>Excel-AI:</strong> AirPollution FromMitigation <code>air.ef.&lt;sector&gt;.&lt;fuel&gt;.&lt;pollutant&gt;</code></p>
+<p><strong>CPAT Python (functions):</strong> <code>cpat_model.air_pollution.data.country_typed</code>, <code>cpat_model.air_pollution.module.add_typed</code></p>
+</section>
+<section id="eqi-P1-21" class="level3">
+<h3 class="anchored" data-anchor-id="eqi-P1-21">P1.21 VSL income elasticity</h3>
+<p><strong>In words.</strong> The income elasticity used to transfer the value of a statistical life between income levels: a manual value (default 1, legacy’s proportional transfer) or a value by income group. It sets how the VSL scales with income relative to the reference.</p>
+<p><span class="math display">\[
+VSL_t = VSL_g\,(y_t / y_g)^{\epsilon}\,defl_t, \qquad \epsilon = \begin{cases} \epsilon^{man} &amp; \text{Manual} \\ \epsilon(\text{income group}) &amp; \text{Income group} \end{cases}
+\]</span></p>
+<p><em>With the CPAT codes:</em></p>
+<p><span class="math display">\[
+\mathtt{VSLElasticity} = \mathtt{IF}(\mathtt{VSLElasticitySource} = \text{Manual}, \mathtt{VSLElasticityManual}, \epsilon_{g})
+\]</span></p>
+<p><strong>Over:</strong> countries; years <span class="math inline">\(t\)</span></p>
+<p><strong>Implementation assumptions:</strong> Excel-AI 2.0.2 (000AB.6). <span class="math inline">\(\epsilon = 1\)</span> is legacy 468’s proportional transfer (the default: Manual, 1). Proposed income-group values, to confirm with the user: 0.8 high income (OECD 2012), 1.0 upper middle, 1.2 lower middle (World Bank and IHME 2016), 1.5 low income (Robinson, Hammitt and O’Keeffe 2019). Also on the manual and OECD transfers (rows 738, 739).</p>
+<p><strong>Excel-AI:</strong> AirPollution rows 736, 738, 739 (name VSLElasticity; unified: from the settings list and the country’s income group)</p>
+<p><strong>CPAT Python (function):</strong> <code>cpat_model.air_pollution.equations.vsl_elasticity</code></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./E09_distribution.html" class="pagination-link" aria-label="E9 Distribution">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">E9 Distribution</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./E11_transport_cobenefits.html" class="pagination-link" aria-label="E11 Transport co-benefits">
+        <span class="nav-page-text">E11 Transport co-benefits</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>CPAT: WB-IMF Climate Policy Assessment Tool. CPAT-AI documentation in one structure (newdocs), generated by make_newdocs.py</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
