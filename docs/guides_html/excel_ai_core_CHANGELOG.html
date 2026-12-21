@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>CPAT-AI (Excel-AI) changelog – CPAT-AI: guides and records</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c2b13731c17a94a9f2a0611b5709ac85.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./excel_ai_core_CHANGELOG.html">Release notes</a></li><li class="breadcrumb-item"><a href="./excel_ai_core_CHANGELOG.html">CPAT-AI (Excel-AI) changelog</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT-AI: guides and records</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Guides and records</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Guides</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_QuickStart.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quick Start for people</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_SetupGuide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Setup guide</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_1_Latest_Cpat_README.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Using the release files (1. Latest Cpat)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_CPAT_Excel365_checks_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Checks in Excel 365 (2.2.5)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_Documentation_Styling_Guide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Documentation styling guide</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Release notes</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_CHANGELOG.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">CPAT-AI (Excel-AI) changelog</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_CHANGELOG.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coded CPAT changelog</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_equations_Equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Equations (Excel-AI)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_equations_Equations_codes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Equations with their codes (Coded CPAT)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_mitigation_docs_CPAT_AI_Mitigation_Methods.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mitigation methods (Excel-AI)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_project_Spec.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coded CPAT specification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Legacy CPAT: bugs and differences</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Bugs_v2_2_6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Legacy CPAT bugs (2.2.6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Differences_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Legacy CPAT differences (2.2.5)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_CPAT_AI_vs_Legacy_Summary_v2_2_0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT-AI against legacy: summary (2.2.0)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_reviews_CPAT_AI_Bugs_and_Issues_status_2026_11_24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bugs and issues: status (2026-11-24)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Cell plans (2.2.5)</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_Overview_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Overview</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_0_MajorIssues_WholeModel_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">0 Major issues, whole model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_1_Mitigation_DemandFeebatesInputs_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 Mitigation: demand, feebates, inputs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_2_Mitigation_PricesTaxesSubsidies_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 Mitigation: prices, taxes, subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_3_Mitigation_EmissionsCoBenefits_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 Mitigation: emissions, co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_4_Mitigation_RevenueMacroDistributional_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 Mitigation: revenue, macro, distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_5_Mitigation_PowerETS_CBAM_GreenInvestment_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 Mitigation: power, ETS, CBAM, green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_6_AirPollution_Pigouvian_ResidentialExemption_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 Air pollution, Pigouvian, residential exemption</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_7_RoadTransportEngineer_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 Road transport engineer</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_8_RoadPrices_TransportCoBenefits_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 Road prices, transport co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_9_Distribution_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 Distribution</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Plans and methods</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Spending measures: methodology (v6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_plans_Lighter_build_plan.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lighter build plan</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./data_public_sources_activity_Datastep_downloads.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Activity data: the downloads</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#cpat-ai-distribution-prototype-standalone-module-excel_aidistribution" id="toc-cpat-ai-distribution-prototype-standalone-module-excel_aidistribution" class="nav-link active" data-scroll-target="#cpat-ai-distribution-prototype-standalone-module-excel_aidistribution">CPAT-AI Distribution Prototype (standalone module, <code>excel_ai/distribution/</code>)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./excel_ai_core_CHANGELOG.html">Release notes</a></li><li class="breadcrumb-item"><a href="./excel_ai_core_CHANGELOG.html">CPAT-AI (Excel-AI) changelog</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">CPAT-AI (Excel-AI) changelog</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Source: <code>excel_ai/core/CHANGELOG.md</code> in the repository; this page is generated from it by <code>docs/site/build_site.py</code>.</em></p>
+<p>One line per release, newest first. Full notes: the version log in the workbook (tab <code>Docs &amp; Versions</code>; <code>Documentation</code> in 1.2.2; <code>Version Log, About, and Diff</code> until 1.2.1) and <code>CAVEATS.md</code>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Date</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.2.7</td>
+<td>2026-12-21</td>
+<td><strong>Build plan release</strong> (phases 0-2 of the build plan on dev; CAVEATS 2026-12-19 to 2026-12-21). Page clean-up, partial adjustment, steel route mix (2.1), upstream taxes and Excel-side 2.3-2.7; build plan 2.2: the CBAM overlap rule (section 9b rows msm_ovs, msm_ovl: with the CBAM block on, the clinker, N2O, industrial CCS, efficiency and heat-fuel transformations act on the rest of industry only). ETS: ets.ovf reads each group’s own scenario name; ets.cb0 per group (was group 1’s); the intensity-cap level in one LAMBDA (ETSCAPLVL); the VSL income elasticities named constants (VslElHic, VslElUmic, VslElLmic, VslElLic). Distribution 0.8.7, Air pollution 0.2.7, Transport co-benefits 0.2.7; references, page tables and the release workbooks regenerated.</td>
+</tr>
+<tr class="even">
+<td>2.2.6</td>
+<td>2026-12-15</td>
+<td><strong>Direct sums: faster recalculation</strong> (TODO 000BK; user 2026-12-15: “Implement in builder”, then “could you do it as release 2.2.6 instead?”; plan <code>plans/Direct_sums.md</code>). Every sum over the sector blocks is written as <code>SUM()</code> of the cells the build selects by their codes, in every scenario group, instead of a search of the 6,822-row block in every year cell: the SUMIFS and SUMPRODUCT of sections 3, 10, 12, 13 and 18 and the sector subtotals, and the LAMBDAs <code>SUBQTY</code>, <code>FUELSPEND</code>, <code>FUELQTY</code> and <code>BLOCKQTY</code>, removed with the defined names <code>SecVar</code>, <code>SecFuel</code>, <code>SecSub</code>, <code>SecPar</code>, <code>PVar</code>, <code>PPar</code>; <code>BLOCKAVG</code> takes the sums. Results unchanged (every output code equal to 2.2.5’s). LibreOffice, Mitigation with two groups to 2041: full recalculation 27.6 s to 13.6-15.6 s (about 47%), after a carbon-price change 15.3-17.0 s to 2.2 s (about 86%); Excel not timed. Rules: a direct sum counts as <code>SUM(...)</code> in the length rule (NORMS 3, user: “Exempt pure sums”), <code>check_quick</code> fails a formula that searches the sector blocks (3k.10), C5 treats a sum of products as the <code>SUMPRODUCT</code> it replaced. A row added by hand to a sector block joins the sums only at the next build. Distribution 0.8.6, Air pollution 0.2.6, Transport co-benefits 0.2.6: rebuilt on it, the model unchanged.</td>
+</tr>
+<tr class="odd">
+<td>2.2.5</td>
+<td>2026-12-14</td>
+<td><strong>Build 2.2.5</strong> (TODO 000BJ items 1-4, user 2026-12-14; CAVEATS “Build 2.2.5”). <strong>Economics:</strong> the share traded a setting per fuel group (TradedOil, TradedGas, TradedCoal on Settings, default 1; legacy bug L266, L49 kept as the default); the current account as % of GDP over the model’s GDP (<code>gdp.usd</code>; L265, I129 resolved; row <code>bca.y</code> removed); the VSL the air-pollution module’s, from the module store (VslGdpMult retired); tab Fiscal: revenue by policy, a table and a stack in USD bn real or % of GDP from a drop-down (rows <code>rpolp</code> in 12e; F6, L75, I204). <strong>Measures layer:</strong> non-energy cuts through the measures layer (user: “they should follow the ‘measures’ methodology”): E1’s price drives the agriculture, waste and land-use transformations and E1’s curve is off for them with MsmModule On; F3’s rail, retrofit and H2/CCS spending buys their capital; the measures’ cost into welfare (<code>wel.all.msm</code>), their subsidies and cash into <code>fis.gsub</code> and <code>fis.ginv</code>; E1’s revenue (<code>rne</code>) into <code>fis.rev</code>; biogas from the capture measures to residential cooking (I248, I249). <strong>ETS and CBAM:</strong> under BenchApply the C2-C3 table alone sets coverage and free shares, C1 the price only (the interim C1 share of the CBAM industries retired; transport not covered; <code>fbin</code> for the FbCov constants: <code>cov_fbg</code> was 0 since 2.0.6, M32). <strong>Views and Output Data:</strong> links from the Overview tiles and the User-defined B1-B3 and F1 panels to their data rows; Output Data column J <code>=ROW(Mitigation!$K$n)</code> (no MATCH at a country change; user: “Yes, use the ROW formula”); tab DataChecks and Overview block 17 with each country’s data checks and energy-balance findings; Control says when a run mixes data sources; the engine flag of 695 stems <code>both</code>. <strong>White space</strong> (NORMS 2.4): blank rows between variables, policy families and sector groups in every Mitigation calculation section (section 5’s policies under six sub-headings; rows move, readers by key), Distribution sections 4, 5, 10, AirPollution (12%) and Transport (17%); FUELUSE without its <code>p_prev</code> guard. <strong>Fixes:</strong> the presets’ ETS auction and feebate rebate rows took the page’s text ‘75%’ (M31); diesel road damage per litre in 17b uses freight km per freight litre (L242: Egypt 2022 0.043, was 0.148). <strong>Co-benefits:</strong> export 11b holds every row the transport co-benefits module reads (43, was 15; 11c and below 28 rows down); the module’s tab Charts and the per-litre table (legacy H394:H398); the AP health-burden source a listed input (LD94); the unified AP’s US deflator from WEO (I185). <strong>Data:</strong> Main’s 44 places without an electricity retail price filled from Default’s public prices (Andorra and 43 territories, I243), GTAP regions for 31 countries (Aruba, I244), donor balances for six territories (I245), EV charging stations held into 2025 (I246), an air benefit of 0 without health data (I247), Pigouvian proxies for 24 + 26 countries (MId6 partly), fuller data checks; ABW, AND and the eight territories run. <strong>Release:</strong> full version in the names (<code>MT_v2.2.5.xlsm</code>, <code>CPAT_v2.2.5_prebuild.xlsx</code>, <code>CPAT_v2.2.5_&lt;n&gt;s.xlsb</code>) and one data file <code>CPAT_data.xlsx</code> (the editions’ and the release’s; about 40 MB); the GitHub Release v2.2.5 (<code>tools/publish/github_release.py</code>); the standalone Distribution keeps tab Precalculations; website links to <code>cpmodelai/docs</code>. <strong>Checks:</strong> check_scenarios fixes, <code>check_master</code> part 5 (Last year 2035), check_ap by key. <strong>Docs:</strong> every document and deck to the 2.2.5 files; DOC10, DOC13, DOC14, DOC17, DOC20 fixed; the Excel 365 checks as a Word document; the items waiting on the CPAT team registered as issues (I227-I238). Distribution 0.8.5, Air pollution 0.2.5, Transport co-benefits 0.2.5; Coded CPAT 2.2.5p2.27.</td>
+</tr>
+<tr class="even">
+<td>2.2.4</td>
+<td>2026-12-13</td>
+<td><strong>The standard CPAT is the light one</strong> (user 2026-12-12; TODO 000AY L2, L3, L6; plan <code>plans/Light_CPAT_data_plan.md</code> section 8). <code>1. Latest Cpat/CPAT_v2.2_prebuild.xlsx</code> holds the data of nine countries (EGY, LBR, MAR, MEX, SEN, SLE, TJK, UGA, IDN; <code>release.STD_COUNTRIES</code>) and the aggregates, with the all-country data file <code>CPAT_v2.2_data.xlsx</code> beside it; Data &gt; Refresh All loads any countries into every tab the cut empties (a Power Query per block, 31 tabs; was 11 tabs), and the graphs follow. Control: the box of countries to load takes 250 codes, with the list of all countries (codes and names) beside it to copy; the latest six versions at the top; the information cell not wrapped; the new labels in es, fr, ru and ar. The file is about 14.8 MB (was 30.5 MB with all countries): every unified build and the data file are packed at zip level 9 (<code>core/tools/zip_repack.py</code>, about 2% smaller). Each of the nine gives the all-country release’s results (new weekly check <code>check_light_results</code>; it found region nam of EF_GHG, North America, removed as Namibia in the first test build: Mexico’s GWP100 factors, now kept with every region code). The all-country release stays in <code>unified/releases/</code> for the team and the checks. <strong>Tab Precalculations takes the precalculated columns of Settings and Pre-defined</strong> (user 2026-12-12): the value in use of every setting (Settings column B, <code>CHOOSE(SetScenNo,...)</code>, 327 formulas) is its section Settings in use (row k of Settings at row k + 249), with the names <code>UI_&lt;name&gt;</code>, <code>SetVal</code>, <code>SetParam</code>, <code>SetUnit</code>, <code>SetDesc</code> and 2163 references re-pointed; Settings keeps the inputs. The global policies (Pre-defined rows 997-1037 and AdditionalExcise, one value in every scenario column) are its section Global policies, read by name (<code>PCName</code>, <code>PCAll</code>); Pre-defined ends at row 992; column H (the User-defined scenario) stays. Results: no change (check_quick against 2.2.3: 0 of 22980 output codes changed). The box’s check formulas on Control within the 120-character limit (the weekly check_quick_full: five over): a hidden helper column AO holds each code trimmed and upper case (also counts a code typed with spaces as listed once); check_quick takes the box’s and the country list’s column widths (H 12, I 28, J 12, K 34). <strong>A scenario added on tab Pre-defined works again</strong> (a defect since 2.2.2, G6; found by the weekly check_full, whose scenarios 11-15 were #N/A): tab Precalculations had the formulas of the derived rows and (2.2.4) the global policies only in the columns of scenarios 1-10 and the MT’s run columns, so a column copied one to the right on Pre-defined (its own instruction) read blanks; every column up to the run columns (Q-AW) now has them, blank until Pre-defined gives the column a scenario number (row 5). check_full writes TRUE or FALSE into a check box among the global policies (its text “No” gave #VALUE! in its scenario 6). <strong>Every formula within 120 characters, and the CBAM sums coded tot</strong> (check_quick on the rebuilt 2.2.4; its list of long formulas shows the first five, which the Control cells had filled, so these stayed hidden): Mitigation row ghg.ox (bug M29’s test, 931 characters since 2.2.2) reads a new column BB of tab GHGs (name <code>GHGOx</code>), the same test by inventory row (<code>=IF(AND(tex&gt;0,ABS(four-tex)&lt;=OtherTol*tex,four+oth-tex&gt;OtherTol*tex),0,1)</code>, the same as Coded’s: given the first two conditions, the ABS of the last term and other &gt; 0 follow); row cbtnp (164 since 2.2.3) is a SUMPRODUCT over the sectors and a new column D on Inputs_cbam (the sectors’ output of the data year); FromAP!A1 and FromTrans!A1 (138, 137) put CtryCode outside the IF, with a shorter text. The report gives the count of long formulas. The CBAM rows cbfb, cbfs, cbfe by sector (sums of the parent’s fuels, of the products’ fuel use) write tot, not all (NORMS C5, user 2026-10-21; since 2.2.3), in Excel-AI and Coded: e.g.&nbsp;<code>egy.mit.cbfb.irn.tot.1</code> (was <code>.all.1</code>); 24 codes renamed, values unchanged (check_quick: 0 of 22956 shared codes changed, error values 0).</td>
+</tr>
+<tr class="odd">
+<td>2.2.3</td>
+<td>2026-12-12</td>
+<td><strong>Build 2.2.3</strong> (TODO 000BI: the user’s answers of 2026-12-12). The standalone Mitigation workbook reads the air pollution and transport co-benefits outputs of every country: tabs FromAP and FromTrans hold the module store of the data edition (<code>inputs/pigouvian_store.csv</code>, Coded CPAT running both modules on each country; the concentration coefficients <code>kappa</code> added), so Egypt’s air co-benefits use the module’s coefficients, not legacy 465’s typed values (I210, accepted: Egypt 2029 PM2.5 16.8 against 39.8 ug/m3, air welfare about -55%); other countries’ air welfare no longer 0 (I106, I188 resolved); the transport co-benefits module’s FromAP from the air pollution release, required. CBAM tool mode: the products’ fuel use replaces the parent’s in iron and steel and cement and raises aluminium’s and the fertilisers’ parents to at least the products’ total, in the parent’s fuel mix, before the emissions, the CBAM rows and air pollution (EQ-A1.13; I215-I219: the products’ own mixes, the price side, the jump after the base year, their electricity, the fallback intensities with the precursors); outside tool mode the products’ price term moves into <code>cbfx</code> (<code>cbef</code> unchanged). Distribution 0.8.3: three legacy bugs the CPAT team rejected replicated (L140, L143, L163: I222-I224; urban and rural compensation shares now sum to about the sample’s consumption share). Data: the industrial electricity price of Ukraine, Libya and Liechtenstein (missing) filled from the residential price in Main (I208); LPG density 0.56 in both rows (legacy 457, 468b, 470; I202). Legacy 470’s moved defaults not adopted (<code>legacy_map.py</code>). The Egypt study scenarios start in 2027. Fixes from the weekly checks of 2.2.2: the derived rows read on tab Precalculations (<code>PCAll</code>; Manual Inputs had #N/A), the carbon tax’s feebate = the tax formula x the output-based rebate (Excel-AI and Coded), the Settings count in a helper cell; check_policies 240 min, check_countries 240, check_regional 60. CPAT Lite: no Overview chart greyed and no row hidden; the note on the benchmark block and F5 (2.2.1-2.2.2 marked C2 and C3). Language files as Lites (French, Arabic, Spanish and Russian new; the countries speaking each language; drafts, named <code>_draft</code>; the Arabic Lite keeps the CBAM module and Measures), built at main x.y.0 builds or with <code>--languages</code>; the English Lite holds EGY, LBR, MAR, MEX, SEN, SLE, TJK, UGA and IDN. The overnight build extracts the scenario set after Mitigation and rebuilds the store on it when the presets changed (000BE.12). Coded CPAT: TECP checked against every 2.2.2 reference and tested; the app’s sector chart shows TCP or TECP.</td>
+</tr>
+<tr class="even">
+<td>2.2.2</td>
+<td>2026-12-11</td>
+<td><strong>The comprehensive round</strong> (TODO 000BG: the user’s eight points of 2026-12-11, the team’s feedback of 30 Nov - 12 Dec and the status list of 24 Nov). No emissions calibration by default (EFsAdjustmentAnnexI and NonAnnexI No, issue I32; Coded follows the setting). Every pre-calculation on tab Precalculations: Settings’ calculated rows (Countryname and the five settings set to the year of interest) and Pre-defined’s model interface (the derived rows <code>&lt;name&gt;.m</code> and the aggregates’ helper rows) in sections of their own, the same scenario columns; readers by name (<code>PCName</code>, <code>mt_lookup</code>). Overview: the one-scenario selector back in the second panel’s sub-title bar. Two live scenarios at activation by default (MT). CPAT Lite (<code>CPAT_LITE=1</code>) built without the rows added in 2.0.4 and with Output Data as 2.0.3. Pre-defined: the line Share of the residual recycled removed (a preset’s revenue-use option scales the uses’ shares). Settings: the settings scenario in use shown in the columns (the others greyed) and a warning when values typed in User Defined are not in use. Road congestion priced at its average cost (TCB_marg_avg 1; legacy’s ratio 4 is the marginal). Tab Climate: a co-benefits band (co-benefits by cause, averted deaths, welfare gains by component), no tab of its own. Fixes: the carbon tax’s feebate at an output-based rebate of 100% (was 0); the engineer road model falls back to the elasticity model where its data have gaps (was #DIV/0! or #VALUE!); inventory sector 6 (other) not counted in the years where the inventory’s own total leaves it out (prototype bug M29, as Coded CPAT; new row <code>ghg.ox</code>, constant <code>OtherTol</code>; Egypt’s national GHG falls by about 15%); a zero GHG inventory counts as missing in the CO2 and energy-methane calibrations (EFCalib, <code>ghg.k</code>: 1, was 0); a CBAM product whose parent has no energy in the balance (Egypt: ammonia, urea, ammonium nitrate, aluminium) responds to its own carbon price in every mode (<code>cbef</code>: EXP(-CbamBetaF x (cbma + fund)), user 2026-12-09, as Coded CPAT; was in tool mode only); every CBAM product’s process emissions replace their share of the inventory, priced or not (<code>cbtpb</code> every product, <code>cbtpd</code> = SUM(cbep) - cbtpb; user 2026-12-09, as Coded CPAT; was the priced ones only). Output Data: the power plants’ pollutants by plant type (<code>mit.em.&lt;cpp|gpp|opp&gt;.&lt;pm2|nox|so2&gt;</code>) and fuel transformation’s electricity use (<code>mit.eldem.ftr.ecy</code>) for the OneScenario graphs A-B1 and D-A1. The build’s stored runs (BASE, P1-P3: the MT’s sample runs) hold the advanced rows in every year (the batch’s copy fills them; the release keeps two year columns until activation). Air pollution 0.2.2: the population by age group carries its output codes (<code>air.pop.age.*</code>; OneScenario A-D5a). Localisation of every front tab (es, fr, ru, ar; draft) and the OneScenario graphs remapped (Scenario View 0.3.1).</td>
+</tr>
+<tr class="odd">
+<td>2.2.1</td>
+<td>2026-12-09</td>
+<td><strong>Egypt country work</strong> (plan <code>plans/Build_2.2.1_plan.md</code>). Settings column static only (calculated settings on a new Precalculations tab); legacy 470 defaults as settings scenario L470 with differences flagged inline; carbon-price continuation Linear by default (Excel and Coded); legacy defaults for GDP start year, energy price forecast, WACC source, ETS coverage; TrModel Engineer; switch MsmModule; the CBAM process emissions switched off by dev’s CbamProcPrice and CbamProcGhg (this branch’s CbamProcess retired in the merge of dev, 2026-12-10); MT Dashboard renamed Overview; SCENARIOS divider removed; Overview selector panel more prominent; current year beside the year of interest.</td>
+</tr>
+<tr class="even">
+<td>2.2.1</td>
+<td>2026-12-08</td>
+<td><strong>On dev (merged into the Egypt work 2026-12-10).</strong> CBAM: two settings that turn off the new process-emission parts (tab Settings, part 2 CBAM; user 2026-12-07): <code>CbamProcPrice</code> (No: no process emissions priced, <code>cbpi</code> 0) and <code>CbamProcGhg</code> (No: the priced process emissions do not enter total GHG, <code>cbtpd</code> 0; the pricing kept); both Yes by default, so the results equal 2.2.0’s. Coded CPAT has the same switches (2.2.0p2.14, cpmodelai/cpat_ai#219). <code>check_cbam</code> runs in the weekly checks. The release workbooks follow at the next full build.</td>
+</tr>
+<tr class="odd">
+<td>2.2.0</td>
+<td>2026-11-24</td>
+<td><strong>Released 2026-12-08</strong> (to <code>main</code>, tag <code>v2.2.0</code>; with Coded CPAT 2.2.0p2.13, which replicates Mitigation 2.2.0, Air pollution 0.2.0 and Transport co-benefits 0.2.0, and is compared with Distribution 0.7.0, not 0.8.0: the one model change since 0.7.0, the power plants’ fuel in spending, is ported, but no 0.8.0 reference exists yet). Rebuild plan of 2026-11-24. Data: SelectedCountries1 adds <strong>Tajikistan and Uganda</strong> (eight countries; Tajikistan has no household survey); LPG density 0.56 in both rows. Dashboard: a sixth column: <strong>GDP impact</strong> (line, % vs baseline) and <strong>deaths averted by cause</strong> (stacked: ambient PM2.5, ozone, road accidents; new Mitigation rows avdc); the links over scenarios 2 (User-defined) and 3 (Pre-defined). User-defined: numbers to two decimals (not percentages, years, counts; electricity <span class="math inline">\(/kWh three); 'Kerosene &amp; Jet Fuel'; **ETS and Feebates** (was A4-A5) unhidden, a short note, two switches (BenchApply: intensity-based ETS; new FebBenchApply: sector feebates), rows rest of industry, buildings and transport removed (constants at every preset's defaults); **guarantees** unhidden and in the model: wind and solar WACC less PowGuarCut (default 4 points) x the guaranteed share, start to target year (rows guar.wnd, guar.sol); the rating indicator removed; green spending F3 and F5 one column per field; existing electricity subsidy and tax read from Mitigation txe (were 0). Model: aviation and navigation self-generated renewables dropped (enc.ren in no country; were 0). Values of the presets unchanged (output codes 0 change vs 2.1.2). Distribution 0.8.0, Air pollution 0.2.0, Transport co-benefits 0.2.0. Added 2026-11-25 (one PR to dev): the Dashboard results table shows **real GDP growth** (baseline % a year; other scenarios in points vs baseline); User-defined says a **guarantee is not a fiscal cost** (user 2026-11-24); the methane fee's 'Constant after' held in every column (it held only in the LAMBDA column; check_policies T16); prebuilt **French (Senegal) and Arabic (Egypt)** files `1. Latest/CPAT_Latest_FR.xlsx` and `_AR.xlsx` (`unified/build/language_files.py`; the view tabs' labels join tab Locale's key list; drafts for a native speaker); the **overnight build** `tools/build/overnight.py` (rebuilds what changed, checks chosen by what changed, a report; plan `plans/Lighter_build_plan.md` steps 1-3, 5); Restructure merged: `1. Master` retired into `1. Latest`; data: Main out of the repository (`CPAT_DATA_MAIN`), EMM deleted, the full-data copies in `data/legacy` and the 2.1.1 workbooks deleted (in the git history). MT tab **OneScenario** (Scenario View 0.2.0, user 2026-11-25): the legacy Dashboard's Distribution graphs (23 of 25) on stored Distribution stems by decile, one year of interest (OsYear) for every chart by category, the run's Distribution year shown; Run scenarios stores every module stem the tab reads; the prefilled BASE and P1 runs carry Distribution, air pollution and transport rows. |
+| 2.1.3 | 2026-11-24 | **On dev.** Circular references the user's Excel reported (Mitigation BE2734 in 2.1.1; AI2737 and User-defined K196 in 2.1.2) removed. Cause: Excel evaluates every argument of a LAMBDA call, even one the body uses in one branch only; the LibreOffice checks expand the LAMBDAs lazily, so they saw no loop (the loop: residential electricity, producer subsidy split, industrial price, BEV cost per km, BEV charging demand). Fix and prevention (NORMS 3l): no cell calls a branching LAMBDA (written as plain formulas: in Mitigation scenario 1's formula of the row; elsewhere the LAMBDA body); gates: `lint_branching_lambdas.py` (daily), `check_circular_activated.py` (weekly, activated 4 groups, every country), the Excel smoke test (RELEASING.md, at release). Values unchanged (output codes 0 change vs 2.1.1/2.1.2). Distribution 0.7.4, Air pollution 0.1.12, Transport co-benefits 0.1.13. |
+| 2.1.2 | 2026-11-24 | **On dev** (not released to main). One folder `excel_ai/1. Latest`: CPAT_Latest.xlsx, MT_Latest.xlsm, Data_Latest.xlsx; the MT activates in place. Default data edition **SelectedCountries1** (SEN, MEX, MAR, EGY, SLE, LBR; Sierra Leone mapped to GTAP XWF). Review of 2.0.x (000BA): ETS into A, C without downstream framing, D1 and Pigouvian removed, E2 to G, G descriptions, Dashboard TCP tile, explicit subsidies, transport co-benefits, links, presets named by policy. Distribution: fuel spending incl. power plants' coal, gas, other oil (bug M28); G3 green spending in household incidence. Fixes: coal implicit cost lookup by country name (colleagues' BUG #1); G2 household chart from Distribution (BUG #2); Power Query (repair prompt, query store, OneDrive adjacent file, territories, sorting). Climate: region and income-group peers. Distribution 0.7.3, Air pollution 0.1.11, Transport co-benefits 0.1.12. |
+| 2.1.1 | 2026-11-22 | **The 2.1.x work, on dev** (not released to main). Language, local currency and local energy units (000AX.4: the `Locale` tab, display layer, `CPATLocale`, `data/inputs/ui_strings.csv` in en/es/fr/ru/ar); light CPAT (000AY: one country in the workbook, the all-country data beside it, Power Query); ETS benchmark (C2-C3 for power, industry, buildings) and CBAM products as carve-outs with the EU border charge (000AD.5; CBAM tables in each edition); the Measures layer (000AZ: Measures adjustment after fuel use). Fix: BEVUPLIFT treats a price &lt;= 0 as no uplift (UKR, Main). Distribution 0.7.2, Air pollution 0.1.10, Transport co-benefits 0.1.11 rebuilt on it. |
+| 2.1.0 | 2026-11-21 | **Version 2.1 begins** (user 2026-11-20: "increment to 2.1"). The version files are 2.1.0 (`mitigation/version.json`, `build.py`; the unified workbook and the MT follow); built 2026-11-21 (Mitigation, the unified CPAT, the MT, the codes map; Distribution 0.7.0, Air pollution 0.1.8, Transport co-benefits 0.1.8 and Scenario View 0.1.2 unchanged). Changes since 2.0.6: TCP, not TECP, by default on the sector chart (`InfoEcpAdjust` off); the MT's legend step cannot stop an activation; the repository tidy for 2.1 (scripts in `build/` and `checks/`, newest release only, the 2.0 record archived); 2026-11-21 (user): the folders `1. Master`, `2. Active workbooks`, `3. Published version` (were `master`, `active_workbooks`, `published_cpat`), `tools/publish/ActivateAndPublish.bat` (Excel: activates and copies into `3. Published version`; macro `ActivateUnifiedSilent`), the User-defined page's table headers on one row with wrapped text (two rows only under a group heading), check_full's reference recomputes `phx`. The 2.1.x work: `TODO.md`. |
+| 2.0.6 | 2026-11-20 | **Overnight plan of 2026-11-19** (TODO 000AV; plan `plans/Overnight_plan_2026-11-19.md`). Feebates from one source: power, industry and buildings from the carbon tax table's output-based rebate only, transport through the E1 vehicle feebate only (the carbon tax table's transport rebate blacked out; P2, P7, P10's road feebate moved to E1 at 50, 75, 50 USD/tCO2 from 2027; the unused legacy feebate term out of the shadow price). User-defined page: C2-C3 table without % auctioned / % rebated (rest of industry and buildings follow C1), no lemon feebate cells, C2 and C3 year selectors in two columns, one-row VAT normalisation header, revenue recycling warning below and above 100%. Views: Comparison fuel price of interest (the Dashboard's fuel), Fiscal revenues raised, full scenario names, Scenario 3 / 4 placeholders; Dashboard unused scenario boxes white, the fuel dropdown in its chart's title; legends without scenarios not live; NDC target line up to the target year with its label; Climate tab GHG per capita against regional peers (PFR tool) and the regional average. MT: the slicer and the country list (TODO 000AV.10). Checks in two tiers (`core/tools/run_checks.py`). |
+| 2.0.5 | 2026-11-19 | **Overnight plan of 2026-11-18** (user: "Here are some Overnight tasks to add to your todo ... just do it when the current build finishes"; TODO 000AS, 000AO, 000AP, 000AQ, 000AR; plan `core/plans/Overnight_plan_2026-11-18.md`). Dashboard and Scenario comparison by live scenarios: the unused scenario boxes greyed without touching the current year, the single-scenario picker lists the live scenarios only, the scenario table rows of unused scenarios hidden, a blank row under the table, the deaths chart in the GDP chart's place and CO2 reductions by sector (stacked) in its own, a fuel picker for the energy price section (baseline vs policy of the chosen fuel), Comparison row 8 taller; the decile section of the Dashboard no longer NA (its label made text again so the links find it). Pre-defined scenarios P5-P10 (CBAM readiness, revenue raising, deep decarbonization, subsidy reform with targeted transfers, clean air, transport); P1-P4 unchanged. User-defined page: % formats in one place (`ui_spec.py`), the year of interest in brackets in its headings. Tab Lists merged into Mappings (its last block; 53 tabs). Distribution 0.7.0: the bugs the CPAT team rejected replicated as legacy issues (I189-I201, I78; L140, L143, L163 wait for the team). Air pollution 0.1.8: the AirPollution tab formatted as Mitigation. MT: 3 live scenarios at activation by default, Expand advanced outputs at activation (default Yes), Reduce to countries keeps the regional fallback rows and works on OneDrive/SharePoint. The unified EGY-MAR-MEX variant no longer built. |
+| 2.0.4 | 2026-11-18 | **The metrics of the expanded graph set, core and advanced outputs** (user 2026-11-18: "incorporate all the additional metrics needed for the expanded graph set ... integrate these into the modules ... a core/advanced distinction ... the limited two column build and copy paste extension metric only in the output files"; plan `core/plans/Additional_metrics_plan.md`). Mitigation rows as Coded CPAT, same codes: xctx, xetsx, iel, pel (fuel use and power demand), vatk, enrn, gva by industrial subsector (tab GtapOutput), c2b (the 2C band, 2017 US\)</span>), ghg_nzp (tab NetZero), efa, fmult, gdp_yr, gdp_yrc; the six forcing rows renamed <code>mit.apf.tot.&lt;pol&gt;</code>. Output Data 2,060 rows: 756 core (every year), 1,304 advanced (the first two year columns); setting ExpandAdvancedOutputs (default No) and the MT macro <em>Expand advanced outputs</em> (and at activation when Yes). The User-defined page: C2-C3 one benchmark table (wireframe v22), D4 fold text. Results of the existing rows unchanged. The unified EGY-MAR-MEX variant dropped (user 2026-11-18): no longer built, checked or shipped.</td>
+</tr>
+<tr class="even">
+<td>2.0.3</td>
+<td>2026-11-18</td>
+<td><strong>The User-defined page as wireframe v22, the current year, the Pigouvian dataset in the standalone workbook, VSL by income group</strong> (user 2026-11-17 evening, TODO 000AM). Page: B1-B3 timing above the table; the price build-up by line beside it (default price, subsidy removal, excises, carbon tax, ETS and other, price this scenario; $/GJ, electricity <span class="math inline">\(/kWh); A3's carbon tax and feebate per row (\)</span>/tCO2, the year of interest); prices formatted by unit ($/liter two decimals, $/kWh three); tab Lists (every drop-down a named list List_<option>); C2-C3 folded “not yet in the model”. Dashboard: the current year beside the year of interest (both narrower, a gap between them); the current-situation tiles, the diagnostic headline and D2’s capacity now read the current year. Model: subsidy reform removes the price-controlled part of a line’s subsidy with PricePassReg Yes (TODO 000AL.17; rows pcsfb, pcfx); the standalone workbook reads the all-country Pigouvian dataset (a country without values: no charge, major issue MId6); the VSL income elasticity by income group by default (major assumption MIm6; the dataset rebuilt). Differences from legacy that are not bugs: core/Legacy_differences.md. Overnight additions: every formula within the hard limit of 120 characters (check_quick PASS: the page’s information cells read helper cells on PolicyCharts; the power phase-out flag <code>phx</code> is its own row; the baseline after-tax price without the pass-through factor, which is 0 in scenario 1; CSRAMP and DISTTAX shorter, the same values); the non-energy net without Article 5, as Coded CPAT; the MT has tab OneScenario (the Scenario View, the legacy Dashboard’s graphs for one stored run) and instructions to paste Coded CPAT runs in (<code>master/Copy_from_Coded_CPAT.md</code>). Fixed before release (found by the Coded CPAT suite): <code>pvatn</code>, the VAT residual of the new policies, summed the factor rows <code>pcsfb</code> and <code>pcfx</code> (they now sit before <code>pctx</code>); Transport co-benefits 0.1.8 rebuilt on Mitigation 2.0.3.</option></td>
+</tr>
+<tr class="odd">
+<td>2.0.2</td>
+<td>2026-11-17</td>
+<td><strong>The new policy page in the model, tests by policy</strong> (user 2026-11-17: “implement algorithmically the whole new user interface, including the new continuation flags”; wireframe v22; TODO 000AK/000AL). (1) Continuation flags read by the model, Linear the default: the excise its own FprCont (was the carbon tax’s switch), the methane fee MPCont (was always linear), the distance tax TrDtCont (a falling path allowed; was capped by the target) and the charging-station subsidy TrCsCont (kept within 0-1). (2) One timing convention: start year and target year (the first year fully in place) for the exemptions, subsidy reform, price controls, VAT normalisation, producer subsidies, the Pigouvian tax (its own start year), the PPAs and the non-energy taxes; the model’s years derived (presets unchanged). (3) “Taxes and subsidy reforms change regulated (fixed) prices?” at the top of the page (PricePassReg): No keeps a regulated line’s price while its price control holds, the new taxes an implicit subsidy (rows pph, pphb; atp, rsr). (4) Power phase-out (page D2: a tick and the year it begins, coal, gas, oil, nuclear): no new investment from that year, the capacity retires; a capacity target wins. (5) VSL income elasticity (air pollution: Manual 1 by default, unchanged; Income group: proposed values to confirm). (6) Page as wireframe v22 where the model needs it: overall setting at the top, B renumbered (B1-B3 the table, B4 VAT, B5 producer, B6 Pigouvian), C Industry and Power (C2-C3 not yet in the model), D3 PPAs, D4 guarantees (not yet in the model), F1 without Article 5. Tests: <code>checks/check_policies.py</code> (each policy on the user-defined scenario, LibreOffice, against Coded CPAT’s <code>policy_scenarios.py</code>). Findings: for Egypt every subsidised line is price-controlled with zero pass-through, so B1 (remove subsidy) alone moves no price (B2 does); Egypt has no producer-subsidy data.</td>
+</tr>
+<tr class="even">
+<td>2.0.1</td>
+<td>2026-11-17</td>
+<td><strong>The Pigouvian charges for every country; the air pollution module runs for any country</strong> (user 2026-11-17: “Can we do the Pigouvian piece for all countries? Can we leverage python to create a data set?”). (1) The values legacy 468 typed for Egypt in the air pollution module (issues I185-I187) read the chosen country’s data in the unified workbook (<code>unified/direct_links.ap_country</code>): population (UNPop), GDP per capita in USD (NGDPD / population) and PPP (WEO PPPPC, then x real GDP growth), the VSL grouping (Countries), the 318 emission-factor paths (the Mitigation factor table on its EFFinShare path); Egypt unchanged to 1e-16; Excel equals Coded CPAT for EGY, MAR, MEX. (2) The Pigouvian store (BaselineCO2) holds every country: <code>data/Main/inputs/pigouvian_store.csv</code> by Coded CPAT (<code>data/scripts/build_pigouvian_store.py</code>: air value per ug/m3 of the reference policy run, road costs per km of scenario 1, the concentration coefficients per t; the machine-learning PM2.5 methods’ primary-PM2.5 coefficient now counted), read by <code>pig_store</code> for the workbook’s countries; ApCheck and TcbCheck look up the chosen country; the integration check tests Morocco and Mexico with the Pigouvian tax on. The standalone Mitigation workbook keeps the typed Egypt values of FromAP and FromTrans (unchanged model; the same formulas as 2.0.0).</td>
+</tr>
+<tr class="odd">
+<td>2.0.0</td>
+<td>2026-11-17</td>
+<td><strong>CPAT-AI 2.0.0</strong> (user 2026-11-17: “right at the end we will move to version 2.0.0, once all the final checks are complete”). The 1.9.61 model on the real-data Main edition, released as 2.0.0 with every module: Distribution 0.6.31, Air pollution 0.1.5 and Transport co-benefits 0.1.6 (their FromMitigation snapshots from Mitigation 2.0.0 on Main, so the unified workbook’s scenario 1 and the Pigouvian store agree with the modules), the unified workbook and the EGY-MAR-MEX workbook; the band texts of Manual Inputs white bold. Coded CPAT pinned to 2.0.0.</td>
+</tr>
+<tr class="even">
+<td>1.9.61</td>
+<td>2026-11-17</td>
+<td><strong>Main edition, settings scenarios, the new policy instruments in the model, green spending, one style</strong> (user 2026-11-17, overnight plan <code>core/plans/Overnight_plan_2026-11-17.md</code>). Data: the real-data <strong>Main</strong> edition (legacy 468b) is the default; the ETS override and gasoline excise presets removed. Settings: columns In use, Default (DEF), User Defined (USR), Calculated, High (HPR) and Low (LPR) energy prices; selector SetScen; a scenario names its code (SettingsScenario); sections 0 and 0b shown; existing policies and every ETS setting in section 1; Manual Inputs’ ETS block moved to Settings. Page: legacy sub-sector order; carbon tax <strong>Enhancement %</strong> and <strong>OBR %</strong> per sub-sector (the OBR share is a revenue-neutral feebate, row ctfb, on the efficiency margin); one subsidies/price controls/excises table with before/after prices; ETS % auctioned with continuation, no floor (1.9.60’s ETS-by-sector and CBAM wiring reverted, C2/C3 in the vector, unread, folded); <strong>capacity target</strong> per technology (rows cty, ctsh, ctp: the path from the base-year capacity, Linear or Constant after the target year); E1 compact with its graphs inline; F1 information columns; G1 ‘User-defined’ only with the revenue summary; <strong>green spending</strong> (G3) in the GDP block (cost by item, Budget or PPP availability payments; green subsidies at the current-spending, green investment at the public-investment multipliers; the recycled residual = revenue impulse less green spending). Preset 3’s feebate covers every industry sub-sector. MT: runs by settings code (one baseline per code, IDs _<code>), tab Macros, REDUCE_TABLES in the declarations. Unified: reduce to countries (EGY-MAR-MEX workbook), integration check of AP and TCB (check_integration.py). One style: AP 0.1.4, TCB 0.1.5, band texts white bold, check_style.py. Distribution: every 468b fix already in Excel-AI (legacy_468b_changes.md). Outputs of the shipped scenarios unchanged but preset 3 (feebate on all industry).</code></td>
+</tr>
+<tr class="odd">
+<td>1.9.60</td>
+<td>2026-11-16</td>
+<td><strong>Free-form block distributed, ETS by sector live, CBAM industries 0% auctioned, settings runs</strong> (user 2026-11-16: “finalise the user defined and pre-defined settings … take account of the changes in the user interface”; “For the CBAM industry sectors … hardcode for now 0% auctioning”; “move the settings between 43 and 124 into other places”; “possible multiple settings runs”). Mappings rows 43-124 (the free-form block) removed: the derived values (country and years, gas market, cooking fuel and cookstove efficiencies, exempt cooking deciles, GHG year and the CO2 calibration, the Ricke keys, the manual inputs in use) to a new block <strong>Derived settings</strong> at the foot of tab Settings; PJperKtoe a named constant; the ETS volatility options a table of Constants; the multiplier groups a table of Mapping; the methane-fee rows (copies of Manual inputs J196:J200) dropped; every formula, name and text re-pointed. Page C1 (ETS by sector) read by the model: <strong>In ETS?</strong> sets the coverage (power; iron and steel; cement; aluminium = non-ferrous metals; ammonia = mining and chemicals; rest of industry; buildings = residential and services; transport not in the ETS), power’s benchmark in the start and target years and the rest of industry’s and buildings’ % auctioned set the free allocation; the pathway’s single auctioned share removed. <strong>CBAM industries (iron and steel, cement, non-ferrous metals, mining and chemicals): 0% auctioned</strong> (constant CbamAuct; their benchmarks and process emissions not read yet). Coverage of the page complete: ScenarioName internal, the five CBAMProc rows bridged to the process-emission ticks (0 missing). <strong>Settings runs</strong>: columns Run 2-4 of the settings list (tab Settings, G-I; blank = column B); the Master’s Run scenarios runs the scenario list once per filled run (StoredResults, scenario IDs _s2-_s4). Presets: ETS presets change where the CBAM industries are covered (now all free); others unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.9.59</td>
+<td>2026-11-16</td>
+<td><strong>User-defined page re-laid as wireframe v16, pragmatically</strong> (user 2026-11-16: “implement in the main. Be pragmatic, don’t change things too radically”; proposal <code>plans/Policy_UI_minimal_changes.md</code>). Sections: A carbon tax (tax, exemptions, coverage), B fossil fuel subsidy reform and energy taxes, <strong>C ETS and feebates</strong> (C1 the ETS with an ETS type and a by-sector table: in ETS, process emissions, benchmark in the start and target years, rest of industry and buildings with % auctioned; C2 Power/Industry tax/fee/feebate/ETS price floor: power, iron and steel, cement, aluminium, ammonia, rest of industry, buildings, transport; apply, process emissions, pivot in the start and target years or % rebated, rates, years, after target), D power (D1 policies; <strong>D2 by technology</strong>: new investment, online as of, capacity now from the model, cap on total capacity and its year, coal and gas phase-out; <strong>D3 guarantees</strong> for wind and solar: share and rating; D4 PPAs), E road transport, F non-energy emissions, the methane fee (moved from A) and efficiency, <strong>G expenditure policy last</strong> (G1 use of revenues, G2 targeted transfers, <strong>G3 green spending</strong>: grids, storage, rail and public transport, retrofits, clean cooking, green hydrogen and CCS; Budget or PPP). New: “Pricing policies increase prices even when prices are regulated?” (B2, a policy, default Yes); Linear or Constant after the target year for the excises, the fees, the methane fee, the distance tax and the charging subsidy. <strong>The model reads what it read before</strong> (today’s ETS pathway, the four feebate groups, the coverage table, the excises): the new inputs are greyed and struck through until it reads them; the presets take neutral values for them. <strong>Removed:</strong> the new renewable-energy subsidy (constants: no new subsidy; user: the power subsidies “don’t add much”); the baseline RE subsidy stays (D1). No model change: outputs as 1.9.58.</td>
+</tr>
+<tr class="odd">
+<td>1.9.58</td>
+<td>2026-11-16</td>
+<td><strong>Pigouvian charges back without circular references; Dashboard deaths and welfare on; Distribution reads Mitigation directly; Transport and AirPollution laid out as Mitigation; MT: reduce to countries</strong> (user 2026-11-16). Pigouvian charges (air and road): the legacy formulas (ApVal, ApEf, TcbVal) read a stored block of BaselineCO2 (NORMS 3c rule 4): the road cost per km of scenario 1 and the air value per ug/m3 of the AP release’s reference policy run (scenario 1 has none: it is a difference against the baseline), the emission factors as FromAP; ApCheck and TcbCheck test the store. Dashboard: “Deaths averted (air pollution)”, annual (persons a year, a line per scenario), and “Net welfare benefit” shown as results (were greyed “not real data”); the scenario table’s deaths column says cumulative since 2022. Unified workbook: FromMitigation folded into Distribution (it read Mitigation section 11a column for column); TransportCB renamed Transport; AirPollution: columns F:J grouped and hidden, section bands, zoom 65; Transport: section titles in the visible column D. MT: setting Keep data for (All countries, Dashboard countries: also at each activation) and the macro Reduce to countries (Balances, EnergyCons, IO_GTAP, HHSurvey, Prices_dom, EF_PM, Tran_Scatter: rows of the countries not on the Dashboard removed; a copy CPAT_<countries>_<n>s).</n></countries></td>
+</tr>
+<tr class="even">
+<td>1.9.57</td>
+<td>2026-11-15</td>
+<td><strong>Air pollution inside the unified workbook, and no interface tabs between the modules</strong> (user 2026-11-15: “Yes include it”; “Integrate properly … avoid intermediate tabs … Same for transport CB”). <code>unified/ap_unify.py</code> copies the air pollution module in; <code>unified/direct_links.py</code> replaces the interface tabs (FromAP, FromTrans, the modules’ FromMitigation, ToMitigation, ToTransportCB, FromAP, Settings, Scenarios) by direct references: AirPollution and TransportCB read Mitigation’s rows and the settings list (tab Settings, section 6 Air pollution and the transport co-benefits settings), TransportCB reads AirPollution’s VSL, earnings and deflator; Mitigation’s air rows (wel.usd.air, air.vpm, PM2.5 by sector, vsl, averted deaths) read AirPollution’s own scenario group and its road rows (tran.*.km) TransportCB’s scenario 1, so Output Data shows the modules’ results (Egypt 2030, scenario 2: air welfare USD 3.30 bn, was 1.71 from the typed legacy values; 9,642 averted deaths; VSL USD 0.36 m). <strong>The Pigouvian charges, air and road, are zero for now</strong> (user: “Queue this for later. For now use a static set of zeros”; road: “Zeros, queue with air”): AP’s value per ug/m3 is the policy scenario’s own result (a true loop), and the road charge loops in Excel’s static view (every group has the same formulas, so scenario 1’s charge reads TransportCB too, and the levelised costs bring later years’ taxes into each year’s road quantities); the air part of the efficient prices is zero with it. Settings: the PM2.5 method defaults to Machine learning no pixel (what legacy 468 computes with; its MTInputs value is not read, L244). Calculation tabs together (CALCS-&gt;&gt;), module data in the data groups. MT: Activate adds the live scenario groups of TransportCB and AirPollution too. Mitigation’s own workbook: only the Settings default.</td>
+</tr>
+<tr class="odd">
+<td>1.9.56</td>
+<td>2026-11-15</td>
+<td><strong>User-defined page restructured</strong> (user 2026-11-15, “Spreadsheet Restructuring Instructions”): sections A Direct carbon pricing and feebates (A2 carbon tax exemptions directly below A1; ETS price override right after Apply new ETS, “Override ETS price in ‘Manual Inputs’”; a merged “Carbon tax” heading over the fuel columns of the coverage table; removed: the ETS shares of the sector groups, the behavioural and revenue adjustment, the new carbon tax complementary to an existing ETS), B Fossil fuel subsidy reform (a share to phase out per line, the price controls their own section without a master switch, VAT normalisation next to Full Pigouvian taxation, producer-side subsidies, the additional excise last; its switch moved to Manual Inputs F148, one value for every scenario, with a warning at the top of the page when on), C Expenditure policy (the household impact chart in the section), D Power (power subsidies and PPAs visible, on the left), E Road transport (hidden VAT and customs factors removed), F Non-energy (the ‘additional policies’ option removed; the long note a hover note). No grouped rows; grid lines on tables only; 16 columns, wider. Pre-defined: short labels (sector, fuel, column). Settings: the 13 Constants rows that copied a settings cell dissolved (names point at the settings list); the free-form block moved to the top of Mappings. Zoom 65% on the dashboards and input tabs. Master: unused scenario pickers whited out with 2 or 3 live scenarios. Results unchanged (the price-control ‘applies to’ switch rows read 0 when no line is ticked).</td>
+</tr>
+<tr class="even">
+<td>1.9.55</td>
+<td>2026-11-15</td>
+<td><strong>Three names per scenario</strong> (interface feedback 2026-11-14, TODO 000AA step 6): selection name (the pickers, Pre-defined row 13; scenario 2 “User defined”), scenario number (row 5), short name (the charts, row 3, at most 12 characters). The description is no longer an input: row 12 (ScenarioName, read by the Master) = the selection name; the grey line under each picker shows “Scenario n”. <strong>Unified workbook: the Transport co-benefits module inside</strong> (TODO 000AA step 7; unified/tcb_unify.py): its tabs (TransportCB, TcbToMitigation, TcbCheck, TcbFromMitigation, TcbFromAP, TcbScenarios, TcbParams, TcbTransport1, Tran_Elast), TcbFromMitigation live by key from Mitigation (module settings through 11c). check_full reads the build’s settings map (settings_map.json). Results: no change.</td>
+</tr>
+<tr class="odd">
+<td>1.9.54</td>
+<td>2026-11-15</td>
+<td><strong>Existing policies and ETS market settings at the top of Settings</strong> (interface feedback 2026-11-14, TODO 000AA step 4): part 0a “Existing policies (baseline and every policy scenario)”, collapsed by default (existing carbon tax, existing ETS, government price controls and their baseline phase-out, consumer and producer subsidy phase-out in the baseline, keep existing non-carbon taxes by fuel) and part 0b “Emissions trading: market settings” (offsets, volatility, impact, carbon tax policy risk, goal seek). 33 inputs become <strong>global policies</strong>: one value for every scenario; the scenario vector keeps their rows (the model’s lookups unchanged), each column reads the setting; the build asserts that no preset differs. Page: A1, A3, A4, A6, A7 lose them; A6 is VAT normalisation only; Full Pigouvian taxation a visible subsection of A8. Results: no change.</td>
+</tr>
+<tr class="even">
+<td>1.9.53</td>
+<td>2026-11-15</td>
+<td><strong>Process emissions data</strong> (user 2026-11-15: “store process emissions data too in a consistent way, we can partially implement it”): NeShareIpr 0.58 from IPCC AR6 WGIII (cementitious substitution, industry non-CO2 and F-gas options below USD100 / cement process CO2 + F-gases 2019), stored like the other categories; the instrument stays off the page. <strong>Non-energy instruments in the fiscal totals</strong> (user: subsidy from the budget): revenue row <code>rne</code> (tax + subsidy cost + REDD+ inflow) in the total revenue <code>rtot</code> and as line <code>ne</code> of the revenue by policy (12e). Pre-defined scenarios: no change.</td>
+</tr>
+<tr class="odd">
+<td>1.9.52</td>
+<td>2026-11-14</td>
+<td><strong>Non-energy abatement shares from IPCC AR6 WGIII</strong> (user 2026-11-14: “Yes ipcc categories”): share abatable at USD100/tCO2e = the 2030 potential below USD100 (Ch. 12 Table 12.3) / 2019 emissions (Ch. 2 Fig. 2.12): agriculture 0.10, waste 0.29, land use 0.62 (was 0.2, 0.5, 0.5 placeholders); industrial processes out of scope (user): the row is off the page, share 0. Plan section 0c. Pre-defined scenarios: no change (no instrument set).</td>
+</tr>
+<tr class="even">
+<td>1.9.51</td>
+<td>2026-11-14</td>
+<td><strong>User-defined page narrower and simpler</strong> (interface feedback, TODO 000AA step 5): 15 columns (was 19): coverage table Sector one column narrower, Sub-sector two narrower; half panels 7 wide; inputs one column (F default); the subsidy and excise table 15 wide (one unit column, no gap); the non-energy table 8 wide. Fuel options by sector (user: coal is hardly used in transport, aviation uses kerosene / jet fuel): those cells not applicable (–), off for scenario 2 (aliases); the presets keep their coverage. Tab order: User-defined before Pre-defined. Output changes (scenario 2 only): 63 price-signal and after-tax-price codes of the switched-off cells (fuels those sectors do not burn); no quantity changes.</td>
+</tr>
+<tr class="odd">
+<td>1.9.50</td>
+<td>2026-11-14</td>
+<td><strong>Non-energy emissions by price instruments</strong> (user 2026-11-14; plan <code>plans/NonEnergy_MACC_proposal.md</code> section 0): page E1 per category (industrial processes, agriculture, waste, land use and forestry) a tax (USD/tCO2e on the remaining emissions), a subsidy per tonne abated (from the budget), Article 5 REDD+ payments (land use only), a start year and the years to full effect; the cut is the model’s output (<code>nec</code> = 1 - EXP(LN(1 - NeShare) x price / 100), shown on the page in the year of interest). Memos: tax revenue, subsidy cost, REDD+ inflow (<code>ghg.ntx</code>, <code>ghg.nsb</code>, <code>ghg.na5</code>; not yet in the fiscal totals) and the biogas the abated waste methane could supply for clean cooking (<code>ghg.bgs</code>, PJ). The eight cut measures and their illustrative implied prices removed. NeShare per category: indicative placeholders until sourced from IPCC AR6 WGIII. Pre-defined scenarios: no change (no cut before).</td>
+</tr>
+<tr class="even">
+<td>1.9.49</td>
+<td>2026-11-14</td>
+<td><strong>The third settings table, part 1</strong> (TODO 000AA step 3): the rows of the free-form Settings block that only repeated a setting (BaseYr, LastHist, PavMethod, SpotPow, OBREff, the SCC settings, …; 21 rows) are gone: their defined names, every formula and the texts that named them read the settings list’s cell (<code>restructure_settings</code>: SET_ALIAS); the block is 92 rows (was 113). Left in it: the values derived from the country and the data, PJperKtoe, and four small tables (step 3b). check_quick’s text-reference rule accepts the settings list. No model change.</td>
+</tr>
+<tr class="odd">
+<td>1.9.48</td>
+<td>2026-11-14</td>
+<td><strong>One settings table</strong> (TODO 000AA step 2; user 2026-11-14: “integrate the single column and the informational table into one table”): block ModelSettings (a mirror of the settings list: name, value linked, unit, description, source, default) folded into the settings list at the top of tab Settings, which gains its Source and Default columns; every formula, defined name (SetParam, SetVal, SetUnit, SetDesc: the list’s columns), validation and conditional format re-pointed (<code>fold_model_settings</code>); the block deleted. No model change.</td>
+</tr>
+<tr class="even">
+<td>1.9.47</td>
+<td>2026-11-14</td>
+<td><strong>User-defined page, quick wins</strong> (interface feedback of 2026-11-14, TODO 000AA step 1): row 2 white (no title bar under the page’s own title); Natural gas in the fuel tables; the ETS permit price chart removed; the coverage chart as stacked bars in the year of interest (carbon tax, ETS, feebates; sector groups stacked; new section 17 rows <code>cov_etg</code>, <code>cov_fbg</code>); chart keys smaller, on the right; existing subsidy and tax in dollars, two decimals, the unit after each; a column <strong>Price control now?</strong> (the block’s bucketed pass-through below 1); no master switches: ‘Allow phase-out of fossil fuel subsidies?’ (ConsSubPha, now derived: on if any line is ticked; presets converted: a line is ticked if the preset phased out and the line was in scope) and ‘Allow additional excise?’ (the lines decide); ‘Replace all excises with a carbon tax’ removed (off); the page’s illustrative defaults off. Output changes: only the line-scope indicators <code>csi</code> of scenarios without a phase-out (1 -&gt; 0; no effect).</td>
+</tr>
+<tr class="odd">
+<td>1.9.46</td>
+<td>2026-11-14</td>
+<td>Section 11c also exports TrModel and YearDistn for the Transport co-benefits module (since 1.9.34 settings, no longer rows of the scenario tab: the module’s build read them there and had stopped working; Transport-CB 0.1.1 reads them from FromMitigation). No model change.</td>
+</tr>
+<tr class="even">
+<td>1.9.45</td>
+<td>2026-11-14</td>
+<td><strong>Settings of the other modules through the FromMitigation interface</strong> (user 2026-11-14; ready for the unified workbook): new export block <strong>11c</strong> (rows <code>mset | module | setting</code>, the same value in every column; defined name ExportSet): the twelve Transport co-benefits parameters and TcbMode (read by Transport-CB 0.1.1), the VSL income elasticity source and value (for Air pollution; not read yet). <strong>Information settings wired</strong>: the energy price chart follows InfoPriceCurrency (LCU: x the exchange rate), the sector chart is the Effective carbon price (TECP if InfoEcpAdjust, else TCP); InfoPriceYear and InfoEcpYear are the Dashboard year; InfoEcpRenew removed (no model measure). Output Data: + TCP and TECP by sector group, the exchange rate. No model change.</td>
+</tr>
+<tr class="odd">
+<td>1.9.44</td>
+<td>2026-11-14</td>
+<td><strong>VAT normalisation</strong> (page A6: Normalise VAT?, start year, years, per fuel; was not read): section 1 rows <code>vatg</code> (general VAT rate of the year, VAT_WEO held after the last price year) and <code>vnf.&lt;fuel&gt;</code> (share of the gap closed, linear over the years); sector rows <code>vtn</code> = vnf x MAX(0, vatg - the fuel’s VAT rate) x (retail price before new policies net of VAT + new policies), added to the after-tax price <code>atp</code>, the VAT revenue <code>rvt</code> and the new revenue <code>rnew</code> (LAMBDA VATNORM); electricity through the power row <code>vte</code> (per kWh before VAT, in <code>pex</code>). The page’s VAT gap column reads the data (general rate - the fuel’s rate, last price year). Variables table room 1400 -&gt; 1600. Default inputs (no fuel normalised): no output change.</td>
+</tr>
+<tr class="even">
+<td>1.9.43</td>
+<td>2026-11-14</td>
+<td><strong>Existing electricity tax</strong> (page A6, Keep existing taxes? of electricity; was not read): section 1 row <code>xtf.ecy</code> (the switch x the excise replacement ramp, as the other fuels) and power row <code>xte</code> = -(year &gt; LastHist) x (1 - xtf.ecy) x MAX(txe, 0), added to the excise in the price before VAT <code>pex</code> (so the price, the excise revenue and its VAT follow). <strong>ETS offset price</strong> (page A3, was not read): offsets are used only while their price is at most the floor or last year’s permit price (<code>ets.ofs</code>, no circularity); new memo row <code>ets.ofc</code> (offsets bought x their price, USD m). Default inputs: no output change.</td>
+</tr>
+<tr class="odd">
+<td>1.9.42</td>
+<td>2026-11-14</td>
+<td><strong>User-defined page</strong> (user 2026-11-14): a gap column in the coverage table between the carbon tax fuels and ETS / Feebate (right labels one column narrower); the subsidy, excise and price-control table with label columns one narrower (fuel 2) and a gap between the subsidy and the excise parts (no room to repeat the labels on the right); <strong>B1 Use of revenues and recycling</strong> (the macro use of revenues, left) and <strong>B2 Green subsidies and targeted transfers</strong> (right), swapped; the ‘more options’ groups more obvious: a green boxed row ‘➕ More options (panels): click the + in the left margin’, the outline’s + on it. <strong>CBAM process emissions out of scope</strong> (the E1 table and its five inputs removed; process emissions later, with the non-energy approach). No model change: check_quick 0 output changes.</td>
+</tr>
+<tr class="even">
+<td>1.9.41</td>
+<td>2026-11-13</td>
+<td><strong>Master activation fixed</strong> (Unified: Subscript out of range: the Master’s module table still named the fill tab Outputs; it now takes the module’s FILL_SHEETS). <strong>Tabs</strong>: SCENARIOS-&gt;&gt; (was INPUTS) with <strong>Pre-defined</strong> (was Scenarios) and <strong>User-defined</strong> (was User Defined Scenario): the tab is built as Scenarios and renamed at the end (<code>rename_sheet</code>: formulas, names, validations, links). The chosen-policy row (ScenarioSelected, ’ - Carbon tax’ in every scenario) removed: Constants <code>ScnMain</code>. <strong>User-defined</strong>: panel titles back to the norm (light green, white), table headers bold black on white; advanced inputs in ‘more options’ bands, rows grouped and collapsed; one width for the identification values; no hyphenated headers; the subsidy, excise and price-control table shows the <strong>existing subsidy and existing tax</strong> of each line (last historical price year, per unit of the line: txoL x GJ per unit; negative tax = subsidy, shown positive). <strong>No input read from scenario 1</strong> (TODO; reference commit f6d0aeb re-applied): GovPriceControls per scenario (section 1, rows <code>pcs.&lt;price code&gt;</code>, read by txf and txfx), Inputs_prices pcc and Settings row 9 removed, unread scenario-1 copies removed (PsPass, PsAddEff, Inputs_ppar pass and extra_eff, Inputs_power pass and aeef, Inputs_ptech invest_permitted, invest_start and the NewInv helpers blanked), build guard; check_full adapted. check_quick: 0 output changes vs 1.9.40 (26 new codes: GovPriceControls, pcs; 2 gone: ScenarioSelected).</td>
+</tr>
+<tr class="odd">
+<td>1.9.40</td>
+<td>2026-11-13</td>
+<td><strong>UI feedback (user 2026-11-13).</strong> Tab <strong>User Defined Scenario</strong> (was Policy &amp; Settings): policies only, 19 grid columns (7 fewer), labels not merged, panel titles and table headers bold black on white (no light-green level), sections A Energy taxes, B Expenditure and transfers, <strong>C Power, D Road transport</strong> (own dark-green sections), E Industry, agriculture, land use, waste, efficiency; <strong>one coverage table</strong> (carbon tax by sector x fuel, kerosene and jet fuel one column (jet fuel for aviation), no biomass column (not taxed; emission factor 0), ETS and feebates one column each by the same 17 sub-sectors, the sub-sector repeated on the right; no group-level ETS inclusion or feebate ‘add’ tick: the sub-sectors decide); feebates under the carbon tax; <strong>subsidy reform, excises and price controls in one table</strong> (the same 14 fuel x sector rows); VAT and existing non-carbon taxes in one table by fuel; charts in a <strong>collapsible column group on the right</strong>, no panels; the illustrative price-breakdown and effective-carbon-price tables removed (their charts kept). <strong>Settings at the top of tab Settings</strong> (block SettingsUI: parts, groups, one row per setting; the settings typed in policy panels moved there); block ModelSettings below reads it. Manual Inputs: the ETS sub-sector, CBAM and feebate coverage blocks removed (set on the page). <strong>Tabs</strong>: Dashboard, INPUTS-&gt;&gt; (Scenarios, User Defined Scenario), OUTPUTS-&gt;&gt; (Comparison, Climate, <strong>Fiscal</strong>, <strong>Output Data</strong>), ADVANCED-&gt;&gt; (Cover, Settings, <strong>Manual Inputs</strong>, Mappings), CALCS-&gt;&gt;, OTHER MODULES-&gt;&gt;; content tabs one green, dividers grey; input tabs at 65% zoom. check_quick: 0 output changes vs 1.9.39 except scenario 2’s biomass coverage flags (<code>ctcov</code>, <code>ctcs</code> .bio, 1 -&gt; 0; no effect, emission factor 0).</td>
+</tr>
+<tr class="even">
+<td>1.9.39</td>
+<td>2026-11-13</td>
+<td>The page’s <strong>ETS information table reads the model</strong> (scenario 2, tab Outputs by code stem <code>mit.co2_cap</code>, <code>mit.co2_ets</code>, <code>mit.ets_p</code>; three years, editable in the table; the group column of the page’s scenario is the defined name <code>UI_GrpCol</code> on tab PolicyCharts). Distribution 0.6.19, MT 1.9.39, CPAT_latest 1.9.39 (with 1.9.37-1.9.38). check_quick: 0 output changes vs 1.9.38.</td>
+</tr>
+<tr class="odd">
+<td>1.9.38</td>
+<td>2026-11-13</td>
+<td><strong>ETS offsets in the model</strong> (page A2 <code>ETSOffsetShare</code>, plan section 4): section-1 rows <code>ets.ofs</code> = 1 + ETS on x share (the cap including offsets: cap = baseline covered x (1 + change) x ets.ofs) and <code>ets.ofp</code> = 1 / ets.ofs (the share met by permits: the revenue factor <code>ets.rf</code> x ets.ofp; offsets earn the government nothing). The offset price stays information (struck through). <code>version.json</code> 1.9.38. check_quick: 0 output changes vs 1.9.37 (presets: share 0).</td>
+</tr>
+<tr class="even">
+<td>1.9.37</td>
+<td>2026-11-13</td>
+<td><strong>User decisions of 2026-11-13 on the page’s policies.</strong> In the model (short section-1 rows): <strong>ETS floor after the target</strong> (<code>ETSFloorCont</code>: Linear continues the floor’s path, else flat; row <code>ets.flt</code>); <strong>existing non-carbon taxes by fuel and excise replacement</strong> (<code>ApplyExistingNonCarbonTax&lt;fuel&gt;</code>, <code>ExciseReplace</code>, <code>ExciseReplaceYear</code>: a factor per price line <code>xtf</code> = switch x (1 - replace x ramp to the target year) on the positive existing fixed tax, a wedge in the policy price); <strong>use of revenues</strong> (<code>RevUse</code>: Normal budget, Deficit reduction, Half recycled from tab Constants <code>RevUse|&lt;option&gt;</code>, and <strong>User-defined</strong> with <code>RevUseShare</code> %; row <code>fis.ru</code> scales the revenue-use table’s effect). Legacy-only ETS inputs <code>ETSAuctCont</code>, <code>ETSBehavioralAdjustment</code> are information (legacy 468 holds the auctioned share / never reads the adjustment). Non-energy cuts: emissions only, an <strong>implied carbon price</strong> column (tab Constants <code>ImpliedCP|&lt;measure&gt;</code>, illustrative; a major decision left to the user). The page’s <strong>information charts read the model</strong> (tab Outputs by code stem, scenario 2, the Dashboard’s year): carbon price (effective), carbon-tax coverage by sector, ETS permit price, energy prices by component (supply cost, existing taxes and VAT, new policies), effective carbon rate by sector. Master: P1 is defined in the main CPAT (tab Policy &amp; Settings): Sync skips it, a run reads it there. check_quick: 0 output changes vs 1.9.36.</td>
+</tr>
+<tr class="odd">
+<td>1.9.36</td>
+<td>2026-11-13</td>
+<td><strong>New policies of the page in the model</strong> (user 2026-11-13: “incorporate the new policy functionality; don’t complicate the formula complexity”). Section 1, short formulas: <strong>non-energy cuts</strong> (industry, agriculture, LULUCF, waste; each measure its cut and target year, linear from the last historical year; <code>nem</code>, <code>nec</code>; section 14 rows <code>ghg.cut</code> in the totals ghg.all and ghg.inc, positive emissions only); <strong>phase-out of existing carbon pricing</strong> (carbon tax and ETS: start year, years; <code>xph</code> on the existing-pricing factor); <strong>ETS price floor</strong> (start and target, linear, flat after; the tax-equivalent price reads MAX(price, floor)); <strong>ETS share of sector</strong> (by group: the effective coverage); <strong>each row’s own years</strong>: consumer subsidy phase-out by price line (<code>csp</code>, policy scenarios), fuel price reform by line, feebates by sector. 26 inputs of the page no longer struck through (77 left: plan section 4). check_quick: 0 output changes vs 1.9.35 (238 new codes); functional test: an agriculture cut of 20% by 2030 cuts 9.5 MtCO2e, an ETS floor of 100 sets the tax-equivalent price to 90.9.</td>
+</tr>
+<tr class="even">
+<td>1.9.35</td>
+<td>2026-11-13</td>
+<td><strong>Policy &amp; Settings page and the new policy vector</strong> (user 2026-11-12, plan <code>core/plans/policy_ui/Policy_UI_Proposal.md</code>, stage 6). New front tab <strong>Policy &amp; Settings</strong>: one page for the user-defined scenario (policy part: scenario 2, column H of tab Scenarios, every input of that column reads the page) and for every setting (settings part: overarching, mitigation, power, transport, distribution, air pollution; block ModelSettings and TransportParams read it). Levels: title dark green, POLICY / SETTINGS blue, parts dark green, panels light green, headings bold underlined; inputs lemon, settings kept in a policy panel pale blue, linked settings grey with a link icon; switches are Excel 365 checkboxes; inputs the model does not read yet greyed and struck through; charts by the Dashboard’s helpers (illustrative numbers, the carbon price and ETS floor live). <strong>Tab Scenarios is the new policy vector</strong>: the page’s policy inputs in page order (bands and panels as the page), the superseded legacy rows deleted (no backward compatibility of the policy vector), rows 1-16 as before; below, the model interface: the legacy quantities the model still reads, derived rows <code>&lt;name&gt;.m</code> of the same column (and helper rows for one start or target year from several). <strong>Carbon tax coverage is the full cartesian product</strong>: one input per sector x fuel (17 x 9, <code>CTCov_&lt;sector&gt;_&lt;fuel&gt;</code>), read by the model (section 1 rows cv, sector coverage sc = their largest, the fuel’s share cs = cv/sc in the carbon tax, power and coverage rows); the fuel and sector switches (MCov*, CTaxCoversBiomass) removed. The settings column keeps its order; the settings the page adds are at its bottom. The presets keep their legacy definitions, converted (<code>policy_ui/policy_vector.py</code>); the build asserts the model reads the same values for every preset. check_quick: 0 output changes vs 1.9.34 (18 coverage codes gone, 612 new).</td>
+</tr>
+<tr class="odd">
+<td>1.9.34</td>
+<td>2026-11-12</td>
+<td><strong>Policy and settings separated (user 2026-11-12; plan <code>core/plans/Settings_policy_split.md</code>).</strong> MTInputs split at the line of legacy 468 (row 269 <code>NewInvBioYear</code> / row 270 “Sources for key inputs”), legacy kept as it is: tab Scenarios holds the policy rows 8-269 (unchanged) and the prototype’s policy rows directly below (now rows 271-378); tab Settings opens with block <strong>Model settings</strong>: legacy rows 270-414 in legacy order (row N at block row N-265), then the settings the prototype adds (ModelForm and the former global rows 529-560 of Scenarios), one value each for every scenario (names SetParam, SetVal). Every reader of a setting re-pointed (Mitigation section 1, lookups by name, defined names, Variables); the build asserts no setting is read on Scenarios. Data sources and uncertainty adjustments are global. Tidy <code>xai_mtinputs.csv</code> regenerated on 468 rows. check_quick: 0 output changes.</td>
+</tr>
+<tr class="even">
+<td>1.9.33</td>
+<td>2026-11-12</td>
+<td><strong>The WDI-filled countries with an energy balance run</strong> (TODO 000r, from the 1.9.32 country check): the methane source share of a country without fossil activity in the base year is the input share (American Samoa, Greenland: was #DIV/0!); a country without a GHG-inventory row reads 0 for it (Curacao: was #N/A; Default data check <code>ghg_inventory</code>). check_master rewritten for the current MT; check_unified on the 1.9.27+ layout. Distribution 0.6.14 (cut from 1.9.33). check_quick: 0 output changes vs 1.9.31.</td>
+</tr>
+<tr class="odd">
+<td>1.9.32</td>
+<td>2026-11-11</td>
+<td><strong>Total Carbon Price and Total Effective Carbon Price (plan 000z).</strong> Section 17: TCP (<code>tcpe</code>) and TECP (<code>tecp</code>) by sector group and in all, USD per tCO2: the price signal per tonne net of VAT averaged with weights of scenario 1 in the same year (TCP: fossil CO2; TECP: the emission cut from a uniform 1 USD/tCO2 tax, <code>tecpw</code>); a uniform 1 USD/tCO2 tax adds 1 to both. Every fuel block has three new rows: supply cost <code>tsc</code>, price signal <code>tsig</code>, TECP weight <code>tw</code> (CPAT elasticity x EF / M, M the logarithmic mean of supply cost and after-tax price by default; Constants <code>TECPWeight</code> 1-3 and <code>TECPFloor</code>); power by the ETS semi-elasticity (<code>tsigp</code> by generation fuel). LAMBDAs BLOCKSUPPLY, SIGNALTONNE, CUTWEIGHT. No existing output changes. <strong>Division guards (TODO 000r):</strong> the road model’s range anxiety holds the charging-station ratio at 1 unless both years have stations (the WDI-filled countries’ #DIV/0!); 36 LAMBDA bodies guarded, plain formulas generated from them; unguarded rows 1,206 -&gt; 149. Distribution 0.6.13: urban and rural rows read the overall survey rows where a survey has no urban or rural split. Legacy comparison in the legacy units (<code>xai_mtoutputs_map</code> factor). check_quick: 0 output changes vs 1.9.31.</td>
+</tr>
+<tr class="even">
+<td>1.9.31</td>
+<td>2026-11-11</td>
+<td><strong>Improvements document (user).</strong> Tabs: Dashboard, Comparison, <strong>Climate</strong> (Climate Diagnostic) and the new <strong>Macro-Fiscal</strong> (Macro-Fiscal Diagnostic: macroeconomic and macrofiscal band, explicit subsidies, import dependence, revenue, growth, effective carbon rate, trade balance); Version renamed <strong>Cover</strong>, colour key above the version log; About table Topic, Text, Category; Variables without Code suffix/end. Legacy fuel and generation colours; every user input lemon (light green retired). Stacked charts every 2 years, axis labels at 270 degrees. Revenue: “Additional Revenue” (% of GDP) and “Additional Revenue By Fuel” on Dashboard and Comparison; MT revenue chart “Additional Revenue”, % of GDP or USD bn chosen in its title (lemon); MT tab Version renamed Cover. Scenarios: C and E-F ungrouped, short header. Data sections: band and heading line across every column (helpers included), every column labelled, numbers 8pt with 0 decimals at 1,000 or more, else 1. Climate and Macro-Fiscal row 3 as Dashboard. Energy prices by fuel chart taller. Unifier and MT VBA link both diagnostic tabs. Docs URL https://cpmodelai.github.io/docs/. User decisions 2026-11-11: register kind <strong>MD</strong> (major difference: deliberate, bug-like differences from legacy; MD1-MD9); countries the WEO does not cover get GDP, growth, population and the current account from WDI (18 countries; MD1); public Prices_dom: VAT above 40% capped (MD2), Eurostat gas prices where the IMF has no retail data (households and industry); licences confirmed; Dashboard row-4 labels as Comparison’s. 000t: licence column, cached baseline from 468 on Default, WEO aliases PSE/XKX; 000s: price checks. Egypt outputs unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.9.30</td>
+<td>2026-11-11</td>
+<td><strong>Colleague’s review, legacy 468 only, electricity externalities, user decisions.</strong> Legacy 465, 459, 456 deleted: the shell is 468, tables without a version, extracts on 468, a legacy results table from the user’s recalculated 468 (Default) and <code>checks/legacy_compare.py</code>. Views: the household chart’s year from Scenarios YearDistn (or “No household survey”); Scenarios inputs lemon, row 4 explained; stacked charts every year; column labels repeated on every data block and section band; scenario short names on the data rows; revenue as % of GDP (scenarios table, Revenue gain chart); Comparison: power generation by source vs baseline; Year of Interest picker larger; Dashboard data checks (row 3). Model: electricity carries the climate and air-pollution costs of the power fuels per kWh delivered (issue I164; I108, I121 closed); other oil products in the efficient prices and the price charts; population as legacy 468 (I154) and agriculture/waste methane as legacy (I153) replicated. The unified workbook renamed <strong>CPAT_latest</strong>. Checks: numeric literal (CHAR(LineFeed)) and Version widths fixed; unguarded-division audit; <code>data/scripts/check_edition_data.py</code>. L241 0.8 for now (I165).</td>
+</tr>
+<tr class="even">
+<td>1.9.29</td>
+<td>2026-11-10</td>
+<td><strong>Previews, user 2026-11-10</strong> (Unified and MT only until the full release). Dashboard: energy prices and externalities side by side, half width, the end-user price a black diamond and the efficient price a red diamond on both; selectors 4 columns over the six tiles (equal widths); the scenarios table with the Baseline (levels) and every scenario shown; a legend in every chart over time (legend names, tab Scenarios row 3); the same plot depth in both chart rows; co-benefits and net welfare greyed with a not-real-data warning, welfare legend in two columns; pickers without the MT’s run columns; a fuel not used shows 0, not -100%. Diagnostic: equal tiles. Comparison: header rows 4-6 and the key-results table as tables (one font, grid, two-line headers); GDP legend short (PIT, Net). Scenarios: every preset holds its carbon price after the target year (ExtendCarbonPriceBeyondOutro No; Package A kept rising); the MT takes the presets from the builder. Data sources: Default (the default edition, local repository) and Online (SharePoint). Version logs: the first and the latest version shown. One MT file.</td>
+</tr>
+<tr class="odd">
+<td>1.9.28</td>
+<td>2026-11-10</td>
+<td><strong>Dashboard, Diagnostic and Comparison adjustments</strong> (user 2026-11-10). Dashboard: the country and scenario boxes one column narrower (5), scenario 1 one column left (H..L, wider), scenario 3 one column left, scenario 4 two; <em>Year</em> renamed <strong>Year of Interest</strong>; energy prices by fuel and sector as <strong>one figure</strong> across the Dashboard (legacy picture: liquid fuels, coal, natural gas, electricity, each its own unit axis and sub-title; one legend line), shown; the externalities in the same design, collapsed under it. Diagnostic: <em>Energy prices by fuel</em> without LPG, the legend in two columns (each fuel’s dashed baseline to its right). Comparison: over time in the order carbon price, CO2 emissions, revenue, GDP; the lower row <strong>Total carbon price change</strong> (new, by component vs the baseline), emission reductions, revenue gain by fuel, GDP impact decomposition (one panel, was two); the key-results changes green up, red down (was good/bad by indicator). Distribution 0.6.10 unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.9.27</td>
+<td>2026-11-10</td>
+<td><strong>Tab groups and one Version tab</strong> (user 2026-11-10). Mitigation and Unified: front tabs in three groups behind dividers, <strong>GRAPHS-&gt;&gt;</strong> (Dashboard, Diagnostic, Comparison), <strong>I-O-&gt;&gt;</strong> (Scenarios, Outputs, Version; <code>/</code> is not allowed in a tab name), <strong>CALCS-&gt;&gt;</strong> (Mitigation; Unified: Distribution); <strong>INPUTS-&gt;&gt; renamed SETTINGS-&gt;&gt;</strong>; <em>Scenario comparison</em> renamed <strong>Comparison</strong>; Dashboard: the pickers of scenarios 3-4 back in the top row beside the country and scenarios 1-2 (the collapsed grey section of 1.9.5 removed; scenarios 3-4 shown while group 3 is live); <strong>one year picker</strong> on the Dashboard (top row, <code>DashYear</code>) feeding the Dashboard, Comparison (its picker now shows that year) and Diagnostic; Diagnostic <em>Energy prices by fuel</em>: the dashed baselines left out of the legend (6 entries, was 12); Dashboard <em>Current situation</em> and Diagnostic <em>Headline diagnostics</em> tiles centred; Comparison <em>GDP impact decomposition</em> axis to 2 decimals (was 1); the Cover and <em>Docs &amp; Versions</em> merged into one tab <strong>Version</strong> (the Cover on top, formulas and names re-pointed by the merge; the option buttons there). MT: <em>Version Control</em> renamed <strong>Version</strong>, <em>Scenario comparison</em> renamed <strong>Comparison</strong>, <strong>Live scenarios 4 by default</strong> (was 2). Distribution 0.6.10 unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.9.26</td>
+<td>2026-11-10</td>
+<td><strong>The MT cut down; the variable-width price chart removed</strong> (user 2026-11-10). Dashboard: the variable-width energy price chart (1.9.15) and its data rows removed (“this graph doesn’t really work”); the grouped price and externality rows move up. MT: tab <em>Settings and Macros</em> (was <em>Activation and Macros</em>) with four macros, Activate Unified, Update data, Sync scenarios, Estimate run time; Run scenarios stays on the Dashboard; new tab <em>Version Control</em> (the modules and the version log); removed: Activate all and the separate modules, Distribution from Mitigation, Build unified CPAT, the real-data copy (CopyPropData_*, tab Real data log, <code>check_copyprop_mt.py</code>), Send/Get scenario, Store live scenarios, the indicator and results buttons, ETS goal seek, Achieve NDCs (72 VBA procedures). Data sources: the real data from one SharePoint row and one local file (<code>../Prop_Data/data/Full01/legacy_xlsx/</code>), replacing Data repository and SharePoint. Distribution 0.6.10 unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.9.25</td>
+<td>2026-11-10</td>
+<td><strong>Built from data edition Open02e</strong> (user 2026-11-10: the default edition of <code>data/editions.csv</code>): public tables; energy balances rebuilt from EnergyCons (model-derived from the real data) and public EIA supply data; Prices_dom public; IO_GTAP and HHSurvey real for Egypt, Morocco and Libya only. No BaselineCO2 shipped with Open02e (EFCalib = 1 where no stored baseline). Distribution 0.6.10.</td>
+</tr>
+<tr class="odd">
+<td>1.9.24</td>
+<td>2026-11-07</td>
+<td><strong>Public02 balances from Egypt by GDP</strong> (user 2026-11-07): every country’s energy balance = Egypt’s (Public01) x GDP ratio (<code>data/scripts/scale_balances_from_egypt.py</code>; each country keeps its own unit text); BaselineCO2 regenerated (187 countries). 22-country smoke test: no error value in Mitigation or Outputs for any; Distribution clean where a full survey exists (Nigeria, Ethiopia: none; Germany: no urban/rural split). check_views, check_unified PASS. Distribution 0.6.9.</td>
+</tr>
+<tr class="even">
+<td>1.9.23</td>
+<td>2026-11-07</td>
+<td>Superseded on the day: the scaled balances took Egypt’s unit text (gwh) and made a second, blank electricity-output row for some countries (Liberia: base-year generation 0, #DIV/0!). Not on main.</td>
+</tr>
+<tr class="odd">
+<td>1.9.22</td>
+<td>2026-11-07</td>
+<td>Public02 household energy shares rescaled with one factor per country (deciles keep their differences; 1.9.15 made every decile the same). Distribution 0.6.7. check_views, check_unified PASS.</td>
+</tr>
+<tr class="even">
+<td>1.9.21</td>
+<td>2026-11-07</td>
+<td>Variable-width chart: the plot rows leave the edge cells empty (no #N/A). Distribution rebuilt on Public02 (0.6.6). check_views, check_unified PASS. Not on main (superseded by 1.9.22).</td>
+</tr>
+<tr class="odd">
+<td>1.9.20</td>
+<td>2026-11-07</td>
+<td>The Dashboard’s efficient-price cost rows read <code>mit.cost.&lt;sector&gt;.&lt;fuel&gt;.&lt;part&gt;</code> (were not found: every baseline cost #N/A, the externality bars 0, the price stack split wrongly; found by check_views). check_views: a stacked chart whose line is the efficient price is not a total.</td>
+</tr>
+<tr class="even">
+<td>1.9.19</td>
+<td>2026-11-07</td>
+<td>Distribution PIT proportional compensation guarded against a zero baseline PIT (#DIV/0! for Egypt on Public02); Cover baseline-CO2 flag shortened (formula limit). check_quick PASS, data tests 21/21, Coded CPAT 70/70.</td>
+</tr>
+<tr class="odd">
+<td>1.9.18</td>
+<td>2026-11-07</td>
+<td><strong>Every country gets its stored baseline; price chart complete</strong> (user 2026-11-06, no full checks). Sheet BaselineCO2 holds 187 countries from Public02 (Coded CPAT <code>build_baseline_co2.py</code>, now with fixed-point rounds for countries with existing carbon pricing; TODO 000q). Price stacks split existing carbon pricing (tax + ETS, one model row) from excise/VAT; the variable-width chart shows the gap to the efficient price and the under-pricing in USD m per bar and in total. MT 1.9.18: LinkDashboards links the Diagnostic household energy rows by fuel.</td>
+</tr>
+<tr class="even">
+<td>1.9.17</td>
+<td>2026-11-06</td>
+<td><strong>Liberia’s household recycling</strong>: Distribution’s household consumption share of GDP falls back to <code>ConsGdpDefault</code> (75%) where WDI has none (Liberia: every % of consumption result, the recycling bars and the net change were #N/A).</td>
+</tr>
+<tr class="odd">
+<td>1.9.16</td>
+<td>2026-11-06</td>
+<td>Public02: ASPIRE and WHOCooking in full (non-proprietary; were Egypt only: no targeted transfers outside Egypt). Dashboard household chart axis 2 decimals.</td>
+</tr>
+<tr class="even">
+<td>1.9.15</td>
+<td>2026-11-06</td>
+<td><strong>Variable-width energy price chart</strong> (Dashboard, USD/GJ, width = baseline consumption); the fixed-width price and externality rows grouped and hidden; Diagnostic household energy in five carriers and dashed baselines under the chosen scenario’s prices; Public02 household energy shares rescaled to 4-10% (were ~50%: direct effect -15 to -35%). Hotfix: the chart’s value axis crossed a non-existent axis (Excel repaired the file and removed the Dashboard drawing). FORMULA_HARD 120.</td>
+</tr>
+<tr class="odd">
+<td>1.9.14</td>
+<td>2026-11-06</td>
+<td><strong>Every country on Public02, Liberia first</strong> (user 2026-11-06, quick release for a meeting; no full checks). Methane totals ConsGas/ConsCoa/ConsBio follow BalancesOrConsumption (Balances by default: the model runs with EnergyCons empty); BaselineCO2 lookups give 0 for a country without stored rows (no ETS baseline or methane calibration; flag on the Cover); transport distance per vehicle unchanged when a cost or income ratio is &lt;= 0 (was #NUM! on random data). Dashboard: two new rows, energy prices projected (chosen policy) vs efficient, and externalities in the baseline, by fuel</td>
+</tr>
+<tr class="even">
+<td>1.9.12</td>
+<td>2026-11-06</td>
+<td><strong>The full checks of 1.9.8-1.9.11, and their fixes</strong> (user 2026-11-05: “do the full fixes right at the end”). Dashboard <strong>revenue by fuel</strong> now adds up to its diamonds (the fuels burnt in power generation, producer subsidies and the methane fee were missing, about 3 bn for Egypt): each fuel in final use and in power, electricity, Other; the same parts on Scenario comparison (stacked, with the total) and the Diagnostic; Outputs rows <code>rfg.pow.&lt;fuel&gt;</code>, <code>rpsu.all.all</code> (new rows, no output code changed). TCP component renamed <strong>Fuel excise / subsidy equivalent</strong> (legacy 468 TCP counts subsidies). <strong>M27</strong> fixed (IEA past its data NA). Diagnostic household energy row without dummy values. <code>legacy_csv.py --save</code> writes only the changed tables. Checks fixed or added: <code>check_views.stack_totals</code>, <code>check_quick</code> zero-column INDEX guard, <code>check_full</code> income-factor reference (1.9.10 population), <code>check_allcountry</code> (one pass; it took hours on the 1.9.8 table extents), <code>check_unified</code> and <code>check_master</code> (the 1.9.11 Distribution mark), data test of <code>save_to_tidy</code>. LibreOffice render faults of Scenario comparison: the chart XML is right, recorded for the Excel check. Output codes vs 1.9.11: 0 changed. <strong>Hotfix (user’s Excel, same day):</strong> “Syntax error” in CpRunCopy: the variable <code>spc</code> (<code>Spc</code> is a VBA keyword; LibreOffice accepts it) renamed <code>spcCode</code> in the MT and CopyProp v2; the MT 1.9.12 files rebuilt in place (VBA only); <code>check_quick</code> now checks declared VBA names against the Excel keywords (NORMS 3h.9).</td>
+</tr>
+<tr class="odd">
+<td>1.9.11</td>
+<td>2026-11-06</td>
+<td><strong>Dashboard redesign</strong> (user 2026-11-05): five charts a row on a 34-column grid, two rows; row 1 the scenarios over time (carbon price, energy price impacts, revenue gain, GHG vs the pledge, GDP growth) with one legend line of cells (no blank legend entry for hidden scenarios 3-4); row 2 one policy scenario chosen in its band (total carbon price by component, household impacts by decile from Distribution, revenue change by fuel, co-benefits by cause, net welfare by component; stacked bars, the total as diamonds); no dummy data left on the Dashboard; deaths labelled annual or cumulative. <strong>Scenario comparison:</strong> GDP impact decomposition (stacked by scenario; growth projection post reforms). <strong>Fixed:</strong> #N/A in the first year of the growth rows (user: Dashboard H112:H115; also Diagnostic H78:H79); new <code>checks/check_views.py</code> (in check_quick): no view cell shows an error value. <strong>MT:</strong> activation saves <code>&lt;name&gt;_latest-2s/-3s/-4s.xlsb</code> and works on the last one activated; CopyProprietaryData in the MT (Real data (proprietary), tab Real data log). Register M27 (IEA prices past their data), DOC17 codes map; Public02 workbook and manifest rebuilt. <strong>No output code changes</strong> (15,118 shared with 1.9.10). Unified 1.9.11, MT 1.9.11; Distribution 0.6.5 unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.9.10</td>
+<td>2026-11-06</td>
+<td><strong>Legacy 468</strong> (user 2026-11-05; no 1.9.9): the changes since 465 listed from a formula diff (<code>plans/Status_1.9.10.md</code>). <strong>Adopted:</strong> the population of the macro series follows legacy 468 row 428 (WEO to 2025, UN WPP growth from <code>LpUnFromYr</code> = 2026; L20 as 468 fixed it): Egypt population of the macro series 2041 134 (was 185) million, so GDP per capita (the income factor of power demand) is higher; <strong>2,855 of 15,118 output codes change, from 2027</strong>, all through power demand: Egypt 2040 electricity demand -2.3%, final energy -2.2%, CO2 -2.1%, GHG -1.4%, power capacity -2.0%, and the power, fuel, emissions, revenue, subsidy, air-pollution and GDP-effect rows that follow; 2030 within 0.1% (the NDC rows, which hold the 2030 BAU in every year, -0.05%). Tab Scenarios on the 468 MTInputs rows (policy rows above the settings; new row HealthBurdenMethodology, not read; layout only). <strong>Fixed:</strong> M26, Distribution’s most-used cooking fuel n.a. for a country without WHOCooking data (was #N/A in every direct effect; no Egypt change). Register: the CPAT team’s fixes in 466-468 (L13, L14, L20, L24, L62, L63, L84, L115; L68, L69, L95 in part; <code>fixes/check468/</code>), new legacy bug L235, issue I154 (the GHG, transport and distribution population: for the user), LegacyDiff 92-95. Checks: <code>check_legacy468.py</code> (new), <code>check_regional.py</code> (+ WHOCooking). Distribution 0.6.5, Unified 1.9.10, MT 1.9.10.</td>
+</tr>
+<tr class="odd">
+<td>1.9.8</td>
+<td>2026-11-06</td>
+<td><strong>Legacy 468 data</strong> (user 2026-11-05): EF_PM shipped with every country (not proprietary; was the country and the regions), ASPIRE and WHOCooking in full; the tables of the copy macro CopyProprietaryData v2 (Balances, EnergyCons, Prices_dom, EF_PM, IO_GTAP, HHSurvey, ASPIRE, WHOCooking) at their full extent (legacy 468 + at least 20%; Balances 9,600 rows, was 9,000), last on their tab, outlined, named <code>DataExtent_&lt;tab&gt;</code>; Prices_dom with 468’s columns (checked cell by cell) and its 1,100 country-years; IO_GTAP falls back to the GTAP region (<code>DGtapCode</code>, legacy Mapping; Liberia xwf), EF_PM to the World Bank region (Liberia ssf), <code>checks/check_regional.py</code>; Update data loads every IO_GTAP row. Distribution 0.6.4. Results unchanged (0 output codes change). Quick checks only (full set: 1.9.12).</td>
+</tr>
+<tr class="even">
+<td>1.9.7</td>
+<td>2026-11-04</td>
+<td><strong>The unified workbook built with every full release and activated by default</strong> (user: the MT’s merge, Build unified CPAT, crashed Excel): <code>unified/releases/CPAT-AI-Unified_v1.9.7.xlsx</code> and <code>unified/CPAT-AI-Unified_latest.xlsx</code> (<code>unified/build_unified.py</code>: Mitigation with Distribution inside, FromMitigation reading section 11a live, the dashboards’ decile rows reading Distribution, shipped to 2035 with stored values, linted; <code>unified/check_unified.py</code>). MT: <em>Activation and Macros</em>, Activate: Unified (default) / Separate modules; Activate all with Unified activates the unified release as Mitigation and its Distribution and saves <code>active_workbooks/CPAT-AI-Unified_latest.xlsb</code>; Run scenarios, Send/Get scenario, the stored results, the goal seeks and Update data (both modules’ links) work on it; Build unified CPAT kept as the fallback for separate modules; tab Indicators the front tabs’ green. Distribution 0.6.3 unchanged. Results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.9.6</td>
+<td>2026-11-04</td>
+<td>Fixes from the full checks of 1.9.5 (NORMS 5b0): the view tabs give #N/A for an error or a text read too (not only a blank); scenario groups found by header up to 16 (was 10: groups 11-15 pasted by hand read blank in Outputs); the label of the group check no longer overwrites the 11th scenario label of the Dashboard pickers (since 1.9.2); <code>check_full</code> aligned with 1.9.0-1.9.5 (rppre’s first column, the ecr rows, the paste note, Scenarios row 4). Distribution 0.6.3, MT 1.9.6. Results unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.9.5</td>
+<td>2026-11-04</td>
+<td><strong>The first-column rule</strong> (user: “the first column different from ongoing columns … IF statements only in the zones after the first column”): each Mitigation row’s first year column (the base year) its own formula, no IF; every later year column one formula (R1C1), an IF only after LastHist; the 1.7.1 workarounds undone (no base-year flag in row 2; fuel use <code>enel</code> reads the energy balance in its first column, no parameter f0 in G; row 14 the GDP growth rate again; <code>gdpg</code> 0 in its first column); <code>check_quick</code> checks columns 2..N and fails a year-column test of BaseYr. <strong>Scenarios 3-4 off the main Dashboard</strong>: their pickers in a grey section under the main ones, grouped and collapsed; charts, legends and the scenario table show the baseline and scenario 2 until it is opened or group 3 is live (the MT’s activation opens it from 3 live scenarios). <strong>The views robust to a blank helper</strong> (user’s Excel: Scenario comparison all #N/A or 0 after groups pasted by hand): #N/A unless the group column is a number; new checks in <code>check_master</code> (views after each activation and the unified build) and <code>check_paste</code> (aligned, one column off, Outputs too). <strong>Bars</strong>: a solid fill per series and invertIfNegative off everywhere, an <code>excel_lint</code> rule. <strong>The Master renamed MT</strong> (Multiscenario Tool: <code>CPAT-AI-MT_latest.xlsm</code>, activated <code>CPAT-AI-MT.xlsb</code>); tab Activation and Macros (was Additional macros and settings) with Activate all and its settings, Update data and its settings; the Dashboard keeps Run scenarios. Unified CPAT: the sheet-level external name copies also removed through each copied tab’s Names (tested by <code>check_master</code>, which now makes them as Excel does). Distribution 0.6.2. Results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.9.4</td>
+<td>2026-11-04</td>
+<td>Quick build, no checks run: Outputs groups 3-4 ship to the last year (hand-pasted groups 3-4 read to 2041); negative bars keep their colour (invertIfNegative off, ui_bars); unified CPAT deletes the sheet-level copies of names that Worksheet.Copy leaves pointing into the distribution file. Checks run on 1.9.5.</td>
+</tr>
+<tr class="even">
+<td>1.9.3</td>
+<td>2026-11-04</td>
+<td>Quick build of the 1.9.2 work for the user’s meeting, no checks run (see 1.9.2).</td>
+</tr>
+<tr class="odd">
+<td>1.9.2</td>
+<td>2026-11-04</td>
+<td><strong>Prices_dom in the legacy column layout</strong> (user spec <code>bugs_and_legacy/reference/DomPricesColumnSpec_legacy.csv</code>): 141 columns A:EK (was 99), the info columns (supply-cost source, retail-price reliability and source; electricity tax flag) restored from the legacy shell, numeric values the edition’s own (Public01 perturbed, Public02 randomized), in the tidy tables (<code>data/scripts/prices_dom_layout.py</code>), the data workbooks (header bands in rows 1-4), the legacy copies and the shipped tab; the model reads by code, results unchanged; the data link 141 columns. <strong>Scenario groups found by their header</strong> (user report: groups 3-4 pasted one column off showed shifted years and names “0”): Outputs, Dashboard, Scenario comparison and Diagnostic read the n-th group where its <code>Scenario: output code</code> header is (Cover <code>MitGrp</code>, <code>OutGrp</code>; Outputs row 2), Distribution the Mitigation group of its scenario; <code>GroupCheck</code> names a misplaced group in red on the Dashboard and Scenario comparison; the band of section 0 says which columns to copy and where to paste; row 5 shows <code>scenario n</code>. <strong>Presentation:</strong> the four core scenarios BASE, P1 carbon price $20, P2 Package A, <strong>P3 carbon price $50</strong> (Package B, the ETS, only an extra P4 of the Master’s table); short labels (Baseline, Carbon tax $20, Tax to $50 + feebates, Carbon tax $50; ETS power + industry) at most 28 characters, checked on Scenarios row 4, in pickers, legends and tables, the full name on a grey line under each picker and comparison header; the Master’s run columns grouped and collapsed. Results unchanged but scenario 4. Distribution 0.6.1, Master 1.9.2.</td>
+</tr>
+<tr class="even">
+<td>1.9.1</td>
+<td>2026-11-04</td>
+<td><strong>The unified CPAT</strong> (plan <code>plans/Unified_CPAT_plan.md</code>): the Master’s <strong>Build unified CPAT</strong> (Additional macros and settings, Activation) makes <code>active_workbooks/CPAT-AI-Unified_latest.xlsb</code> from the activated mitigation and distribution workbooks: the Distribution tabs inside the mitigation workbook (formats and tab colours kept, one colour per tab group), their formulas re-linked to its own tabs, FromMitigation reading section 11a live (no update step), one Distribution group per live scenario, the Dashboard’s household-decile chart and tile and the Diagnostic’s household energy chart reading Distribution (were dummy data); no external link. <strong>Distribution 0.6.0</strong>, cut from Mitigation 1.9.0 (0.5.1 was cut from 1.3.1): each group’s scenario number reads FromMitigation. Master: module table row Unified; <code>check_master</code> builds it with 2 and 4 live scenarios and compares it with the Distribution release fed by the activated Mitigation. Results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.9.0</td>
+<td>2026-11-03</td>
+<td><strong>Two dummy blocks replaced by model values</strong> (<code>plans/Dummy_data_sources.md</code> blocks 3 and 2): the <strong>effective carbon rate by sector</strong> (section 17, <code>ecr.&lt;sector&gt;.all</code> for transport, buildings, industry, other, power: revenue net of subsidies of the sector per tonne of its energy CO2; their CO2-weighted average is <code>ecr.all.all</code>) feeds the Diagnostic chart; <strong>averted deaths from ambient PM2.5, interim</strong> (section 18: <code>vsl</code> = <code>VslGdpMult</code> (160) x real GDP per capita, <code>avd</code> = value of averted PM2.5 / <code>vsl</code>) feed the Dashboard’s deaths chart and Health tile, cumulative, labelled interim. Master: “Newer Master available: <version>” on the Dashboard (<code>CheckNewerMaster</code>); the tracked latest Master moves to <code>excel_ai/master/</code>, and Activate all, run from outside <code>active_workbooks/</code> (now git-ignored), first saves the Master there as <code>CPAT-AI-Master.xlsb</code>. Opening speed: <code>NAMED_XREFS</code> (cross-sheet references through names) and <code>SHARED_RUNS2D</code> (two-dimensional shared formulas) built, off (identical values; for an Excel timing). Other results unchanged (14 new output codes, 0 changed). Coded CPAT ports the 7 rows.</version></td>
+</tr>
+<tr class="even">
+<td>1.8.1</td>
+<td>2026-11-03</td>
+<td><strong>Tidy release, no model change.</strong> Master: the <strong>ETS goal seek</strong> keeps its method (the user’s to decide) with safeguards: a step moves a price by at most a factor 2, the best iterate is kept and put back if the run ends worse, and the gap reached is noted (Additional macros and settings, <code>DBEtsNote</code>); why it does not converge and the options are in <code>core/plans/ETS_goal_seek_notes.md</code> (with a tested per-year solver left as an option). <strong>Achieve NDCs</strong> run by the Master check and says when its iterations run out. Checks: <code>check_full</code> repaired (jet fuel’s supply price, a stale lookup since 1.8.0); <code>check_addfuel</code> no longer writes the module’s <code>tabs.json</code>. Docs: the Word documentation ends with the verification appendix (the full check); <code>core/plans/Shared_formulas_friends.md</code> (shared formulas for equivalent rows that are not side by side: measured, recommended, not built). Results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.8.0</td>
+<td>2026-11-03</td>
+<td><strong>A fuel is added in one place</strong> (TODO copy-paste stress test): <code>FUELS</code> with <code>PRICE_FUEL_OF</code> (its price build-up) and the new <code>DATA_FUEL_OF</code> (its data rows); the Inputs lookups, the external-balance groups and every total follow it; <code>checks/check_addfuel.py</code> builds a test tenth fuel (never shipped): no error value, energy, CO2, revenue, air-pollutant and GHG totals grow by its rows. <strong>Opening speed</strong> (no result change): one shared-string table instead of inline strings (LibreOffice loads the module about 10% faster); sharing formulas down a column built but off until timed in Excel. <strong>UI</strong>: the Dashboard’s scenario pickers list the short names (a long name still found); Master: Countries and Scenarios lists 10 rows (macros read to the list’s last row at most), scenario-table names wrap on two lines. Docs: the four core scenarios (P1-P3) in the deck builder, QuickStart, website and Documentation. Results unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.7.1</td>
+<td>2026-11-03</td>
+<td><strong>Every row one formula across the years</strong> (user: copy-pastable columns), no exception left (1.7.0 listed 148 rows): fuel use <code>enel</code> and <code>trbe</code> obf read the base-year data in column G and test the base-year flag (row 2, 1 in the base year, “base year” in the title bar); row 14 holds the GDP factor (1 + growth)^income factor (the fuel rows read <code>X$14</code> for <code>(1+X$14)</code>: the same number); <code>rppre</code> reads the new helper row <code>scd</code> (sc + pseu + csd + ores) and the names <code>PwRp</code>, <code>PwRpYr</code>; LULUCF CO2 tests the flag. <strong>Master: Formulas at activation</strong> (Dashboard, lemon): Mix (default, as shipped), All plain (group 1 copied into groups 2-4), All LAMBDA (group 2 copied into group 1); Estimate run time keeps the seconds per full recalculation of each mode (Additional macros and settings). Results unchanged (0 output codes changed vs 1.7.0; <code>scd</code> new).</td>
+</tr>
+<tr class="odd">
+<td>1.7.0</td>
+<td>2026-11-03</td>
+<td><strong>Copy-pastable columns</strong> (user): every Mitigation row holds one formula across its year columns, the history/projection switch inside it (<code>IF(year=BaseYr, ...)</code>, <code>IF(year&lt;=LastHist, ...)</code>); price blocks read their history through the block’s row in the price data (pset row, year cells); 274 rows merged, 148 listed (fuel use enel 144, rppre 2, trbe obf, LULUCF CO2: one IF over 115 characters); <code>check_quick</code> checks every year column of groups 1-2. <strong>Four core scenarios</strong>: BASE, P1 $20, P2 Package A, P3 Package B (the copy of P1 and the $50 scenario removed; stored runs, Master, check_master, check_paste, Coded CPAT’s scenario set). <strong>Activation choices</strong> on the Master Dashboard: Live scenarios (2-4, default 2) and Last year (2035-2041, default 2041); the module’s LiveGroups default 2. Results unchanged (0 changes on every output code; the 24 new pset helper values only).</td>
+</tr>
+<tr class="even">
+<td>1.6.2</td>
+<td>2026-11-02</td>
+<td><strong>Data links in cells mode</strong>: GHGs, Elasticities and Prices_int (tabs of several blocks) linked to the data workbook’s tables <code>L_&lt;tab&gt;_cells</code> (Row, Column, Value; now in the shipped data workbook); the Master’s Update data tables writes each value at its row and column where it differs and touches no other cell (block mode unchanged); the Cover’s link table gains a column Mode; OilProductShares and EF_GHG (row tables) linked. <code>check_master</code> tests the update path in LibreOffice. Results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.6.1</td>
+<td>2026-11-02</td>
+<td>The optional LAMBDA library re-pointed to the 1.2.0 Settings cells (four texts read old, empty cells; found by the full check, now brought in line with 1.5 and passing to the end); LibreOffice sessions without threaded formula groups (check_master PASS on every step). Results unchanged (quick check: 0 changes vs 1.6.0).</td>
+</tr>
+<tr class="even">
+<td>1.6.0</td>
+<td>2026-11-02</td>
+<td><strong>UI as the approved mock-ups</strong> (<code>core/UI_STYLE.md</code>, <code>core/plans/mockups/</code>): one grid for both workbooks (31 columns, four chart panels a row, charts anchored to their panels, one plot box, legends below), no help text on the views. Mitigation: <strong>Dashboard</strong> with the country and the four live scenarios at the top (the scenarios of groups 2-4 chosen there; groups 3-4 moved from the Cover, names <code>DashG3</code>, <code>DashG4</code> kept), six tiles, the three policy scenarios against the baseline, eight charts with the four scenarios; new tab <strong>Scenario comparison</strong> (the live groups side by side in a chosen year: key results and change against the baseline, four charts over time, emission reductions by sector, revenue gain by fuel); <strong>Diagnostic</strong> with headline tiles and three bands of four charts; data rows rolled up below each. Master: <strong>Dashboard</strong> (core buttons in one band, data choices, short status, Countries and Scenario ID lists, scenario table preview, results at a glance from StoredResults), <strong>Scenario comparison</strong>, <strong>OneCountry</strong> (eight panels, indicator chosen in each title), <strong>ManyCountries</strong> (countries ranked, emission cut against revenue gain, table), <strong>Additional macros and settings</strong> (one row per macro: button, what, when; run settings there). Results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.5.1</td>
+<td>2026-11-02</td>
+<td><strong>User feedback</strong> (2026-11-02): tab Outputs in Mitigation’s row order within each topic (no strays; <code>mitigation_code_order.json</code>); the revenue of every fuel on Outputs and in the Diagnostic’s revenue chart (LPG, kerosene, jet fuel, biomass, electricity: computed, not listed). All-country test fast (about 10 min) and passing; it found the Dashboard’s reference lookups (1.4.2) without room for added countries (fixed). Master test: LibreOffice gives wrong values with the Dashboard first (harness reorders; Excel unaffected, CAVEATS). Coded CPAT replicates 1.5.0 (70/70). Results unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.5.0</td>
+<td>2026-11-01</td>
+<td><strong>User feedback</strong> (<code>core/plans/Feedback_2026-11-01_iteration.txt</code>): Master: tab Dashboard with the core macros (Activate all, Run scenarios, Update data for all countries) and the data choices; every other macro once, explained, on tab <em>Additional macros and settings</em> (UserGuide and Settings merged into it); calculation always back on after a macro, even one that stops. Mitigation: Dashboard first; Cover slimmed (reference parts in Docs &amp; Versions); StoredOutputs removed (and the Master’s Collect); four live scenarios by default; charts with more room for axes and legends and one plot box. Includes 1.4.2 (built and checked, not released on its own): <strong>Master and module working together</strong> (items 1-29 of the open list): the Master’s scenario table written into the module at activation and by Sync scenarios; scenario inputs sent as values by NameOfParameter (fix: a sent scenario lost its coverage flags; LibreOffice showed TRUE/FALSE cells as formulas); a run’s baseline is the Master’s BASE; ETS scenarios share the batches (one goal seek on groups 2-4); <strong>Achieve NDCs</strong> (the carbon tax scaled to meet the NDC); countries checked for data up front; progress, measured run time; run index; Indicators presets; <strong>OneCountry and ManyCountries graphs</strong>. Mitigation: the legacy Dashboard’s drop-down lists on tab Scenarios (117 rows); the Dashboard’s reference values and the Diagnostic’s G20 peers from the data (were dummy); shorter legend names; EF_PM shipped with the country’s and the regions’ rows only. Checks: <code>master/check_master.py</code> (sync, transfer, groups 2-4, ETS, store, collect); <code>check_full</code> on the activated copy, the macro sections retired; <code>excel_lint</code> chart rules. Results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.4.1</td>
+<td>2026-11-01</td>
+<td><strong>Chart layout</strong> of Dashboard and Diagnostic (user, Excel review of 1.3.5): the charts were about twice too tall, now about 0.6 of their width (panels of 11 rows, was 26; the rows below move up); the plot area and the legend in bands of their own (manual layout: legend height from its entries, room for axis titles, tilted category labels and a right axis). Master rebuilt at 1.4.1 (its comparison charts are 2:1 already, no legend). Results unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.4.0</td>
+<td>2026-11-01</td>
+<td><strong>The Master as the multi-scenario tool</strong> (user plan <code>plans/Master_MultiScenario_plan.md</code>). Master: tab <strong>Dashboard</strong> as the legacy Multiscenario Tool (versions and files, Save to .csv, Countries and Scenario lists growing down, the scenario shown with its key inputs; panels of buttons and run status instead of MT’s instruction boxes), <strong>Scenarios</strong> the master scenario table (IDs BASE, P1-P5, U1, …), <strong>StoredResults</strong> vertical as MTOutputs (key country|ID|stem; replaces the ten slots of StoredScenarios), <strong>Indicators</strong> (which rows a run stores), Scenario comparison on StoredResults, OneCountry and ManyCountries placeholders; macros RunScenarios (countries x scenarios, batches of the live groups, ETS scenarios alone with the goal seek), EstimateRunTime, ClearResults, StoreLiveScenarios, CollectFromMitigation, SendScenario, GetLiveScenario, SaveResultsCsv. Mitigation: scenario IDs in row 7 of Scenarios, run columns AX-AZ, Live scenarios at activation (2/3/4, Cover), tab <strong>StoredOutputs</strong> (stored runs in the layout of Outputs). Results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.3.5</td>
+<td>2026-11-01</td>
+<td><strong>Fix (user report):</strong> Excel repaired the workbook on open and removed every chart of the Dashboard and Diagnostic tabs (“Removed Part: /xl/drawings/drawing1.xml, drawing2.xml (Drawing shape)”). Cause: the marker-only series of seven charts (fiscal revenues and averted deaths on the Dashboard; five on Diagnostic) had a line with both “no fill” and a solid fill, which Excel rejects. Builder fixed (<code>_db_style_line</code>); <code>excel_lint.py</code> checks it. Results unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.3.4</td>
+<td>2026-11-01</td>
+<td><strong>Tab Diagnostic</strong> (user design): the country diagnostic of the baseline after the Dashboard: headline tiles; macroeconomic and macrofiscal (GDP and population, revenues of existing taxes net of subsidies, prices against efficient prices for liquid fuels, coal and gas, electricity, effective carbon rate by sector, energy subsidies by fuel), emissions and targets (GHGs against the NDC, composition by sector, per capita against G20, targets table), energy system (primary energy, generation mix, grid factor and renewable share, power investment, import dependence, household energy by decile, energy use by sector); a link to the data under each chart; dummy data pale orange (TODO 0). Quick check PASS (codes equal to 1.3.2).</td>
+</tr>
+<tr class="odd">
+<td>1.3.3</td>
+<td>2026-11-01</td>
+<td><strong>Tab Dashboard</strong> (user design): the main view of the live tool, where the country, the scenario and the settings are chosen; current situation (6 tiles), scenario narrative (5 tiles), eight key charts (baseline and the chosen scenario; XY charts with a year axis), the data feeding them grouped below; <strong>dummy data pale orange</strong> (deaths, household deciles, reference values: TODO 0). Tab Report dropped. Mitigation: every section rolled up (11b included), light green bands, no capitals. Quick check PASS (codes equal to 1.3.1).</td>
+</tr>
+<tr class="even">
+<td>1.3.2</td>
+<td>2026-11-01</td>
+<td>Live tool (Mitigation, up to 4 scenarios from the dashboard; tab <strong>Report</strong>: key graphs beside their data) and stored tool (Master: time series in StoredScenarios, <strong>Scenario comparison</strong>); option buttons for download-all; code variables one token (underscores); export 11b to transport co-benefits; bugs M23, M24 fixed (no Egypt effect), M25; POW465 checks, <code>check_full_quick.py</code>; Coded CPAT aligned. Quick build only; untested in Excel. Multi-scenario runs: work in progress (<code>core/plans/WIP_multiscenario_master.patch</code>).</td>
+</tr>
+<tr class="odd">
+<td>1.3.1</td>
+<td>2026-11-01</td>
+<td>Tidy release (user 2026-11-01): <strong>major issues in two classes</strong>, MId (data; MId1-MId5 were I90, I97, I98, I91, I92) and MIm (methodology; MIm1-MIm5 were I71, I62, I31, I41, I113), in the register, lists, tracker, bug book and documentation; the <strong>codes book in <code>excel_ai/core/</code></strong> (kept up to date: NORMS); <strong>Distribution on its own version line</strong>: 0.5.1 (its 1.0.0-1.3.0 renumbered 0.2.0-0.5.0, files renamed); overview deck 1.3 and a new pitch deck; website and documentation brought up to 1.3. Results unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.3.0</td>
+<td>2026-10-31</td>
+<td>User feedback on 1.2.2: the <strong>Cover is the dashboard</strong> (country list, the policy scenario of Mitigation group 2 by name, not hard-coded; data transfer: source, all countries or the country, file or URL, read by the Master; lemon inputs with bold black text as the legacy Dashboard) with the Master’s status (<strong>no tab FromMaster</strong>); <strong>automatic calculation</strong> on open and after every Master macro; heading bars to column K at least; Scenarios without red text and light green cells; <strong>Outputs</strong>: only what the prototype computes, by topic in Mitigation order, headings in column A, code parts by meaning, names by the dictionary lookup; cost components coded <code>cost.&lt;sector&gt;.&lt;fuel&gt;.&lt;component&gt;</code>; <strong>Mitigation sections numbered 1-19</strong> in sheet order (engineer model before transport, residential leakage inside residential, exports to distribution (11) and air pollution (15) after energy consumption and GHG emissions, blue bands); tab <strong>Docs &amp; Versions</strong> after Outputs (green, no wrapped headings); contents on multi-table data tabs; Prices_dom fuel and sector headers merged as legacy; changed data pale orange. Master: batch run through the dashboard’s policy scenario (no live column). Distribution 1.3.0. Results unchanged apart from the renamed codes.</td>
+</tr>
+<tr class="odd">
+<td>1.2.2</td>
+<td>2026-10-31</td>
+<td>User feedback on 1.2.1: tab <strong>Documentation</strong> first (version log, about, differences with legacy, variables and LAMBDAs in one tab; every column 35 wide, long texts wrapped; no REF divider); Cover, Scenarios, Mitigation and Outputs <strong>one colour</strong>; <strong>ScenarioCompare deleted</strong> (the Master’s CompareStored compares); tab Constants renamed <strong>Settings</strong>; module tabs <strong>FromAP</strong> and <strong>FromTrans</strong> (were FromAirPollution, FromTransportCB), row 1 of each says whether it has rows for the country; Multipliers and BaselineCO2 under DATA_MITIGATION (no DATA_OUTPUT, DATA_OTHER dividers); <strong>HHSurvey and WHOCooking out of Mitigation</strong>: the small derived table <strong>CookingFuel</strong> (most-used cooking fuel and the decile shares of its spend, by country; data table <code>xai_cooking_fuel</code>, <code>extract_cooking.py</code>, linked) takes their place; <strong>no hard-coded Egypt current account</strong>: looked up from WEO for any country (issue I148 resolved). Distribution 0.4.2 (was 1.2.2) (Settings). Data edition Public01 2026.10.31 (+ <code>xai_cooking_fuel</code>). Results unchanged: 15,100 output codes equal to 1.2.1.</td>
+</tr>
+<tr class="even">
+<td>1.2.1</td>
+<td>2026-10-31</td>
+<td>User feedback on 1.2.0: tabs <strong>Scenarios</strong> (was ScenarioDefinition; legacy columns D-F and the X flags dropped, scenarios from column G, zoom 70%) and <strong>Outputs</strong> (was MTOutputs; the code in A built from the module and the code parts D:G; B:G and I:J grouped and hidden); no MAIN and OUTPUT divider tabs; <strong>Constants</strong> and <strong>Mappings</strong> as two tabs with a table of contents each; the settings in the constants format (name, value, unit, description, source, check) by area of the model, the constants grouped by area, fixed column widths; a check that every input read from scenario 1 is the same in every scenario (an open issue, TODO). Master: a compact action area at the top. Formula length checks: hard limit 115, target 90 reported. Results unchanged: 15,100 output codes equal to 1.2.0.</td>
+</tr>
+<tr class="odd">
+<td>1.2.0</td>
+<td>2026-10-31</td>
+<td><strong>Restructure</strong> (user 2026-10-31; plan <code>prompts/Master_restructure_prompt.md</code>): renamed <strong>CPAT-AI-Mitigation</strong> (.xlsx, no macros); every macro in the new <strong>Master workbook</strong> <code>CPAT-AI-Master_UserGuide.xlsm</code> (user guide, module table with versions and GitHub links, activation, data update for one country or all countries, distribution update, stored scenarios in ten slots and their comparison). Modules ship with formulas to 2035 and the values of the full model; the Master activates them (fill to 2041, recalculate, save <code>.xlsb</code> in <code>active_workbooks/</code>). The Distribution tab and the distribution-only data leave the mitigation workbook (Distribution is its own workbook, <code>CPAT-AI-Distribution</code> 1.2.0). Tab groups OUTPUT (MTOutputs, ScenarioCompare) and OTHER MODULES (FromMaster, FromAirPollution, FromTransportCB). MTOutputs in the Mitigation column layout (scenarios side by side; legacy rows, additions by topic); ScenarioCompare live only (the empty second slot fixed); StoredOutputs, MacroCheck and the bar chart removed. Settings and Inputs merged into <strong>Constants and Mappings</strong>; the user settings on MTInputs, the rows below the legacy table in three parts (new policies, treatment of existing policies, model settings). Data tables marked by a light green header; zoom 80%; EF_PM and CH4Inputs linked by Power Query. Results unchanged: 15,100 output codes equal to 1.1.0.</td>
+</tr>
+<tr class="even">
+<td>1.1.0</td>
+<td>2026-10-30</td>
+<td>Data edition <strong>Public01</strong> (user 2026-10-30): the shipped data are the public tables plus the six proprietary tables (Balances, EnergyCons, Prices_dom, IO_GTAP, HHSurvey, Tran_Scatter) as perturbed Egypt values (±3%, identities kept); the real data only in the private edition Full01. Cover: a line “Data shipped (data edition)”. Data links: sources renamed (Public01 - GitHub, Public01 - local file, data repository, SharePoint), the GitHub source reads <code>data/Public01/legacy_xlsx/CPAT_LegacyData.xlsx</code>. Range-anxiety start values refitted on the perturbed data (passenger 64,064, freight 469,574, cycle 1,027 USD; residuals below 1e-6). Baseline CO2 and stored results recomputed. Distribution 0.3.0 (was 1.1.0) and Coded CPAT 1.1.0p1.3 aligned. Results differ from 1.0.4 by the data only (formulas unchanged).</td>
+</tr>
+<tr class="odd">
+<td>1.0.4</td>
+<td>2026-10-29</td>
+<td>Outputs tab <strong>MTOutputs</strong> (was LiveOutputs) in the legacy MTOutputs layout (user 2026-10-29): columns A Include? … J SubScenario as legacy, years K:AD, F = the legacy CPAT code (was MTCode, always N/A); E and F built from the component columns; the 465 sections and rows in legacy order, one row per quantity in each scenario block, mapped to the prototype’s codes (<code>data/mvp_legacy_extracts/mtoutputs_map_465.csv</code>: of 1,284 legacy rows 198 exact, 267 reordered, 492 renamed, 64 guess, 263 none); rows the prototype lacks kept with Include? = No and the reason; distribution rows in the blocks (deciles in K:T); StoredOutputs stores the Mitigation rows. Legacy bugs L231-L233 (MTOutputs rows reading the wrong cells, swapped codes). Model values unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.0.3</td>
+<td>2026-10-29</td>
+<td>Data links: source “Dummy - GitHub (public repository)” (the data workbook read by Power Query from the public repository, wherever the workbook sits) and a source row for a separate data repository (URL typed; without an address the update stops with a message). Distribution 0.2.2 (was 1.0.3) and Coded CPAT 1.0.3p1.1 aligned. Quick, distribution and full (partial) checks PASS; values unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.0.2</td>
+<td>2026-10-29</td>
+<td>User decisions 2026-10-29; Distribution 0.2.1 (was 1.0.2) and Coded CPAT 1.0.2p1.1 aligned. Methane abatement curves take the CH4Inputs average where the country coefficient is 0 or missing, as legacy (issue I152; helper rows <code>ch4.abc</code>; no change for Egypt). Vehicle stocks coded <code>tot</code> (<code>pass/fre/motor.own.tot</code>, <code>tot.own.tot</code>; were <code>*.own.all</code>). Input row <code>ModelForm</code> (default CPAT) in ScenarioDefinition. Scope: CBAM process emissions, green public investment, emissions intensity of industrial output and the air pollution and transport co-benefits modules are upgrades U15-U19, out of scope. Quick, distribution and full (partial) checks PASS; 0 values changed.</td>
+</tr>
+<tr class="even">
+<td>1.0.1</td>
+<td>2026-10-29</td>
+<td>Layout and norms only, from the repaired full check of 1.0.0: a label row above each variable of the Pigouvian road-transport block (section 1) and for the driving share (section 17b, own block); the air-pollution sector position of section 17b looked up by its code (ApKapHdr) instead of typed; the last row of section 19 without decimals. Quick check: 0 output codes changed against 1.0.0; full check (partial) PASS. Egypt values unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.0.0</td>
+<td>2026-10-29</td>
+<td>First full release (user 2026-10-29): v0.9.2 as released, with the methane fee cap in its short form (M21). Replicated number for number by Coded CPAT 1.0.0p1.0 (Python). Egypt values unchanged.</td>
+</tr>
+<tr class="even">
+<td>0.9.2</td>
+<td>2026-10-29</td>
+<td>Prototype bugs found by Coded CPAT fixed (user rule: prototype bugs are never put into Coded CPAT; the prototype is fixed to align): M15 VAT of the year in section 18 (row vatgen: VAT_WEO to LastHistPriceYear, then held), M16 freight BEV feebate at the BEV distance, M17 PHEV insurance on the BEV price with ICEV maintenance (row im.phv), M19 nominal GDP in bn, M20 World Bank LNG and Europe gas series, M21 methane fee where the curve exponent is 0, M22 Distribution percentile recycling rows. M18 withdrawn (not a bug). Egypt: only gdpn changes in Mitigation (scenarios 1-6); Distribution hrec and hnet of the percentiles where public investment is used.</td>
+</tr>
+<tr class="odd">
+<td>0.9.1</td>
+<td>2026-10-29</td>
+<td>Data only: tab Prices_dom holds Egypt only, as the public legacy file (user decision). Egypt values unchanged.</td>
+</tr>
+<tr class="even">
+<td>0.9.0</td>
+<td>2026-10-29</td>
+<td>Remaining functionality and reverts to legacy (Equations_addendum.md). Reverts: LD1 food &amp; forestry industry elasticities; LD10 fuel price reform follows the switch (L171, L173, L174, L175); I47 methane fee on own activity; LD16 margins with the CPI of the year read (L172), LD80 domestic-production weight; LD41 data extracts from legacy 465; LD58 Same. Built: R1 section 17b (co-benefit inputs, typed Egypt values), R2 section 18 (social costs, full welfare wel.usd with air pollution and road co-benefits, FFS, subsidies; L176-L193), R3 Pigouvian taxes in section 1 and efficient prices (AddEfficientTaxes, default No; L194-L196, L203), module output rows in sections 5b and 15, R6 exempt split as legacy, R7 producer subsidies in the supply cost and electricity producer subsidies, R8 Manual inputs (prices, elasticities, methane intensity decline; L101, L135, L220), R9 electricity consumer subsidy, price-chain residual and power cost memos (L222), R10 road biofuels, aviation and navigation renewables, range-anxiety fit, R11 current account in section 16b (L50, L214, L215). R4, R5, R12 deferred by the user. Power model aligned with legacy 465 (no formula change). New legacy bugs L171-L222, issues I101-I148. Results change: wel.usd (co-benefits), electricity prices and demand (price-chain residual), methane (intensity decline), the road model (range anxiety). Last historical price year 2024, as legacy (user; I89 closed). Local-pollutant and combustion-CH4 factors as legacy 465 (table Inputs_nc: country, else region, else world; other energy the maximum, I149; L58, L59 fixed by the CPAT team): section 15 equals legacy in 2022 except navigation (L22) and CH4 (L223). Pigouvian components live and acyclic (base-year value x growth of the per-km costs, I151); air-pollution unit costs as marginal damages (L224); module tabs FromAirPollution and FromTransportCB. Egypt prices equal legacy 465 (I99 closed).</td>
+</tr>
+<tr class="odd">
+<td>0.8.5</td>
+<td>2026-10-29</td>
+<td>Data problems as issues (codes DB, DI retired): combustion emission factors as legacy 465 (issue I98: final factor of EFSel, Average by default, extrapolated after 2039; was FE fin, flat); blank VAT cells a legacy bug with a cell plan (L170) and issue I97; the corrected Egypt prices a departure by user decision (I99). Local pollutants and combustion CH4 change; other results unchanged.</td>
+</tr>
+<tr class="even">
+<td>0.8.4</td>
+<td>2026-10-28</td>
+<td>Inputs on legacy 465: ScenarioDefinition has the rows of the 465 MTInputs (456 rows 329-330 gone, later rows 2 higher) and a complete set of names (legacy bug L137: no D_ prefix, no trailing space; issue I87: 87 names added). One register for every module (codes L, DB, M, I, DI, LD, U); files named <name>_v0.8.4 at the top of excel_ai/, the workbook also in permalink/. Results unchanged.</name></td>
+</tr>
+<tr class="odd">
+<td>0.8.3</td>
+<td>2026-10-23</td>
+<td>Legacy bug L134 (price-increase unit labels of other oil products and biomass) registered and fixed in ScenarioDefinition; register spreadsheet built from the register itself; Excel lint in every writer; to-do leads closed (NOx forcing explained, Manual inputs J178:J179 read). Results unchanged.</td>
+</tr>
+<tr class="even">
+<td>0.8.2</td>
+<td>2026-10-23</td>
+<td>Register and documents: legacy cell references moved from CPAT 1.0pre_456 to the latest file, 1.0pre_465; the 62 bugs the CPAT team marked fixed in 465 checked cell by cell (52 confirmed, 8 with caveats, 2 not fixed): status in legacy in the register (Appendices B, C), BUGS.md, the register spreadsheet and the tracker (tabs BUGS, ISSUES-OTHER). Workbook formulas and results unchanged.</td>
+</tr>
+<tr class="odd">
+<td>0.8.1</td>
+<td>2026-10-22</td>
+<td>Modules M1-M2: one money-unit vocabulary (USD, never $); section 15 moved to the end; new section 19 Exports to modules (19a Distribution, defined name ExportDistn); tab FromMitigation is Distribution’s only Mitigation input.</td>
+</tr>
+<tr class="even">
+<td>0.8.0</td>
+<td>2026-10-22</td>
+<td>Renamed CPAT-AI-Mitigation-Prototype (was MVP).</td>
+</tr>
+<tr class="odd">
+<td>0.7.2</td>
+<td>2026-10-22</td>
+<td>Codes (CPAT code protocol, plan R0-R9): one rename map (data/mvp_legacy_extracts/code_renames_v0_7_2.csv) applied where text is written: Mitigation columns A-C…</td>
+</tr>
+<tr class="even">
+<td>0.7.1</td>
+<td>2026-10-21</td>
+<td>Linked data tables: nine tabs refresh from the data workbook (was Balances only): Balances, EnergyCons, Prices_dom, HHSurvey, IO_GTAP, HH_Elast (rows of the …</td>
+</tr>
+<tr class="odd">
+<td>0.7.0</td>
+<td>2026-10-21</td>
+<td>Release 0.7.0: v0.6.6 (speed: values shipped, manual calculation, two scenario groups) and v0.6.7 (the dashboard) with a full rebuild and full check;</td>
+</tr>
+<tr class="even">
+<td>0.6.7</td>
+<td>2026-10-21</td>
+<td>Dashboard: front tabs Cover (with the status of the linked data tables, was sheet DataLinks), ScenarioCompare (every user entry: Live or Stored results, year…</td>
+</tr>
+<tr class="odd">
+<td>0.6.6</td>
+<td>2026-10-21</td>
+<td>Speed: the workbook ships with its calculated values and opens in manual calculation (no recalculation on open;</td>
+</tr>
+<tr class="even">
+<td>0.6.5</td>
+<td>2026-10-20</td>
+<td>Linked data tables, first one (prototype): sheet DataLinks with a data-source dropdown (Embedded = shipped data, default;</td>
+</tr>
+<tr class="odd">
+<td>0.6.4</td>
+<td>2026-10-20</td>
+<td>Dashboard on ScenarioCompare: every macro button there (none on the reference tab);</td>
+</tr>
+<tr class="even">
+<td>0.6.3</td>
+<td>2026-10-20</td>
+<td>Excel repair fixed: Excel repaired every earlier version on open (“Named range from /xl/workbook.xml”): the comment of the LAMBDA name FUELUSE had 305 charac…</td>
+</tr>
+<tr class="odd">
+<td>0.6.2</td>
+<td>2026-10-20</td>
+<td>User decisions 2026-10-20: subsidy reforms always separate from the before-tax build-up: the producer subsidy phase-out is the wedge ppsw (block) / psw (subs…</td>
+</tr>
+<tr class="even">
+<td>0.6.1</td>
+<td>2026-10-20</td>
+<td>Open items without new data: I49 producer subsidies enter the supply cost as legacy (rows psd, psu, block row psp;</td>
+</tr>
+<tr class="odd">
+<td>0.6.0</td>
+<td>2026-10-19</td>
+<td>Consolidated release of v0.5.0-v0.5.7 (full rebuild, full check).</td>
+</tr>
+<tr class="even">
+<td>0.5.7</td>
+<td>2026-10-19</td>
+<td>Results blocks (item 8 A+B): 14c NDC comparison (sheets NDCs and GHGHist from legacy;</td>
+</tr>
+<tr class="odd">
+<td>0.5.6</td>
+<td>2026-10-19</td>
+<td>Also: Settings C27, C36-C39 read MTInputs;</td>
+</tr>
+<tr class="even">
+<td>0.5.5</td>
+<td>2026-10-19</td>
+<td>Register and documents: cell-level fix plans for the 15 engineer-power bugs (legacy_bugfix_plans);</td>
+</tr>
+<tr class="odd">
+<td>0.5.4</td>
+<td>2026-10-19</td>
+<td>Power engineer features (PowerFeatures_Plan P1, P2, P4): every MTInputs power input read in the scenario’s own column (section-1 rows;</td>
+</tr>
+<tr class="even">
+<td>0.5.3</td>
+<td>2026-10-19</td>
+<td>Full check repaired (independent Python power data step with the v0.4.10 fixes L52-L55, missing recomputations, stale expectations);</td>
+</tr>
+<tr class="odd">
+<td>0.5.2</td>
+<td>2026-10-19</td>
+<td>Whole legacy Manual inputs tab at the legacy addresses (17 blocks, rows 5-378;</td>
+</tr>
+<tr class="even">
+<td>0.5.1</td>
+<td>2026-10-18</td>
+<td>Residential LPG and kerosene always exempted (MTInputs AlwaysExemptResLPGKer, per scenario: no new carbon tax, ETS or excise, nor their VAT;</td>
+</tr>
+<tr class="odd">
+<td>0.5.0</td>
+<td>2026-10-18</td>
+<td>Release 0.5.0 (user: bump everything to v0.5.0, consistent): the overnight decisions of v0.4.15-v0.4.16 consolidated;</td>
+</tr>
+<tr class="even">
+<td>0.4.16</td>
+<td>2026-10-18</td>
+<td>User decisions: consumer subsidy and price-control phase-outs and producer subsidies as separate policy lines by sector and fuel (LD18, LD19;</td>
+</tr>
+<tr class="odd">
+<td>0.4.15</td>
+<td>2026-10-18</td>
+<td>User decisions: ETS benchmarks = 1 - the MTInputs auctioned share (I21);</td>
+</tr>
+<tr class="even">
+<td>0.4.14</td>
+<td>2026-10-18</td>
+<td>Power: new capacity sized for next year’s required generation, when it comes online (legacy bug L67, was issue I8;</td>
+</tr>
+<tr class="odd">
+<td>0.4.13</td>
+<td>2026-10-18</td>
+<td>Residential biomass grows with income only if MTInputs BiomassNormal = Yes, as legacy (I24);</td>
+</tr>
+<tr class="even">
+<td>0.4.12</td>
+<td>2026-10-18</td>
+<td>User decisions: income factor on the GDP elasticity of fuel use as legacy (was I23);</td>
+</tr>
+<tr class="odd">
+<td>0.4.11</td>
+<td>2026-10-18</td>
+<td>Bugs and issues split (user decisions): CO2 calibrated to the inventory as legacy (switch on;</td>
+</tr>
+<tr class="even">
+<td>0.4.10</td>
+<td>2026-10-18</td>
+<td>Legacy bugs no longer replicated (user rule): L14 pass-through applied once (prices);</td>
+</tr>
+<tr class="odd">
+<td>0.4.9</td>
+<td>2026-10-17</td>
+<td>Faster full build (user rule: the full build as fast as possible): the baseline CO2 refresh and the emulation of RunAllScenarios run in one LibreOffice sessi…</td>
+</tr>
+<tr class="even">
+<td>0.4.8</td>
+<td>2026-10-17</td>
+<td>Distribution readability (user request): every section shows its band, its summary row last and one blank row (one row group per section;</td>
+</tr>
+<tr class="odd">
+<td>0.4.7</td>
+<td>2026-10-17</td>
+<td>Power data from the legacy tabs (user request, align fully): legacy Power and CoC tabs at legacy addresses (and GHGs, for the 2023-2024 shocks);</td>
+</tr>
+<tr class="even">
+<td>0.4.6</td>
+<td>2026-10-17</td>
+<td>Data tabs aligned more fully (user request): legacy tabs with several tables kept at their legacy cell addresses (Countries, Elasticities, ETS+LTS, Multiplie…</td>
+</tr>
+<tr class="odd">
+<td>0.4.5</td>
+<td>2026-10-17</td>
+<td>Data tabs aligned with legacy (user request): grouped and ordered as legacy (DATA_MITIGATION, DATA_DISTN, DATA_TRAN, DATA_OUTPUT, then DATA_OTHER);</td>
+</tr>
+<tr class="even">
+<td>0.4.4</td>
+<td>2026-10-17</td>
+<td>Distribution module (user decisions): sheet Distribution with one analysis year (MTInputs YearDistn) and deciles across, the scenario groups and LAMBDA test …</td>
+</tr>
+<tr class="odd">
+<td>0.4.3</td>
+<td>2026-10-17</td>
+<td>LAMBDA test group (user rule): scenario groups 1 and 2 hold plain formulas in every year (2041 included);</td>
+</tr>
+<tr class="even">
+<td>0.4.2</td>
+<td>2026-10-16</td>
+<td>Presentation (user requests): Cover tab as legacy (contents, cell and tab colours, abbreviations);</td>
+</tr>
+<tr class="odd">
+<td>0.4.1</td>
+<td>2026-10-16</td>
+<td>Layout (user requests): every section numbered (0-18) and rolled up to its summary row(s), detail and lettered sub-blocks before the summary;</td>
+</tr>
+<tr class="even">
+<td>0.4.0</td>
+<td>2026-10-16</td>
+<td>Release 0.4.0: v0.3.18 renumbered as 0.4.0 (files, labels and references);</td>
+</tr>
+<tr class="odd">
+<td>0.3.18</td>
+<td>2026-10-16</td>
+<td>Kaya identity on total primary energy supply as legacy (row 18880): fuel use incl.</td>
+</tr>
+<tr class="even">
+<td>0.3.17</td>
+<td>2026-10-16</td>
+<td>New section 18 Welfare and externalities, climate part: SCC options and selection as legacy (target-consistent, Ricke national and global from sheet SCC, man…</td>
+</tr>
+<tr class="odd">
+<td>0.3.16</td>
+<td>2026-10-16</td>
+<td>Sub-block 16b External balance: change in net energy imports by fuel and group (change in use x supply price x import share), energy trade balance (legacy ro…</td>
+</tr>
+<tr class="even">
+<td>0.3.15</td>
+<td>2026-10-16</td>
+<td>New section 17 Carbon pricing: implicit carbon price by fuel and economy-wide (legacy F5d), effective carbon rate and effective carbon tax (F5e, row 16137), …</td>
+</tr>
+<tr class="odd">
+<td>0.3.14</td>
+<td>2026-10-16</td>
+<td>Sub-blocks 11b (energy change by fuel and sector, %), 13b (CO2 change, grid emission intensity, Kaya identity as legacy F14), 14b (GHG change by category and…</td>
+</tr>
+<tr class="even">
+<td>0.3.13</td>
+<td>2026-10-16</td>
+<td>Header rows: real GDP (USD, moved up from section 16;</td>
+</tr>
+<tr class="odd">
+<td>0.3.12</td>
+<td>2026-10-16</td>
+<td>Section 15 hand-off as the air-pollution module input table (legacy rows 15859-15961): one block per module sector, pollutants in legacy order, CH4 added (co…</td>
+</tr>
+<tr class="even">
+<td>0.3.11</td>
+<td>2026-10-16</td>
+<td>Replicated from legacy: the 2023-2024 fuel-use shock on every fuel row and on power demand (header row 11, Settings C19 on;</td>
+</tr>
+<tr class="odd">
+<td>0.3.10</td>
+<td>2026-10-16</td>
+<td>Section 2 memo (I31): per fuel, electricity and all energy: spending, fuel use, average price (unit value, legacy F5b), Laspeyres price index against scenari…</td>
+</tr>
+<tr class="even">
+<td>0.3.9</td>
+<td>2026-10-16</td>
+<td>Style guide (NORMS 2): two blank rows before each section band and one after, one between blocks, two before a sub-section;</td>
+</tr>
+<tr class="odd">
+<td>0.3.8</td>
+<td>2026-10-15</td>
+<td>Rebuild of v0.3.7 from the merged builder: the v0.3.7 defaults (prices to 2022, ETS benchmarks 1.0) with the LAMBDAs SCALEBY and SHAREOF.</td>
+</tr>
+<tr class="even">
+<td>0.3.7</td>
+<td>2026-10-15</td>
+<td>Excel repair error fixed: Excel 365 removed the cell formulas calling the LAMBDAs SCALE and SHARE (sheet Mitigation);</td>
+</tr>
+<tr class="odd">
+<td>0.3.6</td>
+<td>2026-10-15</td>
+<td>Tabs consolidated (user request): Inputs = Inputs + Inputs_prices + Inputs_power;</td>
+</tr>
+<tr class="even">
+<td>0.3.5</td>
+<td>2026-10-14</td>
+<td>Engineer road transport model (legacy section 5 with 17 bugs fixed, Transport_vs_Legacy.md) as section 5b of every scenario group: data sheets Transport1-3, …</td>
+</tr>
+<tr class="odd">
+<td>0.3.4</td>
+<td>2026-10-14</td>
+<td>No numeric literal in any formula: pass-through buckets, GJ per kWh, capex average share and dispatch tie breaker are named constants (sheet Constants);</td>
+</tr>
+<tr class="even">
+<td>0.3.3</td>
+<td>2026-10-14</td>
+<td>No country-specific number outside the reference tables: ETS semi-elasticities from sheet ETSSemi (legacy ETS+LTS, 175 countries) by country instead of typed…</td>
+</tr>
+<tr class="odd">
+<td>0.3.2</td>
+<td>2026-10-14</td>
+<td>Energy CO2 calibrated to the GHG inventory: every CO2 EF (Inputs, Inputs_power) x EFCalib (Settings C27-C30) = inventory energy CO2 / scenario-1 energy CO2 w…</td>
+</tr>
+<tr class="even">
+<td>0.3.1</td>
+<td>2026-10-14</td>
+<td>GDP effects: new section 16 (fiscal space = new-policy revenue above scenario 1;</td>
+</tr>
+<tr class="odd">
+<td>0.3.0</td>
+<td>2026-10-14</td>
+<td>Air-pollution module inputs in section 15: the seven pollutants by air-pollution sector (coal, gas and other power plants, ground level road, ground level ot…</td>
+</tr>
+<tr class="even">
+<td>0.2.9</td>
+<td>2026-10-14</td>
+<td>Local air pollutants: new section 15 (PM2.5, NOx, SO2, VOC, black and organic carbon, CO by subsector and power;</td>
+</tr>
+<tr class="odd">
+<td>0.2.8</td>
+<td>2026-10-14</td>
+<td>Non-CO2 GHGs and methane: new section 14 (methane by source with the methane fee and its abatement curves, combustion CH4 by sector, GHG inventory categories…</td>
+</tr>
+<tr class="even">
+<td>0.2.7</td>
+<td>2026-10-13</td>
+<td>Excel repair error fixed: LAMBDA parameters y1, co2, c, tco2_kwh read as cell references, so Excel removed the 2041 cells calling them (2041 power fell to 0);</td>
+</tr>
+<tr class="odd">
+<td>0.2.6</td>
+<td>2026-10-13</td>
+<td>Formatting: each price block opens with a parameter table (heading row, parameter row pset) and the international reference price (gpi) and fixed part rows, …</td>
+</tr>
+<tr class="even">
+<td>0.2.5</td>
+<td>2026-10-13</td>
+<td>Section 2 as a price build-up by fuel (heading row) and sector (block): fixed part of the supply cost (new row spf), supply cost, excise and other taxes befo…</td>
+</tr>
+<tr class="odd">
+<td>0.2.4</td>
+<td>2026-10-13</td>
+<td>Mitigation: years in row 1;</td>
+</tr>
+<tr class="even">
+<td>0.2.3</td>
+<td>2026-10-12</td>
+<td>Last year 2041 (legacy horizon) as the LAMBDA year: every calculated cell of 2041 calls its named LAMBDA;</td>
+</tr>
+<tr class="odd">
+<td>0.2.2</td>
+<td>2026-10-11</td>
+<td>One version number (0.2.2) for the workbook, scripts, method notes, VBA module, documents and deck;</td>
+</tr>
+<tr class="even">
+<td>0.1.09</td>
+<td>2026-10-11</td>
+<td>Existing carbon pricing (sheet ECP: legacy data for 52 countries, none for Egypt;</td>
+</tr>
+<tr class="odd">
+<td>0.1.08</td>
+<td>2026-10-11</td>
+<td>Works without LAMBDA support: plain formulas (at most 100 characters) in every cell, the right column (2040) included;</td>
+</tr>
+<tr class="even">
+<td>0.1.07</td>
+<td>2026-10-11</td>
+<td>Short formulas: every cell formula has at most 100 characters (defined names for the data tables, helper rows and columns, policy rates by sector in section …</td>
+</tr>
+<tr class="odd">
+<td>0.1.06</td>
+<td>2026-10-10</td>
+<td>Power engineer model: demand, dispatch, retirement and capacity, investment (legacy H, I, K, L) with D6, D9, E1;</td>
+</tr>
+<tr class="even">
+<td>0.1.05</td>
+<td>2026-10-10</td>
+<td>Power sector, price side: section 3 with legacy sub-tables A, B, C, D, E, G, J (generation costs by type, average generation cost, storage cost of variable r…</td>
+</tr>
+<tr class="odd">
+<td>0.1.04</td>
+<td>2026-10-10</td>
+<td>First-run test for Excel: macro CheckBatchRun (lookups, baseline recalculated by the host vs stored, batch rerun vs stored values) with its report on the new…</td>
+</tr>
+<tr class="even">
+<td>0.1.03</td>
+<td>2026-10-09</td>
+<td>Multiple scenarios: scenario definitions on MTInputs (combined packages), VBA module CPATScenarios (batch run with ETS goal seek, results stored as values), …</td>
+</tr>
+<tr class="odd">
+<td>0.1.02</td>
+<td>2026-10-09</td>
+<td>New ETS with a cap: baseline covered emissions (data from scenario 1), fast price estimate, override row and goal-seek script;</td>
+</tr>
+<tr class="even">
+<td>0.1.01</td>
+<td>2026-10-09</td>
+<td>MTOutputs sheet: key results per scenario by output code (copy-pasteable row blocks);</td>
+</tr>
+<tr class="odd">
+<td>0.1.00</td>
+<td>2026-10-09</td>
+<td>Renamed CPAT-AI-Mitigation-Prototype and upgraded to v0.1.00 (content as v0.0.16).</td>
+</tr>
+<tr class="even">
+<td>0.0.16</td>
+<td>2026-10-09</td>
+<td>Layout: one level of column groups (B:G, I:K, 2030-2039 per scenario);</td>
+</tr>
+<tr class="odd">
+<td>0.0.15</td>
+<td>2026-10-09</td>
+<td>Layout: columns B:C and I:K grouped (D:G nested), row group buttons below, opens rolled up;</td>
+</tr>
+<tr class="even">
+<td>0.0.14</td>
+<td>2026-10-09</td>
+<td>Corrected Egypt price block (user);</td>
+</tr>
+<tr class="odd">
+<td>0.0.13</td>
+<td>2026-10-09</td>
+<td>CO2 emissions from fuel combustion per subsector and fuel (fuel use x EF);</td>
+</tr>
+<tr class="even">
+<td>0.0.12</td>
+<td>2026-10-09</td>
+<td>Revenues: existing tax revenue, existing subsidy cost and new-policy revenue as separate calculations per subsector and fuel;</td>
+</tr>
+<tr class="odd">
+<td>0.0.11</td>
+<td>2026-10-09</td>
+<td>Horizon 2040;</td>
+</tr>
+<tr class="even">
+<td>0.0.10</td>
+<td>2026-10-08</td>
+<td>Other oil products treated like the other oil products (pass-through and margin from data);</td>
+</tr>
+<tr class="odd">
+<td>0.0.9</td>
+<td>2026-10-08</td>
+<td>Domestic price projection (legacy method) in section 2: international prices by source, supply cost, excise and other taxes with pass-through, retail price b…</td>
+</tr>
+<tr class="even">
+<td>0.0.8</td>
+<td>2026-10-08</td>
+<td>Shadow price on the efficiency margin of fuel use;</td>
+</tr>
+<tr class="odd">
+<td>0.0.7</td>
+<td>2026-10-08</td>
+<td>Legacy CPAT section layout (1 Policies, 3 Power, 5-8 sectors, 11 Results;</td>
+</tr>
+<tr class="even">
+<td>0.0.6</td>
+<td>2026-10-08</td>
+<td>MTInputs sheet per scenario;</td>
+</tr>
+<tr class="odd">
+<td>0.0.5</td>
+<td>2026-10-08</td>
+<td>White band text;</td>
+</tr>
+<tr class="even">
+<td>0.0.4</td>
+<td>2026-10-08</td>
+<td>Row outline: blocks roll up.</td>
+</tr>
+<tr class="odd">
+<td>0.0.3</td>
+<td>2026-10-08</td>
+<td>Variable codes in column A;</td>
+</tr>
+<tr class="even">
+<td>0.0.2</td>
+<td>2026-10-08</td>
+<td>Inputs sheet by fuel/subsector (lookups separated from formulas);</td>
+</tr>
+<tr class="odd">
+<td>0.0.1</td>
+<td>2026-10-08</td>
+<td>First build: design 2 price -&gt; fuel-use prototype, Egypt base data, 2 scenarios.</td>
+</tr>
+</tbody>
+</table>
+<section id="cpat-ai-distribution-prototype-standalone-module-excel_aidistribution" class="level2">
+<h2 class="anchored" data-anchor-id="cpat-ai-distribution-prototype-standalone-module-excel_aidistribution">CPAT-AI Distribution Prototype (standalone module, <code>excel_ai/distribution/</code>)</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Date</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.0.4</td>
+<td>2026-10-29</td>
+<td>Cut from the mitigation prototype v1.0.4 (outputs tab MTOutputs in the legacy layout); versions aligned. Values unchanged.</td>
+</tr>
+<tr class="even">
+<td>1.0.3</td>
+<td>2026-10-29</td>
+<td>Cut from the mitigation prototype v1.0.3. Update from Mitigation looks in <code>permalink_countryeditable\</code> (next to the workbook, then one folder up) before <code>permalink\</code>; in <code>permalink_countryeditable/</code> it reads the Mitigation copy beside it. Values unchanged.</td>
+</tr>
+<tr class="odd">
+<td>1.0.2</td>
+<td>2026-10-29</td>
+<td>Cut from the mitigation prototype v1.0.2 (versions aligned with Mitigation and Coded CPAT; ScenarioDefinition has the input row ModelForm). Distribution method and values unchanged. Replicated by Coded CPAT 1.0.2p1.1.</td>
+</tr>
+<tr class="even">
+<td>1.0.0</td>
+<td>2026-10-29</td>
+<td>First full release (user 2026-10-29), cut from the mitigation prototype v1.0.0: Distribution 0.1.4 as released. Replicated number for number by Coded CPAT 1.0.0p1.0.</td>
+</tr>
+<tr class="odd">
+<td>0.1.4</td>
+<td>2026-10-29</td>
+<td>Cut from the mitigation prototype v0.9.2: bug M22 fixed (found by Coded CPAT): the 25th/75th percentile recycling rows (hrec) add the public investment amount per person (pui of the sample, LCU), not its % row.</td>
+</tr>
+<tr class="even">
+<td>0.1.3</td>
+<td>2026-10-29</td>
+<td>Cut from the mitigation prototype v0.9.0 (remaining functionality, reverts to legacy, data from legacy 465, last historical price year 2024); the Distribution method unchanged.</td>
+</tr>
+<tr class="odd">
+<td>0.1.2</td>
+<td>2026-10-29</td>
+<td>Cut from the mitigation prototype v0.8.5 (combustion emission factors as legacy, issue I98; data problems as issues).</td>
+</tr>
+<tr class="even">
+<td>0.1.1</td>
+<td>2026-10-28</td>
+<td>Cut from the mitigation prototype v0.8.4: ScenarioDefinition on the rows of legacy 465 with a complete set of names (bug L137, issue I87); the mitigation workbook is looked for in permalink/ too; file named _v0.1.1 at the top of excel_ai/ (NORMS 5a).</td>
+</tr>
+<tr class="odd">
+<td>0.1.0</td>
+<td>2026-10-22</td>
+<td>First standalone module, cut from the mitigation prototype v0.8.1; input from Mitigation by the button Update from Mitigation (section 19a).</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

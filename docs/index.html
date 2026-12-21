@@ -79,10 +79,12 @@
   <a class="brand" href="#home" title="Home"><img src="CPAT_full_documentation_html/00/media/image1.png" alt="CPAT logo"><span>CPAT</span></a>
   <nav class="tabs" role="tablist">
     <a class="tab" role="tab" id="tab-home" href="#home" aria-controls="panel-home">Home</a>
+    <a class="tab" role="tab" id="tab-newdocs" href="#newdocs" aria-controls="panel-newdocs">Documentation (new)</a>
     <a class="tab" role="tab" id="tab-methodology" href="#methodology" aria-controls="panel-methodology">Methodology</a>
     <a class="tab" role="tab" id="tab-model" href="#model" aria-controls="panel-model">CPAT-AI Model</a>
     <a class="tab" role="tab" id="tab-excel-ai" href="#excel-ai" aria-controls="panel-excel-ai">CPAT Excel-AI</a>
     <a class="tab" role="tab" id="tab-python" href="#python" aria-controls="panel-python">CPAT Python</a>
+    <a class="tab" role="tab" id="tab-guides" href="#guides" aria-controls="panel-guides">Guides</a>
   </nav>
   <div class="spacer"></div>
   <a class="newwin" id="newwin" href="#" target="_blank" rel="noopener">Open in its own window &#8599;</a>
@@ -103,6 +105,10 @@
 
     <h2>The four parts of this site, and the codes map</h2>
     <div class="cards">
+      <a class="card" href="#newdocs"><h3>Documentation (new structure)</h3>
+        <p>The whole documentation in one structure, in three parts: the documentation (methodology, the CPAT-AI model and
+          implementation notes for Excel-AI and Python, chapter by chapter), the summary equations, and every equation with
+          its implementation assumptions.</p></a>
       <a class="card" href="#methodology"><h3>Methodology</h3>
         <p>The CPAT documentation: the methods of the mitigation, multipliers, distribution, air-pollution and road-transport
           modules, with the corrections the project has made to it.</p></a>
@@ -122,6 +128,12 @@
           <code>excel_ai/core/CPAT-AI_CodesMap_latest.xlsx</code>.</p></a>
     </div>
 
+    <h2>Try CPAT online</h2>
+    <p><a href="coded-online/"><b>CPAT online (Coded CPAT)</b></a>: the Shiny app running in your browser (Shinylive; nothing to install). It uses the <b>Open</b> data edition (public data only, so results differ from the Excel CPAT, which uses the Main data). The first load takes a few minutes while the browser fetches Python and the model.</p>
+
+    <h2>Guides and records</h2>
+    <p><a href="#guides">Guides</a>: the Quick Start, the setup guide, the release notes, the equation books, the legacy bug register and its cell plans, as web pages (generated from their Word and Markdown sources by <code>docs/site/build_site.py</code>).</p>
+
     <h2>In numbers</h2>
     <div class="facts">
       <div class="fact"><b>231</b>bugs found in legacy CPAT, all fixed in Excel-AI, each with a cell-level fix plan</div>
@@ -130,22 +142,20 @@
       <div class="fact"><b>&lt; 1 s</b>for one country and two scenarios in CPAT Python</div>
     </div>
 
-    <h2>Try CPAT online</h2>
-    <p><a href="coded-online/"><b>CPAT online (Coded CPAT 2.2.5p2.27)</b></a>: the Shiny app running in your browser (Shinylive; nothing to install). It uses the <b>Open</b> data edition (public data only, so results differ from the Excel CPAT, which uses the Main data). The first load takes a few minutes while the browser fetches Python and the model.</p>
-
     <h2>Slides</h2>
-    <p>The decks for CPAT-AI 2.0 (November 2026); country teams start with deck 0. Earlier decks: <code>docs/presentations/archive/</code>.</p>
+    <p>The four decks for CPAT-AI 2.2 (14 December 2026, release 2.2.5): everyone starts with deck 1, country teams use deck 2, developers deck 3, Python users deck 4. Earlier decks: the git history.</p>
     <div class="cards">
-      <a class="deck-card" href="presentations/00_CPAT-AI_CountryWork_latest.pptx" style="display:flex;flex-direction:column;gap:8px;background:#fff;text-decoration:none;border:1px solid #dee2e6;border-radius:6px;padding:10px;margin:0 0 12px;color:inherit"><img src="presentations/thumbs/00_CPAT-AI_CountryWork_latest.png" alt="First slide of 0. How to use CPAT and the MT for country work" style="width:100%;border-radius:4px;border:1px solid #dee2e6;margin:0"><span><b style="color:#2780e3">0. How to use CPAT and the MT for country work (country teams: start here)</b><br><span style="font-size:.9em;color:#6c757d">Where to get CPAT; the three folders (master, active_workbooks: git-ignored, published_cpat); activating; slicing CPAT for one country; entering scenarios; settings; reading results; the MT, its batch runs and every macro; data editions; troubleshooting; the other decks; 23 slides · PowerPoint, latest version</span></span></a>
-      <a class="deck-card" href="presentations/01_CPAT-AI_UserGuide_latest.pptx" style="display:flex;flex-direction:column;gap:8px;background:#fff;text-decoration:none;border:1px solid #dee2e6;border-radius:6px;padding:10px;margin:0 0 12px;color:inherit"><img src="presentations/thumbs/01_CPAT-AI_UserGuide_latest.png" alt="First slide of 1. CPAT-AI user guide (start here)" style="width:100%;border-radius:4px;border:1px solid #dee2e6;margin:0"><span><b style="color:#2780e3">1. CPAT-AI user guide (start here)</b><br><span style="font-size:.9em;color:#6c757d">The repository, key files, the latest CPAT and how to activate it, developing with Claude Code and GitHub Copilot, pushing and pulling, credits, bugs, issues and norms, example prompts; 22 slides · PowerPoint, latest version</span></span></a>
-      <a class="deck-card" href="presentations/02_CPAT-AI_Excel_latest.pptx" style="display:flex;flex-direction:column;gap:8px;background:#fff;text-decoration:none;border:1px solid #dee2e6;border-radius:6px;padding:10px;margin:0 0 12px;color:inherit"><img src="presentations/thumbs/02_CPAT-AI_Excel_latest.png" alt="First slide of 2. CPAT-AI Excel: pitch and guide" style="width:100%;border-radius:4px;border:1px solid #dee2e6;margin:0"><span><b style="color:#2780e3">2. CPAT-AI Excel: pitch and guide</b><br><span style="font-size:.9em;color:#6c757d">What is new in 2.0, what is better than CPAT 1.0, what we found, the workbook's tabs, the User-defined page, the Dashboard, Comparison, Climate and Macro-Fiscal diagnostics; 22 slides · PowerPoint, latest version</span></span></a>
-      <a class="deck-card" href="presentations/03_CPAT-AI_Python_latest.pptx" style="display:flex;flex-direction:column;gap:8px;background:#fff;text-decoration:none;border:1px solid #dee2e6;border-radius:6px;padding:10px;margin:0 0 12px;color:inherit"><img src="presentations/thumbs/03_CPAT-AI_Python_latest.png" alt="First slide of 3. CPAT-AI Python (Coded CPAT)" style="width:100%;border-radius:4px;border:1px solid #dee2e6;margin:0"><span><b style="color:#2780e3">3. CPAT-AI Python (Coded CPAT)</b><br><span style="font-size:.9em;color:#6c757d">The Python twin of CPAT-AI 2.0: status, how a run works, speed, data, testing, the bugs found, the command line, the Shiny app, the package; 18 slides · PowerPoint, latest version</span></span></a>
+      <a class="deck-card" href="presentations/01_CPAT-AI_Introduction_latest.pptx" style="display:flex;flex-direction:column;gap:8px;background:#fff;text-decoration:none;border:1px solid #dee2e6;border-radius:6px;padding:10px;margin:0 0 12px;color:inherit"><img src="presentations/thumbs/01_CPAT-AI_Introduction_latest.png" alt="First slide of 1. Introduction to CPAT-AI (start here)" style="width:100%;border-radius:4px;border:1px solid #dee2e6;margin:0"><span><b style="color:#2780e3">1. Introduction to CPAT-AI (start here)</b><br><span style="font-size:.9em;color:#6c757d">For everyone: what CPAT-AI is and why, what it covers, where it stands, what is new in 2.2 (one folder 1. Latest Cpat, a light CPAT with nine countries and the data file beside it, the User-defined page A-F, localisation), what we found, the documentation; 18 slides · PowerPoint, latest version</span></span></a>
+      <a class="deck-card" href="presentations/02_CPAT-AI_CountryWork_latest.pptx" style="display:flex;flex-direction:column;gap:8px;background:#fff;text-decoration:none;border:1px solid #dee2e6;border-radius:6px;padding:10px;margin:0 0 12px;color:inherit"><img src="presentations/thumbs/02_CPAT-AI_CountryWork_latest.png" alt="First slide of 2. User guide: CPAT-AI for country work (country teams)" style="width:100%;border-radius:4px;border:1px solid #dee2e6;margin:0"><span><b style="color:#2780e3">2. User guide: CPAT-AI for country work (country teams)</b><br><span style="font-size:.9em;color:#6c757d">Getting CPAT from excel_ai/1. Latest Cpat; activating; tailoring to a country (language, currency, units); slicing CPAT for one country; the User-defined page A-F, Pre-defined and Settings; the four dashboards; the MT, its batch runs and every macro; data editions; troubleshooting; 31 slides · PowerPoint, latest version</span></span></a>
+      <a class="deck-card" href="presentations/03_CPAT-AI_Developing_latest.pptx" style="display:flex;flex-direction:column;gap:8px;background:#fff;text-decoration:none;border:1px solid #dee2e6;border-radius:6px;padding:10px;margin:0 0 12px;color:inherit"><img src="presentations/thumbs/03_CPAT-AI_Developing_latest.png" alt="First slide of 3. User guide: developing CPAT-AI" style="width:100%;border-radius:4px;border:1px solid #dee2e6;margin:0"><span><b style="color:#2780e3">3. User guide: developing CPAT-AI</b><br><span style="font-size:.9em;color:#6c757d">The repository and key files, Claude Code and GitHub Copilot, bugs and issues, checks in two tiers, circular-reference prevention, how we work on GitHub (from 30 November 2026), how Excel-AI is built and released, RELEASING and CONTRIBUTING, example prompts; 35 slides · PowerPoint, latest version</span></span></a>
+      <a class="deck-card" href="presentations/04_CPAT-AI_Python_latest.pptx" style="display:flex;flex-direction:column;gap:8px;background:#fff;text-decoration:none;border:1px solid #dee2e6;border-radius:6px;padding:10px;margin:0 0 12px;color:inherit"><img src="presentations/thumbs/04_CPAT-AI_Python_latest.png" alt="First slide of 4. CPAT-AI Python (Coded CPAT)" style="width:100%;border-radius:4px;border:1px solid #dee2e6;margin:0"><span><b style="color:#2780e3">4. CPAT-AI Python (Coded CPAT)</b><br><span style="font-size:.9em;color:#6c757d">Coded CPAT all in one: status, how a run works, speed, data, the code, testing, the bugs found, the command line, the Shiny app, the package, the design questions; 27 slides · PowerPoint, latest version</span></span></a>
     </div>
 
     <h2>Recent changes</h2>
     <ul>
-      <li><b>2026-12-15.</b> CPAT 2.2.5. <a href="coded-online/">CPAT online</a>: Coded CPAT in the browser on the Open data edition. The built workbooks (CPAT, MT, data file) are on the GitHub Releases page of the repository.</li>
-      <li><b>2026-11-18.</b> New deck 0, <a href="presentations/00_CPAT-AI_CountryWork_latest.pptx">How to use CPAT and the MT for country work</a>: for country teams, non-technical; getting, activating and slicing CPAT for one country, scenarios, settings, the MT and its macros.</li>
+      <li><b>2026-12-14.</b> The decks, the Quick Start, the guide to the workbook and the CPAT Excel-AI tab brought to release 2.2.5: the folder <code>excel_ai/1. Latest Cpat</code> with <code>MT_v2.2.5.xlsm</code>, <code>CPAT_v2.2.5_prebuild.xlsx</code> and its data file <code>CPAT_data.xlsx</code>; the User-defined page A-F of 2.2; the MT's Overview (was Dashboard); the data editions Main, Default, Open and EMM.</li>
+      <li><b>2026-11-24.</b> The six decks consolidated into four, up to date with CPAT 2.1.3: <a href="presentations/01_CPAT-AI_Introduction_latest.pptx">Introduction</a>, <a href="presentations/02_CPAT-AI_CountryWork_latest.pptx">Country work</a>, <a href="presentations/03_CPAT-AI_Developing_latest.pptx">Developing</a>, <a href="presentations/04_CPAT-AI_Python_latest.pptx">Python</a>; one builder, <code>presentations/build/build_decks.js</code>.</li>
+      <li><b>2026-11-18.</b> New deck 0 (now deck 2), <a href="presentations/02_CPAT-AI_CountryWork_latest.pptx">How to use CPAT and the MT for country work</a>: for country teams, non-technical; getting, activating and slicing CPAT for one country, scenarios, settings, the MT and its macros.</li>
       <li><b>2026-11-17.</b> CPAT-AI 2.0. The decks consolidated into three: the user guide, CPAT-AI Excel (pitch and guide) and CPAT-AI Python; the earlier decks moved to <code>presentations/archive/</code>.</li>
       <li><b>2026-11-02.</b> Documentation release 1.5: Excel-AI Mitigation and Master 1.5.1. The Master runs many
         countries and scenarios from its Dashboard (Activate all, Run scenarios, Update data; the other macros on one
@@ -194,6 +204,12 @@
 </section>
 
 <!-- CPAT Python (Quarto book, sources in CPAT_coded_documentation_qmd) -->
+<section class="panel" id="panel-newdocs" role="tabpanel" aria-labelledby="tab-newdocs" hidden>
+  <iframe data-src="newdocs_html/index.html?v=20261201a" title="CPAT Documentation (new structure)"></iframe>
+</section>
+<section class="panel" id="panel-guides" role="tabpanel" aria-labelledby="tab-guides" hidden>
+  <iframe data-src="guides_html/index.html" title="Guides and records"></iframe>
+</section>
 <section class="panel" id="panel-python" role="tabpanel" aria-labelledby="tab-python" hidden>
   <iframe data-src="CPAT_coded_documentation_html/index.html?v=20261101a" title="CPAT Python"></iframe>
 </section>
@@ -201,7 +217,7 @@
 <script>
   // Hash routing: #home (default), #methodology, #model, #excel-ai or #python; each book loads the first time its tab is shown.
   // The earlier names (#documentation, #cpat-ai, #coded) still work.
-  var tabs = ['home', 'methodology', 'model', 'excel-ai', 'python'];
+  var tabs = ['home', 'newdocs', 'methodology', 'model', 'excel-ai', 'python', 'guides'];
   var aliases = { documentation: 'methodology', 'cpat-ai': 'excel-ai', coded: 'python' };
 
   function route() {

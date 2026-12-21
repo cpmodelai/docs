@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Coded CPAT changelog – CPAT-AI: guides and records</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c2b13731c17a94a9f2a0611b5709ac85.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./excel_ai_core_CHANGELOG.html">Release notes</a></li><li class="breadcrumb-item"><a href="./coded_CHANGELOG.html">Coded CPAT changelog</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT-AI: guides and records</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Guides and records</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Guides</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_QuickStart.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quick Start for people</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_SetupGuide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Setup guide</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_1_Latest_Cpat_README.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Using the release files (1. Latest Cpat)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_CPAT_Excel365_checks_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Checks in Excel 365 (2.2.5)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_Documentation_Styling_Guide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Documentation styling guide</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Release notes</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_CHANGELOG.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT-AI (Excel-AI) changelog</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_CHANGELOG.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Coded CPAT changelog</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_equations_Equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Equations (Excel-AI)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_equations_Equations_codes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Equations with their codes (Coded CPAT)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_mitigation_docs_CPAT_AI_Mitigation_Methods.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mitigation methods (Excel-AI)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_project_Spec.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coded CPAT specification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Legacy CPAT: bugs and differences</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Bugs_v2_2_6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Legacy CPAT bugs (2.2.6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Differences_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Legacy CPAT differences (2.2.5)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_CPAT_AI_vs_Legacy_Summary_v2_2_0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT-AI against legacy: summary (2.2.0)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_reviews_CPAT_AI_Bugs_and_Issues_status_2026_11_24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bugs and issues: status (2026-11-24)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Cell plans (2.2.5)</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_Overview_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Overview</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_0_MajorIssues_WholeModel_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">0 Major issues, whole model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_1_Mitigation_DemandFeebatesInputs_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 Mitigation: demand, feebates, inputs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_2_Mitigation_PricesTaxesSubsidies_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 Mitigation: prices, taxes, subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_3_Mitigation_EmissionsCoBenefits_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 Mitigation: emissions, co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_4_Mitigation_RevenueMacroDistributional_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 Mitigation: revenue, macro, distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_5_Mitigation_PowerETS_CBAM_GreenInvestment_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 Mitigation: power, ETS, CBAM, green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_6_AirPollution_Pigouvian_ResidentialExemption_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 Air pollution, Pigouvian, residential exemption</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_7_RoadTransportEngineer_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 Road transport engineer</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_8_RoadPrices_TransportCoBenefits_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 Road prices, transport co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_9_Distribution_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 Distribution</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Plans and methods</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Spending measures: methodology (v6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_plans_Lighter_build_plan.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lighter build plan</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./data_public_sources_activity_Datastep_downloads.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Activity data: the downloads</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./excel_ai_core_CHANGELOG.html">Release notes</a></li><li class="breadcrumb-item"><a href="./coded_CHANGELOG.html">Coded CPAT changelog</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Coded CPAT changelog</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Source: <code>coded/CHANGELOG.md</code> in the repository; this page is generated from it by <code>docs/site/build_site.py</code>.</em></p>
+<p>One row per release, newest last (root <code>NORMS.md</code> 5b). The version is <code>&lt;Excel-AI version&gt;p&lt;Python version&gt;</code> (D14): the Python version of the replication of that Excel-AI version. Full notes: <code>../CAVEATS.md</code>. Git tag: <code>coded-v&lt;version&gt;</code>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Date</th>
+<th>Description</th>
+<th>Max abs diff against Excel-AI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0.9.1p0.1</td>
+<td>2026-10-29</td>
+<td>First release. Replicates Excel-AI 0.9.1 (mitigation, every Mitigation sheet section incl.&nbsp;the road engineer model, welfare and efficient prices) and Distribution 0.1.3, readable first (one function per equation of the equation list); one entry point <code>cpat_model.run</code> for the command line (<code>run_model.py</code>), the Shiny app and the tests; reruns compute only changed scenarios (one country, two scenarios 0.8 s). Excel-AI prototype bugs are not replicated: M15, M16, M19, M20, M21, M22 fixed in Python (M17 follows the prototype’s fix; M18 withdrawn).</td>
+<td>Egypt, scenarios 1-2, 2022-2041: every output code within 1e-9 (relative above 1) except the known differences of the bugs fixed in Python: <code>gdpn</code> (x 1e9, M19) and 12 distribution percentile rows of group 2 (M22) (<code>cpat_testing/compare/known_differences.py</code>)</td>
+</tr>
+<tr class="even">
+<td>0.9.2p0.1</td>
+<td>2026-10-29</td>
+<td>Replicates Excel-AI 0.9.2 and Distribution 0.1.4, which fixed the prototype bugs Coded CPAT found (M15-M17, M19-M22; M18 withdrawn): new rows <code>vatgen</code> (M15) and <code>trimphv.pas.phv</code> (M17) built; M17 and M21 aligned with the prototype’s fixes; the IEA gas series read by their World Bank labels (M20). No known differences remain.</td>
+<td>Egypt, scenarios 1-2, 2022-2041: every output code within 1e-9 (7,472 reference codes per scenario, 7,458 with values); Distribution: every code (1,684)</td>
+</tr>
+<tr class="odd">
+<td>1.0.0p1.0</td>
+<td>2026-10-29</td>
+<td>First full release. Replicates Excel-AI 1.0.0 and Distribution 0.2.0 (was 1.0.0) (0.9.2 and 0.1.4 as released, with the methane fee cap in its short form, M21: <code>IF(a=0, 0, MIN(fee, IFERROR(a^(-1/b), fee)))</code>, now in Python too). Phase 5 done: the Python recomputations (distribution), every stored scenario, a clear error for a country without base data, the legacy comparison. An overview deck (<code>cpat_documentation/Coded-CPAT_Overview_v&lt;version&gt;.pptx</code>) and the documentation book (website tab Coded CPAT).</td>
+<td>Egypt, scenarios 1-2, 2022-2041: every output code within 1e-9 (7,472 reference codes per scenario, 7,458 with values); stored scenarios 1 and 3-6: 615 key codes; Distribution: every code (1,684)</td>
+</tr>
+<tr class="even">
+<td>1.0.2p1.1</td>
+<td>2026-10-29</td>
+<td>Replicates Excel-AI 1.0.2 and Distribution 0.2.1 (was 1.0.2) (versions aligned, user 2026-10-29). Methane abatement curves: the CH4Inputs average where the country coefficient is 0 or missing, as legacy and Excel-AI 1.0.2 (issue I152; <code>emissions.curve_coefficient</code>, tested on Dominica livestock). <code>ModelForm</code> read from Excel-AI’s ScenarioDefinition (the Python-only input row removed). Vehicle-stock codes <code>pass/fre/motor.own.tot</code>, <code>tot.own.tot</code> (from Excel-AI’s codes). References re-extracted from the 1.0.2 workbooks.</td>
+<td>Egypt, scenarios 1-2, 2022-2041: every output code within 1e-9; stored scenarios; Distribution: every code (1,684); 65 tests pass</td>
+</tr>
+<tr class="odd">
+<td>1.0.3p1.1</td>
+<td>2026-10-29</td>
+<td>Replicates Excel-AI 1.0.3 and Distribution 0.2.2 (was 1.0.3) (data links only; versions aligned). References re-extracted.</td>
+<td>Egypt, scenarios 1-2: every output code within 1e-9; Distribution every code; 65 tests pass</td>
+</tr>
+<tr class="even">
+<td>1.0.4p1.2</td>
+<td>2026-10-29</td>
+<td>Replicates Excel-AI 1.0.4 and Distribution 0.2.3 (was 1.0.4) (outputs tab MTOutputs in the legacy layout; versions aligned). StoredOutputs now holds every Mitigation row of MTOutputs (about 830 codes per stored scenario, was 123); the stored-output test compares them all (text cells skipped; distribution codes by decile where stored). References re-extracted.</td>
+<td>Egypt: every output code within 1e-9; stored scenarios 1 and 3-6: every stored code</td>
+</tr>
+<tr class="odd">
+<td>1.1.0p1.3</td>
+<td>2026-10-30</td>
+<td>Replicates Excel-AI 1.1.0 and Distribution 0.3.0 (was 1.1.0) on data edition <strong>Public01</strong> (public data; the six proprietary tables perturbed, ±3%, identities kept; the real data only in the private edition Full01). References and the baseline CO2 re-extracted from the 1.1.0 workbooks; the 1.0.4 references (from the real data) removed. Tests read data values from the tidy tables, never typed literals. Model code unchanged.</td>
+<td>Egypt (Public01), scenarios 1-2, 2022-2041: every output code within 1e-9 (15,100 reference codes); stored scenarios; Distribution every code (1,684); 65 tests pass</td>
+</tr>
+<tr class="even">
+<td>1.1.0p1.4</td>
+<td>2026-10-31</td>
+<td>The engineer road model switched on (<code>TrModel</code> = Engineer) as in Excel-AI: road gasoline, diesel, LPG, gas and biofuels from section 5b (<code>fuel_use._use</code>, EQ-M3.2) and road electricity demand after the base year (<code>power.step</code>, EQ-M4.1); was <code>NotImplementedError</code>. Year loop: road before power, again after power in the base year and the transport data years (with power once more where road electricity changed), its result rows after fuel use; population and <code>gdp.pos.usd</code> set at the start of the year. New reference <code>excel_ai_1.1.0_engineer.csv</code> (Excel-AI 1.1.0 recalculated in LibreOffice with scenario 2 on Engineer; LibreOffice equals the stored values of the shipped scenarios exactly) and <code>test_road_engineer.py</code>.</td>
+<td>Egypt, scenarios 1-2 and scenario 2 on Engineer: every output code within 1e-9; Distribution every code; 69 tests pass</td>
+</tr>
+<tr class="odd">
+<td>1.3.1p1.5</td>
+<td>2026-11-01</td>
+<td>Replicates Excel-AI 1.3.1 and Distribution 0.5.1 (its own 0.x line; was 1.3.0) and writes the output codes of Excel-AI 1.4.0: every dotted code variable one token (<code>txo_co2e</code>, <code>pav_leg</code>, <code>gdp_pos_usd</code>; 909 rows per scenario) and the cost components <code>cost.&lt;sector&gt;.&lt;fuel&gt;.&lt;component&gt;</code> of 1.3.0 (<code>cpat_model/core/excel_ai/codes.py</code>: <code>code_v13</code>, <code>code_v14</code>, <code>stem_v14</code>, <code>current</code> for the codes of older releases; <code>variables.csv</code> columns <code>code</code> and <code>code_excel_ai</code>). The extractor reads the release by version (<code>excel_ai/core/tools/release.py</code>), the new tab names (Scenarios, Settings, Mappings, FromAP, FromTrans), Mitigation rows by code and the Settings and Mappings tables and the data step by their headings (sections renumbered and rows moved in 1.3.0); <code>make_recalc_reference.py</code> (was <code>make_engineer_reference.py</code>) activates the release (shipped to 2035) and recalculates it in LibreOffice. The leakage fuel read from CookingFuel (<code>xai_cooking_fuel</code>), not WHOCooking, as Excel-AI 1.2.2 (Egypt: lpg, unchanged). Prototype bugs fixed in Excel-AI 1.4.0 aligned (NORMS 0.3): M23 (electricity producer subsidy counted twice: <code>rgap</code> net of <code>pseu</code>, <code>rpsu</code> books electricity as cons x pseu + pser) and M24 (methane-fee deadweight cost <code>mfc</code> x intensity index <code>ch4.int</code>); neither changes an Egypt result.</td>
+<td>Egypt, scenarios 1-2, 2022-2041: every output code within 1e-9 (15,100 reference codes, 14,750 with values; 1.3.1 recalculated equals its stored values to 2035 and the 1.1.0 references through the code map, max abs diff 0); scenario 2 on Engineer: every code; stored scenarios 1, 3-6 (1.1.0 StoredOutputs through the code map); Distribution 0.5.1 every code (1,684); 70 tests pass</td>
+</tr>
+<tr class="even">
+<td>1.5.0p1.6</td>
+<td>2026-11-03</td>
+<td>Still replicates Excel-AI 1.5.0 (reference unchanged) and ports, ahead of the re-pin, the rows Excel-AI 1.9.0 adds: effective carbon rate by sector (<code>ecr.&lt;sector&gt;.all</code>) and interim averted deaths (<code>vsl.all.all</code>, <code>avd.all.all</code>). <code>PYTHON_VERSION</code> 1.6.</td>
+<td>Egypt, scenarios 1-2: the 14 new codes within 1e-9 of the 1.9.0 build; 70 tests pass</td>
+</tr>
+<tr class="odd">
+<td>1.5.0p1.7</td>
+<td>2026-11-04</td>
+<td>Excel-AI 1.9.2’s scenario set: scenario 4 (P3) the carbon price $50/tCO2 (was Package B, the ETS; user 2026-11-04); <code>test_stored_outputs</code> compares it with the 1.1.0 reference’s scenario 6 (same definition). Data: <code>prices_domestic</code> in the full legacy column layout (info columns as text; read as 0 where a number is expected, as before). <code>PYTHON_VERSION</code> 1.7.</td>
+<td>Egypt, scenarios 1-4: every stored output code within 1e-9; 70 tests pass</td>
+</tr>
+<tr class="even">
+<td>1.5.0p1.8</td>
+<td>2026-11-06</td>
+<td>Excel-AI’s stored scenario-1 table (BaselineCO2) computed by Coded CPAT for any country (TODO 000q; <code>data/scripts/build_baseline_co2.py</code>). <code>Settings.stored_path</code> (None = the edition’s <code>inputs/baseline_co2.csv</code>, ’’ = none); a missing stored key, country or year reads 0, as Excel-AI’s IFERROR (<code>policies.stored_value</code>; <code>emissions</code> ghg.k, <code>power</code> EFCalib, <code>ch4bs</code>); the stored table cached by path and file time, and part of the baseline key; editions outside this repository found through <code>CPAT_DATA_&lt;EDITION&gt;</code> (<code>settings.edition_root</code>, as <code>data/scripts/editions.py</code>). Results unchanged.</td>
+<td>Egypt: unchanged (58 + 12 tests pass); the script on Public01 reproduces Excel-AI’s stored Egypt table (440 values, max relative diff 4e-15)</td>
+</tr>
+<tr class="odd">
+<td>1.5.0p1.9</td>
+<td>2026-11-09</td>
+<td>Countries without WEO data run: WEO aliases (PSE -&gt; WBG, XKX -&gt; KOS), real GDP growth missing in the WEO -&gt; the median of the country’s region (world median without one), a WEO series ending before 2018 (Syria) extended from its last data year (<code>header.py</code>). Before, every projected year of about 20 territories (and Cuba, North Korea, Palestine, Kosovo) was NaN and Syria stopped (KeyError). Countries with WEO data unchanged (tests 70/70). Coded CPAT only until Excel-AI’s Inputs_macro takes the same fallback.</td>
+<td>0 (Egypt; reference unchanged)</td>
+</tr>
+<tr class="even">
+<td>1.5.0p1.10</td>
+<td>2026-11-09</td>
+<td>GDP in USD: NGDP / exchange rate (Excel-AI) unless it is outside 0.5-2 times the WEO’s own GDP in USD (NGDPD): then NGDPD (<code>header.USD_CHECK</code>). Affects 11 countries with currency-unit breaks in the WEO (Croatia, Iran, Lebanon, Liberia, Sierra Leone, Somalia, Sudan, Turkmenistan, Venezuela, Yemen, Zimbabwe): their GDP in USD was 1/50 to 1/2500 of the real level, so the income-elasticity adjustment and electricity demand exploded (Venezuela’s industrial gas x 3e7 in one year, Somalia and Zimbabwe x 4). Others unchanged (tests 70/70). Coded CPAT only (Excel-AI: TODO 000r).</td>
+<td>0 (Egypt; reference unchanged)</td>
+</tr>
+<tr class="odd">
+<td>1.5.0p1.11</td>
+<td>2026-11-09</td>
+<td>A balance with no electricity generation (the real data of Micronesia, Gibraltar, Northern Marianas, Tuvalu): oil-fired generation equal to the final electricity demand (fuel input at 35% efficiency; <code>power_data.no_generation_fallback</code>), and the capacity and hydro shares guarded against a zero total. Before: ZeroDivisionError at <code>power_data.py</code> (shares of base capacity). Other countries unchanged (tests 70/70). Coded CPAT only.</td>
+<td>0 (Egypt; reference unchanged)</td>
+</tr>
+<tr class="even">
+<td>1.5.0p1.12</td>
+<td>2026-11-09</td>
+<td>A balance with no electricity demand either (Gibraltar’s real data): generation per unit of consumption 1 (<code>power_data.power_params</code>; was ZeroDivisionError at line 252); the power sector is then 0. Others unchanged (tests 70/70).</td>
+<td>0 (Egypt; reference unchanged)</td>
+</tr>
+<tr class="odd">
+<td>1.5.0p1.13</td>
+<td>2026-11-11</td>
+<td>Tests on the default edition (Default) where Public01 is not found (moved out of the repository by the user): the comparison tests against Excel-AI 1.5.0 (built on Public01) are skipped unless CPAT_DATA_PUBLIC01 points to it; the other tests edition-aware. A country without its IO_GTAP rows reads its GTAP region’s (as Excel-AI); without them, or without a survey, the run keeps its mitigation results and leaves the distribution out with a warning (was KeyError; TODO 000r). New test: KEN on Default. 25 passed, 46 skipped.</td>
+<td>not compared (reference on Public01)</td>
+</tr>
+<tr class="even">
+<td>1.5.0p1.14</td>
+<td>2026-11-11</td>
+<td>ConsGas, ConsCoa, ConsBio follow <code>BalancesOrConsumption</code> as Excel-AI 1.9.13-1.9.14 (fix (a)): with Balances (the default) the energy balance’s final use + non-energy use - own use, heat and power (<code>power_data.balance_use</code>; <code>ghg_data.consumption_total</code>, <code>prices.domestic_use</code>); before, EnergyCons whatever the setting (0 where EnergyCons is empty). Default edition: identical (EnergyCons consistent with the balance; <code>test_open_data.py</code>). TODO 000t.</td>
+<td>0 (Default)</td>
+</tr>
+<tr class="odd">
+<td>1.5.0p1.15</td>
+<td>2026-11-11</td>
+<td>Countries a legacy table does not cover (the WDI-filled territories; major difference MD1): ETS semi-elasticities the median of the World Bank region, national Ricke SCC the global value x the country’s share of world GDP (<code>policies.region_of</code>, <code>semi_region_medians</code>, <code>ricke_fallback</code>), as Excel-AI 1.9.32 (Inputs_macro ETSSemiSel, RickeNVal). Countries with data unchanged.</td>
+<td>0 (Default, Egypt)</td>
+</tr>
+<tr class="even">
+<td>1.5.0p1.16</td>
+<td>2026-11-12</td>
+<td>Toward the re-pin to Excel-AI 1.9.31 (overnight item 5): population of the macro series grows with UN WPP growth from 2026 (<code>header.un_growth_lp</code>, Excel-AI 1.9.10, LpUnFromYr); section-14 population = that series x 1000 (I154, Excel-AI 1.9.30); agriculture and waste methane from the inventory to BaseYr + 1, then x activity (I153; rows ch4.iny, ch4.a23); electricity externalities from the power fuels (I164: cc.ecy nat/glo, ecy.del; extcost, airpol.cost.s and scc.cost of electricity); the Default edition’s stored scenario-1 table <code>data/Default/inputs/baseline_co2.csv</code> (204 countries; build_baseline_co2.py) so CO2 and energy CH4 are calibrated as Excel-AI. Egypt baseline against the 1.9.31 release’s stored Outputs (724 codes, 2022-2035): 100% equal (was 70%). Still pinned to 1.5.0 (references, tests) until the formal re-pin.</td>
+<td>0 vs Excel-AI 1.9.31 (Egypt baseline, Outputs)</td>
+</tr>
+<tr class="odd">
+<td>1.9.54p2.0</td>
+<td>2026-11-15</td>
+<td>Replicates Excel-AI 1.9.54 (outputs as 1.9.51-1.9.55 but for their intended changes). Reference, engineer reference, structure tables, <code>variables.csv</code> and the scenario set from 1.9.54 (the set kept as <code>cpat_testing/compare/reference/excel_ai_1.9.54_scenarios.csv</code>, the package default; <code>../data/inputs/scenarios_excel_ai.csv</code> still has the 1.5.0 layout, TODO). Ported: carbon tax coverage by sector x fuel (ctcov, ctcs); input rows read from the derived <code>.m</code> rows; ScnMain a constant, TrModel a setting; fuel price reform, feebates and consumer subsidy phase-out by line with their own years (csp); ETS share of sector, price floor and offsets (ets.fl, ofs, ofp, ofc); phase-out of existing carbon pricing (xph); existing excise kept (xtf, xte); pass-through of the scenario (pcs); VAT normalisation (vatg, vnf, vtn, vte); TCP and TECP (new block <code>tecp.py</code>); non-energy instruments (ner, nep, nec, ghg.cut, ntx, nsb, na5, bgs) and their revenue rne in rtot; revenue use (fis.ru); coverage by group (cov_etg, cov_fbg); the other-oil efficient price line. 20 new equations. New test <code>test_instruments.py</code> against a LibreOffice recalculation with the new instruments on (<code>make_variant_reference.py</code>). Not ported: Distribution (still 0.5.1); parameter rows without values (trp_*, ch4_src, ch4_abc, ghg_invb). <code>PYTHON_VERSION</code> 2.0.</td>
+<td>Egypt, scenarios 1-2, 2022-2041: every reference code with values produced and within 1e-9 (17,968 codes; was 14,899 of 14,952 with 2,992 not produced); scenario 2 on Engineer and scenario 2 with the new instruments: every code (8,876 each); 53 tests pass, 22 skipped (references on Public01)</td>
+</tr>
+<tr class="even">
+<td>1.9.56p2.1</td>
+<td>2026-11-15</td>
+<td>Replicates Excel-AI 1.9.56 (mitigation), Distribution 0.6.27 (was 0.5.1) and, new, the <strong>Transport co-benefits module 0.1.4</strong> (<code>TCB_VERSION</code>; Air pollution stays the typed placeholder). Mitigation: reference, engineer reference, structure tables, <code>variables.csv</code> and the scenario set from 1.9.56 (the extractor finds a table on Settings or Mappings: the free-form block moved to Mappings); the ETS covers a covered sector in full (<code>etsc</code>: the group shares ETSShare_* removed); the consumer subsidy phase-out of a line takes its own share (<code>csp</code>: MAX(ShareofConsSubPhaBA, ConsSubShare_<line>), EQ-M1.15); the removed inputs (CTaxComplimentaryToETS, AdditionMitigationPoliciesNonEnergy, TrVatPolFactor, TrCustPolFactor) and ShareOfConsSubPha, PrcContPha read from their derived <code>.m</code> rows; AdditionalExcise a run setting (one value for every scenario); the 13 dissolved Constants (PassLo … WaccDefault) read from the settings (<code>excel_ai_tables.constant_reader</code>). Distribution: the 0.5.1 replication equals 0.6.27 (its formulas unchanged since); tests re-pinned to Default. Transport co-benefits: new <code>transport_cobenefits/equations.py</code> (EQ-T1.1-T1.14) and <code>module.py</code>: the module runs after Mitigation on every scenario (Mitigation keeps reading the typed per-km values of FromTrans, as Excel-AI), modes Legacy and Engineer (setting TcbMode), settings TCB_<key>; results <code>Results.tcb_by_code(country)</code>. New test <code>test_transport_cobenefits.py</code>, references <code>excel_ai_tcb_0.1.4.csv</code> and <code>variants/excel_ai_tcb_0.1.4_engineer.csv</code> (<code>make_tcb_engineer_reference.py</code>). The 1.9.54 and Distribution 0.5.1 references removed. <code>PYTHON_VERSION</code> 2.1.</key></line></td>
+<td>Egypt, scenarios 1-2, 2022-2041: every Mitigation reference code with values produced and within 1e-9 (17,984 codes; 132 parameter rows without values not produced); engineer road model and the instruments variant (now with a line’s own subsidy share and a price-control line ticked): 8,884 codes each; Distribution 0.6.27: 1,670 of 1,684 codes equal, the other 14 (hhbk, hrow) are positions in the survey table (Excel-AI’s tab holds every country), checked as one offset; Transport co-benefits: 70 of 70 codes (both groups), Legacy and Engineer; 70 tests pass, 11 skipped (references on Public01)</td>
+</tr>
+<tr class="odd">
+<td>1.9.56p2.2</td>
+<td>2026-11-16</td>
+<td>Still replicates Excel-AI 1.9.56, Distribution 0.6.27 and Transport co-benefits 0.1.4 (references unchanged). <strong>Code quality</strong> (TODO “Code quality”, user 2026-11-16): PEP 8 with 120-character lines, <code>ruff</code> (lint, format) and <code>mypy</code> (type hints on every function of the model and the app) in <code>pyproject.toml</code> and on every push (<code>.github/workflows/coded-lint.yml</code>); NORMS 10: no sums over sets, <code>zip(strict=)</code>, imports at the top, one name one meaning in a function; NORMS 1.6: a block keeps Excel-AI’s sections. <strong>Coded CPAT bugs fixed</strong> (new register kind CB): CB1 a run of two or more countries in one call failed (transport co-benefits; <code>cpat-run --countries A B</code>, the app); CB2 the methane decline read the first country’s GHG inventory year for every country (no effect on Default: 2024 everywhere); CB3 <code>tcp.all.all</code> summed over a set, its last bit changed with the process. Code made clearer, results identical: closures bind their loop variables, 9 names that held two things renamed, <code>Settings.baseline_inputs</code>, <code>xt.text_constant</code>, the app’s <code>server()</code> one function per tab, two app components that returned a stray one-element tuple. New test <code>test_multi_country.py</code>.</td>
+<td>Egypt, scenarios 1-2, 2022-2041: every Excel-AI 1.9.56 reference code with values produced and within 1e-9: 17,768 codes (counted as <code>test_every_code_matches_excel_ai</code>; 11,380 exactly equal; largest absolute difference 9.8e-4 on <code>psd.all.oil</code> (a value of 5e12: relative 1.9e-16), largest relative 4.2e-8 where the value is near 0 (absolute 2.3e-15)); the 1.9.56p2.1 release measured the same way gives the same figures (its row’s 17,984 was counted otherwise); engineer road model and instruments variant, Distribution 0.6.27, Transport co-benefits 0.1.4 within 1e-9 as before; 12 countries one by one bit-identical to 1.9.56p2.1; 88 tests pass, 11 skipped (references on Public01)</td>
+</tr>
+<tr class="even">
+<td>1.9.60p2.3</td>
+<td>2026-11-16</td>
+<td>Replicates Excel-AI 1.9.60: the ETS by sector (page C1: coverage, power’s benchmark, % auctioned), the CBAM industries 0% auctioned (CbamAuct); settings runs (<code>cpat_model.run_settings</code>, <code>cpat_model.inputs.settings_runs</code>, <code>cpat-run --settings-runs</code>, a Shiny panel); <code>Run_CPAT_App.bat</code>; main’s code-quality pass (1.9.56p2.2) merged. <code>PYTHON_VERSION</code> 2.3.</td>
+<td>Egypt, scenarios 1-2: every Mitigation reference code of 1.9.60 within 1e-9 (18,124); the instruments variant reference not regenerated yet (container restart); 86 tests pass</td>
+</tr>
+<tr class="odd">
+<td>1.9.60p2.3 (air pollution)</td>
+<td>2026-11-17</td>
+<td><strong>The air pollution module</strong> (<code>cpat_model/air_pollution/</code>, D10; <code>AP_VERSION</code> 0.1.3): Excel-AI’s AirPollution tab as the unified workbook 1.9.60 links it, every row (prep, block C, results, unit damages) from Coded CPAT’s Mitigation run and the edition’s air pollution tables; Mitigation’s wel.air, air.vpm, air.con.pm2, vsl, avd and welfare totals read it; the Pigouvian air charge keeps the stored values; the transport co-benefits module reads its VSL, earnings and deflator. Equation list appendix D (EQ-P1.1-P1.18). References <code>excel_ai_air_pollution_1.9.60.csv</code>, <code>excel_ai_unified_1.9.60.csv</code> (<code>make_ap_reference.py</code>, LibreOffice). Open: the Pigouvian stored block and the road rows of the unified workbook (TODO “Air pollution module”).</td>
+<td>Egypt, groups 1-2: every AirPollution number (58,830 cells) and output code within 1e-9 of the unified workbook; Mitigation’s air rows and the TCB rows equal</td>
+</tr>
+<tr class="even">
+<td>2.0.0p2.3</td>
+<td>2026-11-17</td>
+<td>Replicates <strong>Excel-AI 2.0.0</strong> (the 1.9.61 model, released as 2.0.0) on the real-data Main edition (tests now run on Main; the comparison tests skip on another edition), and Air pollution 0.1.5. New in the replication: the carbon tax enhancement and output-based feebate by sub-sector (<code>ctfb</code>, CtScale_/CtObr_; the page’s C2 feebate rows <code>fb</code> read by nothing), the capacity target per technology (<code>cty</code>, <code>ctsh</code>, <code>ctp</code>; manual capacity follows the path), green spending in GDP (<code>fis.gsp</code>, <code>fis.gsub</code>, <code>fis.ginv</code>, impulses at the current and public-investment multipliers, the residual revenue impulse <code>fis.impr</code>; PPP at PppWacc 0.08 over 20 years), settings scenarios by code (<code>--settings-table</code>), revenue use User-defined only. Distribution skips a country without survey rows (warning). Distribution re-pinned to 0.6.31 and Transport co-benefits to 0.1.6 (both built on Main from Mitigation 2.0.0); the instruments test leaves the rows that read the air pollution module to test_air_pollution, as test_mitigation does. Superseded references (1.9.56-1.9.61, Distribution 0.6.27, TCB 0.1.4) removed. <code>PYTHON_VERSION</code> 2.3. References <code>excel_ai_2.0.0*.csv</code> (recalculated, engineer, instruments variant), <code>excel_ai_air_pollution_2.0.0.csv</code>, <code>excel_ai_unified_2.0.0.csv</code>.</td>
+<td>Egypt, scenarios 1-2: every Mitigation, instruments-variant, engineer, Distribution, Transport co-benefits and air pollution reference code within tolerance; 104 tests pass, 11 skipped (Public01 references); data tests 23 pass</td>
+</tr>
+<tr class="odd">
+<td>2.0.2p2.3</td>
+<td>2026-11-17</td>
+<td>Replicates <strong>Excel-AI 2.0.2</strong> (the new policy page in the model). Continuation flags (EQ-M1.17-M1.18, M5.4-M5.5): the excise’s own FprCont, the methane fee MPCont, the distance tax TrDtCont (a falling path) and the charging subsidy TrCsCont, Linear by default. Target years (D-g): the years of each phase-in from its target year (<code>policies.years_to</code>; a 2.0.1 scenario set gives the years). PricePassReg (EQ-M2.9): regulated prices keep their path under No, the new policy an implicit subsidy (rows pph; atp, rsr). Power phase-out (EQ-M4.10). <strong>The Pigouvian tax (AddEfficientTaxes = Yes, EQ-M1.19)</strong>, until 2.0.1 an error: ntxg, ntxb, the fuel prices prepared again (<code>pigouvian.reprice</code>). VSL income elasticity (EQ-P1.21; default 1). <strong>Tests by policy</strong> (<code>cpat_testing/policy_scenarios.py</code>, <code>test_policies.py</code>: 28 policies one at a time against the baseline, 77 checks of prices, emissions, revenue and paths; the same on the workbook by Excel-AI <code>checks/check_policies.py</code>). The app: information cells from the last run, the documentation section the generated equation list.</td>
+<td>see below</td>
+</tr>
+<tr class="even">
+<td>2.0.1p2.3</td>
+<td>2026-11-17</td>
+<td>Replicates <strong>Excel-AI 2.0.1</strong>. <strong>The Pigouvian charges for every country</strong> (user 2026-11-17): <code>data/scripts/build_pigouvian_store.py</code> runs Coded CPAT (Mitigation, air pollution, transport co-benefits) for every country of an edition and writes <code>data/&lt;edition&gt;/inputs/pigouvian_store.csv</code> (air.vpm by year, the road costs per km, the FromAP concentration coefficients per sector; Main: 204 countries, 0 failed); Excel-AI 2.0.1 and Coded CPAT read it by country (<code>Settings.pigouvian_store</code>, default on; <code>CPAT_PIGOUVIAN_STORE=0</code> reads the typed values, as the tests against the standalone release do). The air pollution module reads the chosen country’s population, GDP per capita (USD, PPP), VSL grouping and emission factors where legacy 468 typed Egypt’s (<code>air_pollution.data.country_typed</code>; I185-I187). Distribution skips a country whose deflator or survey data are short (warning). References <code>excel_ai_2.0.1*.csv</code>, <code>excel_ai_air_pollution_2.0.1.csv</code>, <code>excel_ai_unified_2.0.1.csv</code>; 2.0.0 ones removed. New test: the Pigouvian rows with the store against the unified workbook (the run cache key now includes the store setting).</td>
+<td>Egypt, scenarios 1-2: every Mitigation, variant, engineer, Distribution, Transport co-benefits, air pollution and Pigouvian (store) reference code within tolerance; 104 tests pass, 11 skipped (Public01 references); data tests 23 pass; ruff, mypy clean</td>
+</tr>
+<tr class="odd">
+<td>2.0.3p2.3</td>
+<td>2026-11-18</td>
+<td>Replicates Excel-AI 2.0.3 (the User-defined page as wireframe v22; Distribution 0.6.31, Air pollution 0.1.6, Transport co-benefits 0.1.7). New: the VSL income elasticity by income group (High 0.8, Upper middle 1.0, Lower middle 1.2, Low 1.5; major assumption MIm6); the Pigouvian store read for every country (a gap is 0, MId6); the subsidy reform’s price-control part (<code>pcsfb</code>, <code>pcfx</code>, <code>ppcw</code>, <code>pph</code>, PricePassReg); the power phase-out flag <code>phx</code> as its own row; the app’s information cells (price build-up, A3 carbon tax and feebate by row, capacity at the current year). The tests by policy on the target-year inputs. <code>cpat_model.results.stored</code>: the stored results in the MT’s StoredResults layout (from the Scenario View work), with <code>--first-run</code>, and its lint fixed. References re-extracted from the 2.0.3 releases (Transport co-benefits 0.1.8). Fixed: the VSL elasticity settings are run settings (they were ignored).</td>
+<td>Every output code of the reference scenarios within the compare tolerance (Mitigation, engineer, instruments variant, unified, air pollution, Transport co-benefits): 161 tests passed, 0 failed; tests by policy on Excel: 31 tests, 81 of 81 checks, Excel = Python on 81 of 81</td>
+</tr>
+<tr class="even">
+<td>2.0.5p2.3</td>
+<td>2026-11-19</td>
+<td>Replicates <strong>Excel-AI 2.0.5</strong> and Distribution 0.7.0. The pre-defined scenarios P5-P10 (CBAM readiness, revenue raising, deep decarbonization, subsidy reform with protection, clean air, transport) from the shared Pre-defined table (<code>scenarios_excel_ai.csv</code>, columns 1-10), <code>test_presets.py</code>; <code>policies.is_true</code> accepts 1 (CB4). Distribution: the CPAT team’s rejected bugs replicated as legacy issues (<code>incidence.py</code>, I189-I201). Excel-only helper rows <code>fis_mc</code>, <code>fis_mrc</code>, <code>fis_ctg</code>, <code>fis_ctb</code> left out of the comparison (<code>known_differences.EXCEL_HELPERS</code>). References re-extracted (2.0.5, engineer, inputs, instruments variant, distribution 0.7.0), page.json regenerated.</td>
+<td>Egypt: every output code equal to Excel-AI 2.0.5; every test passes (browser tests not run)</td>
+</tr>
+<tr class="odd">
+<td>2.0.6p2.4</td>
+<td>2026-11-20</td>
+<td>Replicates <strong>Excel-AI 2.0.6</strong> (overnight plan of 2026-11-19). Feebates from one source: the shadow price on the efficiency margin no longer adds the legacy explicit feebate path (<code>shpx</code> = regulation + ETS output-based part + the carbon tax table’s feebate; equation M1.4); the shared scenario set re-extracted: P2, P7, P10’s road feebate is the E1 vehicle feebate (TrFbRatePas/Fre 50, 75, 50 from 2027), their transport CtObr 0. References re-extracted and recalculated from 2.0.6 (groups 1-2, engineer variant, instruments variant, unified); the app page regenerated. The air pollution comparison stays skipped (TODO AP1: the 211 rows of Air pollution 0.1.7-0.1.8 not ported).</td>
+<td>Egypt, groups 1-2: every output code as Excel-AI 2.0.6 (unchanged from 2.0.5); 181 passed, 15 skipped (browser tests apart)</td>
+</tr>
+<tr class="even">
+<td>2.0.6p2.5</td>
+<td>2026-11-20</td>
+<td>Air pollution 0.1.8 (TODO AP1): <code>AP_VERSION</code> 0.1.8 and the module’s tables (<code>ap_rows.csv</code>, <code>ap_const.csv</code>) regenerated from that release; the last rows of Air pollution 0.1.7-0.1.8 ported (the modelled PM2.5 and O3 of the baseline 3067, 3109-3110; the change in household deaths 3241, 3286, 3430; legacy’s 2036-only rows 3178, 3268; the cessation lag by lag year <code>avd_lag.0</code>-<code>avd_lag.19</code>; eight <code>.ref</code> rows); the fossil shares 3347-3348 read 3067 / 3109. The air pollution reference of 2.0.6 committed, so the air pollution comparison runs again. The test suite’s two warnings gone without changing results (TODO N10): the division by a missing survey (a country without its survey stops before it), the pandas <code>concat</code> FutureWarning of the stored results.</td>
+<td>Egypt, groups 1-2: every AirPollution row and output code as Excel-AI 2.0.6 (1e-9); 189 passed, 11 skipped, no warnings (browser tests apart)</td>
+</tr>
+<tr class="odd">
+<td>2.2.0p2.6</td>
+<td>2026-12-04</td>
+<td>Replicates <strong>Excel-AI 2.2.0</strong> (Transport co-benefits 0.2.0, Air pollution 0.2.0), step 1 of the 2.2.0 update: references built on edition <strong>MainNoEnerdata</strong> (the tests’ default edition). The self-generated renewables of aviation and navigation dropped (<code>ener.avi.ren</code>, <code>ener.nav.ren</code>, <code>trpren</code>, <code>trrena</code>; <code>enrn.all.all</code> 0). New: guarantees of wind and solar (<code>guar</code>, the WACC cut, equation A4.11); deaths averted by cause (<code>avdc.all.&lt;pm2, o3, rod&gt;</code>, from the air pollution and transport modules); the C2-C3 benchmark-based instruments, the intensity-based ETS and the sector feebates of power, the rest of industry and buildings (<code>c23.on</code>, <code>pint</code>, <code>bmkt</code>, <code>bmk</code>, <code>fbr</code>, <code>fbo</code>, <code>fbp</code>, <code>fbw</code>, <code>etf</code>, <code>etw</code>, <code>rfs</code>, <code>fcp</code>, <code>acp</code>, <code>c23w</code>, <code>fcpg</code>, <code>acpg</code>; <code>obr</code>, <code>etsc</code>, <code>ctr</code>, <code>shpx</code>, the fuel rows’ ETS cost, revenues and power’s policy cost read them; equations A1.4, A1.5). Not yet: CBAM (step 2), the Measures layer (step 3), Distribution’s power plants’ fuel (step 4): their rows are left out of the comparison (<code>known_differences.NOT_PORTED</code>). New reference <code>variants/excel_ai_2.2.0_c23.csv</code> (the C2-C3 instruments and guarantees switched on; <code>make_variant_reference.py --set c23</code>) and <code>test_benchmark_instruments.py</code>.</td>
+<td>Egypt, groups 1-2: every ported output code as Excel-AI 2.2.0 (main 20,425 codes; instruments variant 10,217; C2-C3 variant 10,216: 0 differences); 330 passed, 11 skipped (browser tests apart; <code>test_distribution_matches_distribution_ref</code> fails as before: no Distribution 0.8.0 reference)</td>
+</tr>
+<tr class="even">
+<td>2.2.0p2.7</td>
+<td>2026-12-04</td>
+<td>Still replicates <strong>Excel-AI 2.2.0</strong>; step 2 of the 2.2.0 update: <strong>CBAM</strong> ported (new block <code>mitigation/cbam/</code>, equations A1.6-A1.8): the carbon prices of the CBAM products (iron and steel, cement, aluminium, ammonia and fertilisers) under the C2 ETS benchmarks and C3 feebates, the wedges of their parent sub-sectors in the fuel price, output, trade and capacity, emissions, the CBAM paid to the EU and the CBAM Policy Tool’s indicators (78 row families <code>cb*</code>); under BenchApply the products’ priced process emissions enter <code>ghg.all</code> (<code>cbtpd</code>). The C2-C3 wedges by sector moved from policies to the CBAM block. Data from the edition’s tidy-only <code>cbam_*</code> tables; the 13 CBAM settings are run settings. Two CBAM variant references (trade model, domestic actuals, fund; tool mode and Full phase-in). <code>PYTHON_VERSION</code> 2.7.</td>
+<td>Egypt, scenarios 1-2: main 2.2.0 reference, instruments, C2-C3 and the two CBAM variants (10,575 codes each): 0 differences (1e-9)</td>
+</tr>
+<tr class="odd">
+<td>2.2.0p2.8</td>
+<td>2026-12-04</td>
+<td>Still replicates <strong>Excel-AI 2.2.0</strong>; step 3 of the 2.2.0 update: the <strong>measures layer</strong> ported (new block <code>mitigation/measures/</code>, Mitigation section 9b, equations A1.9-A1.12): the uptake of the 32 costed SISEPUEDE transformations from public investment, a rule, the carbon price and a subsidy; the public investment ledger (budget and PPP); the energy effects as scalars on electricity demand and fuel use; the non-energy abatement into <code>ghg.all</code> and <code>ghg.inc</code> (<code>msm_*</code> rows). The 22 Msm* settings are run settings. As Excel-AI 2.2.0’s formula, the fuel-use scalar multiplies the leakage term only (an Excel-AI builder bug, CAVEATS). New variant reference <code>msm</code> (LibreOffice) and <code>test_measures.py</code>.</td>
+<td>Egypt, scenarios 1-2: the measures variant 11,095 codes within 1e-9; main, instruments, C2-C3 and CBAM references 0 differences; 342 tests pass, 1 pre-existing failure (Distribution 0.8.0 reference)</td>
+</tr>
+<tr class="even">
+<td>2.2.0p2.9</td>
+<td>2026-12-04</td>
+<td>Still replicates <strong>Excel-AI 2.2.0</strong>; step 4, the last of the 2.2.0 update: <strong><code>pavd.sp</code></strong> ported (Distribution’s spending including the power plants’ fuel, M28: <code>max(0, pav.sp + q_p p_p) PJperKtoe</code> for coal, gas and oil products; prices block, EQ-A2.6), so every row of the 2.2.0 reference is now produced and the NOT_PORTED list is removed. <code>fpn</code> moved to <code>core/vocab/names.py</code> (power and prices share it). New variant reference <code>excel_ai_2.2.0_step4</code> (methane fee 10 to 40 USD/tCO2e 2027-2030, <strong>‘Constant after’</strong>; electricity’s existing tax not kept) and <code>test_step4.py</code> (the variant, the fee held after its target year, <code>xte</code> with a positive tax, LPG density 0.56 read from the data).</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>2.2.0p2.10</td>
+<td>2026-12-07</td>
+<td>No model change. The real-data leftovers removed (user: “start the cleanup PR”; TODO T0): the Excel-AI 2.0.1-2.0.6 references (main, engineer, inputs, air pollution, unified, the 2.0.x instrument variants) and transport co-benefits 0.1.8, built on Main, deleted; the all-country smoke report on Main deleted. In the repository, edition SelectedCountries1 (it held the real Enerdata balances of Liberia and Sierra Leone) is removed. Left: the Distribution 0.7.0 reference (Main, Egypt only) until Distribution 0.8.0 is ported.</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2.2.0p2.11</td>
+<td>2026-12-07</td>
+<td>Replicates <strong>Excel-AI 2.2.0 with #203 and the A7 fix</strong>: the measures scalar (Mitigation 9b) multiplies fuel use and the residential leakage alike (<code>ener = (use + lk) x S</code>; 2.2.0’s builder scaled the leakage only, fixed in the same change); LPG density 0.54 (was 0.56) in the editions’ <code>ap_air_data</code> (#203). The references follow the rebuild.</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>2.2.0p2.12</td>
+<td>2026-12-07</td>
+<td>No model change. The Distribution recomputation test runs again (its import path, broken by the <code>excel_ai</code> restructure: every row within 1.2e-13); the tests against the Public01 edition, outside the repository and skipped everywhere, removed (<code>test_stored_outputs</code>, <code>test_data_steps</code>, <code>test_rows_of_excel_ai_1_9_0</code>; TODO C23).</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2.2.0p2.13</td>
+<td>2026-12-08</td>
+<td>No model change. The test suite fails on an unexpected skip on the reference edition (any reason but a missing Playwright or Chromium; <code>CPAT_ALLOW_SKIPS=1</code> overrides), so a missing data file or package no longer passes silently (<code>cpat_testing/conftest.py</code>). TODO C32 (test_speed’s computer-dependent bound) and CI12 (a Windows CI job, to decide).</td>
+<td>0 (no model change)</td>
+</tr>
+<tr class="odd">
+<td>2.2.0p2.14</td>
+<td>2026-12-08</td>
+<td>Still replicates <strong>Excel-AI 2.2.0 with #203 and the A7 fix</strong>; Excel-AI adds the same two switches as <strong>2.2.1</strong> (<code>EXCEL_AI_VERSION</code> stays 2.2.0 until the 2.2.1 references are extracted from the rebuilt workbooks; the app page <code>page.json</code> names 2.2.1, as <code>excel_ai/mitigation/version.json</code>). Two switches of the CBAM module’s process-emission parts (user 2026-12-07: “settings to turn off the new process emissions parts of CPAT in the Excel and Python version”), global inputs <code>CbamProcPrice</code> and <code>CbamProcGhg</code> (Yes by default; a scenario set without the rows reads Yes): No prices the CBAM products’ fuel CO2 only (<code>cbpi</code> 0, so <code>cbtpd</code> 0 too), and No keeps the pricing but leaves total GHG on the inventory’s path (<code>cbtpd</code> 0). <code>test_cbam.test_process_switches</code>. Excel-AI’s builder carries the same two settings (Settings part 2). 2026-12-09: <code>cpat_model/core/excel_ai/input_kinds.csv</code> regenerated from <code>page.json</code> (version column 2.2.1; <code>test_the_kinds_table_is_in_step_with_the_page</code> failed since #219 changed the page by hand).</td>
+<td>Unchanged at the defaults (the formulas are multiplied by 1)</td>
+</tr>
+<tr class="even">
+<td>2.2.0p2.15</td>
+<td>2026-12-09</td>
+<td>No change in results. The measures’ energy-effect rows (<code>msm_eff.&lt;tfr&gt;.&lt;sector&gt;_&lt;fuel&gt;</code>) come from <code>core/excel_ai/msm_effect_rows.csv</code> (167 row keys: the union of Excel-AI 2.2.0’s <code>msm_effects</code> over every country) together with the edition’s own rows, not from the edition’s countries alone: an edition with a few countries (EMM, in the cpat_ai_cdpm repository) writes Excel-AI’s rows, 0 where none of its countries has an effect (EMM lacked 206 such rows of Egypt, and every Excel-AI comparison failed on them).</td>
+<td>Egypt (MainNoEnerdata and EMM): every Excel-AI 2.2.0 comparison within 1e-9</td>
+</tr>
+<tr class="odd">
+<td>2.2.0p2.16</td>
+<td>2026-12-09</td>
+<td>No model change. <code>test_speed.py</code>: the cached run’s bound is relative, under 0.75 of a fresh run on the same computer (<code>CACHED_SHARE</code>; measured 0.26-0.46), and the results’ identity is checked first (was an absolute 2 s, which failed on slower computers and hid the identity check; TODO C32 done). The build has no known failures any more (<code>KNOWN_FAILURES</code> empty).</td>
+<td>Unchanged</td>
+</tr>
+<tr class="even">
+<td>2.2.1p2.17</td>
+<td>2026-12-10</td>
+<td>Egypt country work (#230): CBAM products respond to their own price; all process emissions carved out; the Excel-AI 2.2.1 references extracted (<code>excel_ai_2.2.1.csv</code>, its inputs and the variants). <strong>Coded is behind Excel-AI 2.2.1</strong>: 46 tests fail (the Mitigation block comparisons, step 4, the road engineer, transport co-benefits, the Shiny app’s ETS and feebate defaults); fixed in the next release (TODO, user 2026-12-10). <code>ruff format</code> of <code>cpat_testing/compare/extract_excel_ai.py</code>.</td>
+<td>Not yet: 46 tests fail</td>
+</tr>
+<tr class="odd">
+<td>2.2.1p2.18</td>
+<td>2026-12-10</td>
+<td>No model change. The documentation in one structure, <code>docs/newdocs/</code> (#184, regenerated on <code>dev</code>): its rule (<code>NORMS.md</code> 6: the documentation updated with the model) and three sign and wording corrections in the equation list (<code>equations.yaml</code>, <code>Equations.qmd</code>, <code>Equations_codes.qmd</code>). Coded is still behind Excel-AI 2.2.1 (2.2.1p2.17: 46 tests fail).</td>
+<td>Unchanged</td>
+</tr>
+<tr class="even">
+<td>2.2.1p2.19</td>
+<td>2026-12-10</td>
+<td>No model change. The tests read the data edition <strong>Main</strong> (<code>conftest.REFERENCE_EDITION</code>; was MainNoEnerdata, removed): Main is in the repository again and is the default edition (user 2026-12-10), the Enerdata countries’ processed balances included. The Excel-AI references are Egypt’s, whose data are the same in both. Coded is still behind Excel-AI 2.2.1 (2.2.1p2.17).</td>
+<td>Unchanged (Egypt)</td>
+</tr>
+<tr class="odd">
+<td>2.2.1p2.20</td>
+<td>2026-12-10</td>
+<td>No model change. <code>cbam.block.ghg_change</code> declares its stage (year loop, inside emissions.ghg): it grew past 30 lines in 2.2.1p (the process-emission carve-out), so <code>test_function_kinds</code> found it of no kind, and the overnight build’s smoke test stopped before starting (user’s dry run 2026-12-10).</td>
+<td>Unchanged (Egypt)</td>
+</tr>
+<tr class="even">
+<td>2.2.1p2.21</td>
+<td>2026-12-10</td>
+<td>No model change. <code>.env</code>: its comments name the default edition (Main) and a tidy folder outside the repository for the database ‘full’ (they named the Full01 edition, retired); the values are unchanged in use (<code>dummy</code>; the placeholder path). Before the fresh repository (TODO 000BF.1).</td>
+<td>Unchanged (Egypt)</td>
+</tr>
+<tr class="odd">
+<td>2.2.1p2.22</td>
+<td>2026-12-11</td>
+<td>Engineer road model, per country: where it gives no number for the rows fuel use and power read (trkt, trbio, trkte), the country takes the elasticity road model from that year on (<code>tr.sw</code> 0 for it; <code>road.block._fallback</code>, logged). Not in Excel-AI, whose same formulas show #DIV/0! or #VALUE! there. Causes: gaps in the country’s data, no road diesel in the energy balance (BTN, GMB, SUR, VCT; GIB, MNP, TUV no road fuel: freight distance factor <code>trdff</code> 0/0), no population or GDP (MSR, PRK, VGB), blank BEV freight distances in a transport data year (LBY, TKM from 2026). Main’s baseline CO2 and Pigouvian tables had dropped 9 countries since TrModel became Engineer (2.2.1 settings); now 204 countries again (TODO 000BF.7).</td>
+<td>Unchanged (Egypt)</td>
+</tr>
+<tr class="even">
+<td>2.2.1p2.23</td>
+<td>2026-12-11</td>
+<td>No model change. The CO2 calibration reads its switch as Excel-AI, <code>ef_data._calibrates</code>: Settings C27, the setting <code>EFsAdjustmentAnnexI</code> of scenario 1 (vocab <code>EFS_ADJUSTMENT_ANNEX_I</code>), a run setting (<code>GLOBAL_INPUTS</code>), held at “No” by <code>CALIBRATION_OVERRIDE</code> (was the constant <code>CALIBRATE = False</code>) until the decision of TODO 000BF.3: Excel-AI 2.2.1 still calibrates (the setting is Yes*, which overrides the builder’s <code>CO2_CALIB = 'No'</code>), so Egypt’s CO2 is 1.965% above Excel-AI’s (EFCalib 0.9807). Tests: <code>known_differences</code> M29 names the 2.2.1 codes (and drops <code>ghg.oth.fga</code>, 0 in both), <code>test_known_differences</code> takes a change row that differs in scenario 2 only; the Shiny page specification rebuilt from Excel-AI 2.2.1 (defaults of ETSAuctTarget, EtsAuct_Ind/Res, FebRebate_Ind/Res 1; SettingsScenario option L470; CTApply in row 25 of Pre-defined; vocab <code>L470</code>). Coded tests in this container: 53 fail (was 56: <code>test_known_differences</code> and two Shiny tests pass), 301 pass.</td>
+<td>Unchanged (Egypt: CO2 1.965% above, TODO 000BF.3)</td>
+</tr>
+<tr class="odd">
+<td>2.2.2p2.24</td>
+<td>2026-12-11</td>
+<td>Replicates Excel-AI 2.2.2 (TODO 000BG). The CO2 calibration follows the setting (<code>CALIBRATION_OVERRIDE = None</code>; Excel-AI 2.2.2’s default No, user: “Adopt default to no emissions calibration”). A zero or negative GHG inventory counts as missing: EFCalib and the energy-methane factor <code>ghg.k</code> 1 (was 0; <code>ef_data.co2_calibration</code>, <code>equations.methane_calibration</code>). The carbon tax’s feebate at an output-based rebate of 100% is the whole rate (was 0; <code>equations.carbon_tax_rate</code>). M29 now fixed in Excel-AI too: <code>known_differences</code> empty; the tolerance is the named constant <code>OtherTol</code> (<code>constants.csv</code>). The extraction reads the model interface rows <code>&lt;name&gt;.m</code> and the calculated settings from tab Precalculations. <code>TCB_VERSION</code> and <code>AP_VERSION</code> 0.2.0 -&gt; 0.2.2 (the 0.2.0 releases were removed in #241, so the build’s engineer reference stopped; road congestion at the average cost, <code>TCB_marg_avg</code> 1; the air pollution tables re-extracted: <code>SourceAppSel</code> Avg. iF and LS FASST* as the unified workbook, the power plants’ transfer coefficients). Writes Excel-AI 2.2.2’s row <code>ghg.ox</code> (M29: 0 in an inventory year whose total leaves sector 6 out; <code>ghg_data._other_outside_total</code>). Distribution: the fuel spending of coal, natural gas and other oil includes the power plants’ fuel (<code>pavd.sp</code>; Excel-AI Distribution 0.7.3, bug M28; TODO F9), <code>DISTRIBUTION_VERSION</code> 0.7.0 -&gt; 0.8.2. <code>baseline_store.compute</code> reads the calibration switch from the run’s settings (was an error with <code>CALIBRATION_OVERRIDE = None</code>). The Shiny page from Excel-AI 2.2.2 (<code>build_page</code>: RevUseShare gone; the Pre-defined rows end at the last one, the model interface being on tab Precalculations); the variant references read the recalculated tab Precalculations. Tests to the 2.2.2 decisions: the feebate at an output-based rebate of 100%, the uploaded energy without calibration, <code>air.vpm</code> of the rebuilt Pigouvian store, the derived rows on tab Precalculations. CBAM: <code>cbtpb</code> is every product’s process emissions at the data’s intensity (was the priced ones’; Excel-AI 2.2.2 ports the rule of 2026-12-09, so <code>cbtpd</code> = SUM(cbep) - cbtpb in both). Air pollution exports the population by age group (<code>air.pop.age.*</code>, rows 419-422; Excel-AI Air pollution 0.2.2). Tests: <code>test_process_switches</code> to the rule of 2026-12-09 (with CbamProcPrice No, cbtpd is the unpriced response, not 0); the variants’ “is on” checks drop <code>fis_ru</code> (1 since RevUseShare was removed) and <code>fbw.res</code> (off since Excel-AI 2.2.0) for <code>fbw.mac</code>.</td>
+<td>References re-extracted from the 2.2.2 release (overnight build); <code>excel_ai_tcb_0.2.2.csv</code></td>
+</tr>
+<tr class="even">
+<td>2.2.3p2.25</td>
+<td>2026-12-12</td>
+<td>Replicates Excel-AI 2.2.3 (TODO 000BI, the user’s answers of 2026-12-12). CBAM products as fuel use in tool mode (EQ-A1.13): the products’ fuel use by fuel (<code>cbow</code>, <code>cbfb</code>, <code>cbfc</code>, <code>cbfs</code>, <code>cbfe</code>, <code>cbfi</code>, <code>cbfu</code>, <code>cbfm</code>) and its difference from the parents’ (<code>cbfd</code>), added to the fuel use of iron and steel, cement, non-ferrous metals and machinery before emissions and air pollution (issues I215-I219). Distribution L140, L143, L163 replicate legacy (I222-I224; <code>DISTRIBUTION_VERSION</code> 0.8.3). The air pollution module’s concentration coefficients of every country (<code>store_kappa</code>), as Excel-AI’s FromAP and FromTrans now hold every country (I188 resolved, I210 a known difference). TCP and TECP checked against every 2.2.2 reference; the app’s setting InfoEcpAdjust. <code>ctfb</code> = the tax formula times the output-based rebate, as Excel-AI. <code>TCB_VERSION</code>, <code>AP_VERSION</code> 0.2.3.</td>
+<td>Pending: the references of the 2.2.3 build (<code>coded_suite</code>)</td>
+</tr>
+<tr class="odd">
+<td>2.2.4p2.26</td>
+<td>2026-12-13</td>
+<td>Replicates Excel-AI 2.2.4 (results unchanged: the standard CPAT light with the data file beside it; the settings in use and the global policies on tab Precalculations). The extraction reads the global policies’ rows from tab Precalculations (a name in column A, the scenario columns; were rows of tab Pre-defined) and finds the settings list’s header by its Default column (the value in use left tab Settings); the app test reads Pre-defined column H’s global policies there too. <code>DISTRIBUTION_VERSION</code> 0.8.4, <code>TCB_VERSION</code> and <code>AP_VERSION</code> 0.2.4.</td>
+<td>Pending: the references of the 2.2.4 build (<code>ref_distribution</code>, <code>ref_tcb</code>, <code>coded_suite</code>)</td>
+</tr>
+<tr class="even">
+<td>2.2.5p2.27</td>
+<td>2026-12-14</td>
+<td>Replicates Excel-AI 2.2.5 (TODO 000BJ; two tracks). The measures layer carries the non-energy cuts (E1’s price <code>nep</code> in the agriculture, waste and land-use transformations, E1’s curve off for them with MsmModule On; F3’s spending as <code>msm_gsp</code>; the measures’ cost, subsidies and cash into <code>wel.all.msm</code>, <code>fis.gsub</code>, <code>fis.ginv</code>; <code>rne</code> in <code>fis.rev</code>; biogas to residential cooking; the AR6 scale on the base-year inventory, I248); MsmModule Off honoured (was ignored). Economics: TradedOil/TradedGas/TradedCoal (<code>traded_share</code> removed; L266), the current account over <code>gdp.usd</code> (<code>current_account_share</code>, <code>bca.y</code> removed; L265), the VSL from the module store (VslGdpMult retired), rows <code>rpolp</code>. ETS and CBAM under BenchApply: <code>fbin</code> and <code>ssc</code> in <code>cbam/block.py</code>, <code>_obr</code> and <code>_ets_covers</code> (M32); T10 and P5 back in the tests. L242: the diesel road damage per litre from freight km per freight litre. Air pollution: the US deflator from WEO (I185; Egypt unchanged), <code>nan_to_num</code> for countries without health data (I247); the survey’s overall rows without an urban/rural split. C21: the app’s runs in a worker thread, one run at a time on a lock, bounded caches (<code>RunCache</code> 400 country-scenarios); the air pollution typed values cached by <code>EFSel</code> (196 of 880 rows were stale on a rerun). T2: references by data edition (<code>compare/references.py</code>, <code>make_references.py --edition</code>); the tests on Default once its references exist; Default’s baseline CO2 and Pigouvian store rebuilt. <code>DISTRIBUTION_VERSION</code> 0.8.5, <code>TCB_VERSION</code> and <code>AP_VERSION</code> 0.2.5.</td>
+<td>Main references of the 2.2.5 build (Egypt and the reference variants: instruments, c23, cbam, cbamtool, msm, step4; Distribution, TCB, AP): every output code within 1e-9 (coded_pytest PASS, 2026-12-15); the LibreOffice recalculation agrees with the stored values for 23,178 of 23,178 codes. Default references not yet made (T1).</td>
+</tr>
+<tr class="odd">
+<td>2.2.6p2.27</td>
+<td>2026-12-15</td>
+<td>Replicates Excel-AI 2.2.6 (TODO 000BK): the model unchanged. Excel-AI writes its sums over the sector blocks as direct sums (a form of the formulas, not of the method), so only the version pins move (Excel-AI 2.2.6, Distribution 0.8.6, transport co-benefits 0.2.6, air pollution 0.2.6); the Python version stays 2.27.</td>
+<td>Not rerun (user 2026-12-15: “Just the rebuild”). The references of the 2.2.6 build (Egypt, the engineer view, the unified workbook, the six reference variants and their scenario sets, Distribution, TCB, AP) equal 2.2.5’s within 1.1e-11 relative (largest: <code>rfu_chk</code> 0 to 1.1e-11 in the instruments variant; Distribution, TCB and the scenario sets identical), far inside the suite’s 1e-9, so 2.2.5p2.27’s result is expected to hold.</td>
+</tr>
+<tr class="even">
+<td>2.2.7p2.27</td>
+<td>2026-12-21</td>
+<td>Replicates Excel-AI 2.2.7 (Distribution 0.8.7, Air pollution 0.2.7, Transport co-benefits 0.2.7). Build plan 2.2: the CBAM overlap in the measures block (msm_ovs, msm_ovl, EQ-A1.15; on msm_eff every year, msm_neff and msm_cost after the base year). References re-extracted; AHEAD_OF_REFERENCE emptied; Excel-only helper rows listed in EXCEL_HELPERS.</td>
+<td>Full Coded pytest (browser tests excluded): 436 passed on the 2.2.7 build</td>
+</tr>
+</tbody>
+</table>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

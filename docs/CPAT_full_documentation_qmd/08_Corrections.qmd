@@ -5,13 +5,16 @@ This edition of the methodology is the CPAT team's 2023 text with errors correct
 ::: {.callout-note}
 #### The PDF download
 
-The downloadable PDF is the 2023 edition, without these corrections. Read the web pages for the corrected text.
+The downloadable PDF was regenerated on 2026-12-21 with every correction up to 2026-12-14 (earlier: 2026-11-03, with the corrections of 2026-10-31 and the restructured chapter Road transport).
 :::
 
 ## Version history
 
 | Date | Version | Changes |
 |---|---|---|
+| 2026-12-21 | PDF | The PDF regenerated with the corrections of 2026-12-14. |
+| 2026-12-14 | Follow-ups | The open parts of DOC10, DOC13, DOC14, DOC17 and DOC20 corrected (below, *Corrections of 2026-12-14*); DOC15 stays open. |
+| 2026-11-03 | PDF | The PDF regenerated with the corrections and the restructured chapter 7. |
 | 2026-10-31 | Road transport | Chapter 7 now covers road transport in the mitigation module (new section @sec-RoadMitigation: the engineer road model of legacy CPAT, as CPAT-AI implements it, with the legacy bugs fixed) and the transport co-benefits module (@sec-RoadCobenefits, the former chapter). |
 | 2026-10-31 | 2023 edition, corrected | Twenty documentation errors corrected (DOC1-DOC20, below): 14 in full, 6 in part. New section [GDP feedback in CPAT](04_Multipliers.qmd#sec-GDPFeedback). |
 | 2023 | 2023 edition | The CPAT team's methodology. |
@@ -29,14 +32,30 @@ The downloadable PDF is the 2023 edition, without these corrections. Read the we
 | DOC7 | Mitigation, Storage > Long-term storage | The marginal-storage table now follows the formula the model uses, $2\max(0, v - 0.75)/0.25^2$: 2.5, 5.0, 7.5, 10.0 → 3.2, 4.8, 6.4, 8.0 at 85-100%. | Fixed |
 | DOC8 | Mitigation, Efficiency costs in CPAT | $nc_{ft}$ → $ncp_{ft}$; "the average of new and pre-existing tax" → "half the difference" (the Harberger trapezoid). | Fixed |
 | DOC9 | Mitigation, Prices > Overview and notation; Appendix C | One sign convention for producer subsidies: $ps$ is negative where a subsidy lowers the price, and $sp = fixsp + fltsp + ps$ throughout. | Fixed |
-| DOC10 | Mitigation, Prices > Overview; Appendix C | One statement of the time window for prices: base year $t_0 = 2022$, historical price years 2018-2022, forecasts from 2023 (the current data). $t_0$ is no longer also a summation index. | Fixed for prices; the year 2019 in the emissions calibration is unchanged |
+| DOC10 | Mitigation, Prices > Overview; Appendix C | One statement of the time window for prices: base year $t_0 = 2022$, historical price years 2018-2022, forecasts from 2023 (the current data). $t_0$ is no longer also a summation index. | Fixed (prices 2026-10-31; emissions 2026-12-14) |
 | DOC11 | Mitigation, Engineer model > Retirement and capacity needed | Capacity stock written in capacity (MW), not generation, with no sum over fuels: $cap_{ocft} = cap_{ocf,t-1} - ret_{ocf,t-1} + inv_{ocf,t-1}$; units of $cap$, $inv$, $ret$ in MW. | Fixed |
 | DOC12 | Mitigation, Power prices > Concept 1 | Text and equation use the same fuel price: the retail price before new policies, $p_{ocft}/\nu_{cf}$ (as the model). Implicit coal price written $ipc$ throughout. | Fixed |
-| DOC13 | Mitigation, notation tables | Units corrected: $opf$ US\$/kWh, $dtc$ US\$/kW, $E$ ktoe, $\lambda_f$ %, $\zeta$ %, $inv$ and $ret$ MW, $em$ tCO2e, $ncp$ US\$/GJ. | Partly fixed: units of $hrp$, $\Psi$ and the elasticity-model $E$ remain to check |
-| DOC14 | Mitigation, several sections | One name per quantity: $opv$ → $vop$; dispatch sums over one index with costs $c_f$; $H_g, K_g$ → $H_f, K_{dispatch}$; COAL → COA; LCOE denominator $dem$; IPPU $\Delta em_{ocI}$; $Y_{grow}$; LULUCF bars and indices; $revExi$, $ctr$; one VAT family ($vat$, $vatrate$); coverage $\varphi_{NETS}$; $XCT$ and $XETSP$ added to the prices notation table. | Partly fixed: index-order variants (e.g. $rev_{ocfgt}$), the $ame$ variants and some symbols missing from the notation tables remain |
-| DOC15 | Mitigation, Elasticity model > Total power supply | The share equation written once, in the index form of the general equation; $\iota$ carries the scenario index. | Partly fixed: the elasticity power model is not in Excel-AI, so the implemented form could not be checked |
+| DOC13 | Mitigation, notation tables | Units corrected: $opf$ US\$/kWh, $dtc$ US\$/kW, $E$ ktoe, $\lambda_f$ %, $\zeta$ %, $inv$ and $ret$ MW, $em$ tCO2e, $ncp$ US\$/GJ. | Fixed (2026-12-14: $hrp$, $\Psi$, elasticity-model $E$) |
+| DOC14 | Mitigation, several sections | One name per quantity: $opv$ → $vop$; dispatch sums over one index with costs $c_f$; $H_g, K_g$ → $H_f, K_{dispatch}$; COAL → COA; LCOE denominator $dem$; IPPU $\Delta em_{ocI}$; $Y_{grow}$; LULUCF bars and indices; $revExi$, $ctr$; one VAT family ($vat$, $vatrate$); coverage $\varphi_{NETS}$; $XCT$ and $XETSP$ added to the prices notation table. | Fixed (2026-12-14: index order, $ame$, the prices notation table) |
+| DOC15 | Mitigation, Elasticity model > Total power supply | The share equation written once, in the index form of the general equation; $\iota$ carries the scenario index. | Partly fixed: the elasticity power model is in neither Excel-AI nor CPAT Python, so the form could not be checked against an implementation |
 | DOC16 | Distribution, 5.3.1 Tax incidence | Direct effects refer to @eq-5_2 ($f \in g$), not @eq-5_3. | Fixed |
-| DOC17 | Mitigation Appendices B and F; Distribution tbl-5_1 | Biofuel labels swapped back: `bgs` biogasoline, `bdi` biodiesel; electricity coded `ecy`. | Partly fixed: the survey variable `ely` and the codes map are unchanged |
+| DOC17 | Mitigation Appendices B and F; Distribution tbl-5_1 | Biofuel labels swapped back: `bgs` biogasoline, `bdi` biodiesel; electricity coded `ecy`. | Fixed (codes map 2026-11; `ely` explained 2026-12-14) |
 | DOC18 | Air pollution, eq-deltae, eq-ifeach, eq-pomincfactor, eq-modeled | Index definitions corrected ($k$ source regions, $i$ precursor, $j$ component, $iF_{p,j,l}$, $d_{POM,1}$); eq-modeled uses $i$ and $j$ as eq-sourcerecep does. | Fixed |
 | DOC19 | Road transport, eq-basefor | Growth terms on one basis: $(1 + g^{GDP}_t - \overline{g^{GDP}})$ with net growth rates; $Y^f_t$ → $Y^{simple}_t$. | Fixed |
-| DOC20 | All chapters | Clashes within a chapter removed where clear-cut (Mitigation: $g$ as growth rate → $\tau$, $P_t$ → $p_t$ in the rebound term; Multipliers: error term $\varepsilon$; Distribution: $p_j$; Air pollution and Road transport as DOC18, DOC19). | Partly fixed: letters reused across chapters, and $g$ as both sector group and generation in Mitigation, remain |
+| DOC20 | All chapters | Clashes within a chapter removed where clear-cut (Mitigation: $g$ as growth rate → $\tau$, $P_t$ → $p_t$ in the rebound term; Multipliers: error term $\varepsilon$; Distribution: $p_j$; Air pollution and Road transport as DOC18, DOC19). | Fixed (2026-12-14: generation $g$ → $gen$; letters across chapters, see *Notation across chapters*) |
+
+## Corrections of 2026-12-14
+
+| Code | Where | Correction |
+|---|---|---|
+| DOC10 | Mitigation, Emissions (overview, energy-related, non-energy); calibration of the model; the Dimensions footnote | The emissions calibration year is written $t^{inv}$, the last year of the UNFCCC inventory in the data (2019 when the 2023 text was written), not a fixed 2019; $t^{inv}$ added to the emissions notation table. The base year footnote says 2022 (the current data), as the prices overview. |
+| DOC13 | Mitigation, notation tables of Power prices, Fuel consumption, Engineer model, Elasticity model | $hrp$ in US\$/kWh (it enters the markup with $gnc$ and $tmc$); $\Psi$ is the demand shock, a share, which enters as the factor $1 + \Psi$ in the fuel-use equation and $1 + 0.5\Psi$ in both power models (half by default; in the engineer model the input *EngineerModelProportionOfCovidFactor*), as CPAT Python and Excel-AI compute the fuel use and the engineer model; elasticity-model $E$ in ktoe. |
+| DOC14 | Mitigation, Fiscal revenues, Power prices, Appendix C, Emissions | Index order as declared ($o\,c\,u\,g\,s\,f\,p\,t$): $rev_{ocgft}$, $F_{ocgft}$, $ncp_{ocgft}$, $tmc_{cft}$, $rps_{ocgft}$, $sp_{cgf,t}$, $vatrate_{cgf,t}$; one additional-mitigation-effort ratio $ame_{ct}$ (policy over baseline energy CO2; 1 when the option is off) in all non-energy equations; $\Delta em_{L,t}$ in the table as in the equations; $\varphi_{XCT/XETS}$, $ttx$, $vatrate$, $flts^{+}$, $tcp$, $TCP$ and $\theta^{PS}_{TCP}$ added to the prices notation table. |
+| DOC17 | Distribution, tbl-5_1 | Not an error: `ely` is GTAP-10's code for electricity (the right-hand column of the concordance), CPAT's is `ecy`; a note under the table says so. |
+| DOC20 | Mitigation, power sections | Electricity generation is $gen$ (as the $x = \text{gen}$ label of the engineer model), so $g$ is only the sector group. |
+
+DOC15 stays open: the elasticity power model is switched off in legacy CPAT and built in neither Excel-AI nor CPAT Python, so its share equation can only be checked against the legacy workbook's formulas (tab Mitigation, the elasticity power model rows), in Excel.
+
+### Notation across chapters
+
+Each chapter defines its own symbols, in its notation tables and where a symbol is introduced; a letter means what its chapter says. The same letter can mean different things in different chapters (for example $g$ is the sector group in Mitigation and the expenditure category in Distribution, and $Y$ is real GDP in Mitigation and the household final demand vector in Distribution). Within a chapter each letter has one meaning.

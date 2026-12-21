@@ -1,0 +1,1883 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Spending measures: methodology (v6) – CPAT-AI: guides and records</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c2b13731c17a94a9f2a0611b5709ac85.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6.html">Plans and methods</a></li><li class="breadcrumb-item"><a href="./excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6.html">Spending measures: methodology (v6)</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT-AI: guides and records</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Guides and records</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Guides</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_QuickStart.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quick Start for people</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_SetupGuide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Setup guide</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_1_Latest_Cpat_README.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Using the release files (1. Latest Cpat)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_CPAT_Excel365_checks_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Checks in Excel 365 (2.2.5)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_Documentation_Styling_Guide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Documentation styling guide</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Release notes</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_CHANGELOG.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT-AI (Excel-AI) changelog</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_CHANGELOG.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coded CPAT changelog</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_equations_Equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Equations (Excel-AI)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_equations_Equations_codes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Equations with their codes (Coded CPAT)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_mitigation_docs_CPAT_AI_Mitigation_Methods.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mitigation methods (Excel-AI)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_project_Spec.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coded CPAT specification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Legacy CPAT: bugs and differences</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Bugs_v2_2_6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Legacy CPAT bugs (2.2.6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Differences_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Legacy CPAT differences (2.2.5)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_CPAT_AI_vs_Legacy_Summary_v2_2_0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT-AI against legacy: summary (2.2.0)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_reviews_CPAT_AI_Bugs_and_Issues_status_2026_11_24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bugs and issues: status (2026-11-24)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Cell plans (2.2.5)</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_Overview_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Overview</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_0_MajorIssues_WholeModel_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">0 Major issues, whole model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_1_Mitigation_DemandFeebatesInputs_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 Mitigation: demand, feebates, inputs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_2_Mitigation_PricesTaxesSubsidies_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 Mitigation: prices, taxes, subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_3_Mitigation_EmissionsCoBenefits_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 Mitigation: emissions, co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_4_Mitigation_RevenueMacroDistributional_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 Mitigation: revenue, macro, distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_5_Mitigation_PowerETS_CBAM_GreenInvestment_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 Mitigation: power, ETS, CBAM, green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_6_AirPollution_Pigouvian_ResidentialExemption_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 Air pollution, Pigouvian, residential exemption</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_7_RoadTransportEngineer_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 Road transport engineer</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_8_RoadPrices_TransportCoBenefits_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 Road prices, transport co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_9_Distribution_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 Distribution</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Plans and methods</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Spending measures: methodology (v6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_plans_Lighter_build_plan.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lighter build plan</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./data_public_sources_activity_Datastep_downloads.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Activity data: the downloads</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#version-6-what-is-built-excel-ai-2.2.8-and-coded-cpat-build-plan-phase-5" id="toc-version-6-what-is-built-excel-ai-2.2.8-and-coded-cpat-build-plan-phase-5" class="nav-link active" data-scroll-target="#version-6-what-is-built-excel-ai-2.2.8-and-coded-cpat-build-plan-phase-5">0. Version 6: what is built (Excel-AI 2.2.8 and Coded CPAT, build plan phase 5)</a>
+  <ul class="collapse">
+  <li><a href="#the-page" id="toc-the-page" class="nav-link" data-scroll-target="#the-page">0.1 The page</a></li>
+  <li><a href="#the-equations-as-built" id="toc-the-equations-as-built" class="nav-link" data-scroll-target="#the-equations-as-built">0.2 The equations as built</a></li>
+  <li><a href="#data-changes" id="toc-data-changes" class="nav-link" data-scroll-target="#data-changes">0.3 Data changes</a></li>
+  <li><a href="#mexico-net-zero-2050-wireframe-inputs" id="toc-mexico-net-zero-2050-wireframe-inputs" class="nav-link" data-scroll-target="#mexico-net-zero-2050-wireframe-inputs">0.4 Mexico, net zero 2050 (wireframe inputs)</a></li>
+  </ul></li>
+  <li><a href="#simple-method-page-f3-green-spending" id="toc-simple-method-page-f3-green-spending" class="nav-link" data-scroll-target="#simple-method-page-f3-green-spending">1. Simple method: page F3 Green spending</a>
+  <ul class="collapse">
+  <li><a href="#path" id="toc-path" class="nav-link" data-scroll-target="#path">1.1 Path</a></li>
+  <li><a href="#target-the-annual-spend-it-needs" id="toc-target-the-annual-spend-it-needs" class="nav-link" data-scroll-target="#target-the-annual-spend-it-needs">1.2 Target: the Annual spend it needs</a></li>
+  <li><a href="#annual-spend-the-transformation-it-reaches" id="toc-annual-spend-the-transformation-it-reaches" class="nav-link" data-scroll-target="#annual-spend-the-transformation-it-reaches">1.3 Annual spend: the Transformation it reaches</a></li>
+  <li><a href="#effect-on-emissions" id="toc-effect-on-emissions" class="nav-link" data-scroll-target="#effect-on-emissions">1.4 Effect on emissions</a></li>
+  <li><a href="#net-zero-check" id="toc-net-zero-check" class="nav-link" data-scroll-target="#net-zero-check">1.5 Net-zero check</a></li>
+  <li><a href="#which-model-an-item-uses" id="toc-which-model-an-item-uses" class="nav-link" data-scroll-target="#which-model-an-item-uses">1.6 Which model an item uses</a></li>
+  </ul></li>
+  <li><a href="#full-method-one-row-per-transformation" id="toc-full-method-one-row-per-transformation" class="nav-link" data-scroll-target="#full-method-one-row-per-transformation">2. Full method: one row per transformation</a>
+  <ul class="collapse">
+  <li><a href="#potential" id="toc-potential" class="nav-link" data-scroll-target="#potential">2.1 Potential</a></li>
+  <li><a href="#unit-cost" id="toc-unit-cost" class="nav-link" data-scroll-target="#unit-cost">2.2 Unit cost</a></li>
+  <li><a href="#road-spending-into-the-road-model" id="toc-road-spending-into-the-road-model" class="nav-link" data-scroll-target="#road-spending-into-the-road-model">2.3 Road: spending into the road model</a></li>
+  <li><a href="#effective-capital" id="toc-effective-capital" class="nav-link" data-scroll-target="#effective-capital">2.4 Effective capital</a></li>
+  <li><a href="#uptake" id="toc-uptake" class="nav-link" data-scroll-target="#uptake">2.5 Uptake</a></li>
+  <li><a href="#scalars-and-emissions" id="toc-scalars-and-emissions" class="nav-link" data-scroll-target="#scalars-and-emissions">2.6 Scalars and emissions</a></li>
+  <li><a href="#costs-financing-and-gdp" id="toc-costs-financing-and-gdp" class="nav-link" data-scroll-target="#costs-financing-and-gdp">2.7 Costs, financing and GDP</a></li>
+  <li><a href="#annual-spend-from-a-target-or-from-a-budget" id="toc-annual-spend-from-a-target-or-from-a-budget" class="nav-link" data-scroll-target="#annual-spend-from-a-target-or-from-a-budget">2.8 Annual spend from a Target, or from a Budget</a></li>
+  <li><a href="#how-long-capital-lasts" id="toc-how-long-capital-lasts" class="nav-link" data-scroll-target="#how-long-capital-lasts">2.9 How long capital lasts</a></li>
+  </ul></li>
+  <li><a href="#notes" id="toc-notes" class="nav-link" data-scroll-target="#notes">3. Notes</a></li>
+  <li><a href="#appendix-a.-faqs-depths-reach-factors-and-cdpm" id="toc-appendix-a.-faqs-depths-reach-factors-and-cdpm" class="nav-link" data-scroll-target="#appendix-a.-faqs-depths-reach-factors-and-cdpm">Appendix A. FAQs: depths, reach factors and CDPM</a>
+  <ul class="collapse">
+  <li><a href="#a.1-are-the-depths-the-same-in-every-country" id="toc-a.1-are-the-depths-the-same-in-every-country" class="nav-link" data-scroll-target="#a.1-are-the-depths-the-same-in-every-country">A.1 Are the depths the same in every country?</a></li>
+  <li><a href="#a.2-where-does-cdpms-magnitude-come-from" id="toc-a.2-where-does-cdpms-magnitude-come-from" class="nav-link" data-scroll-target="#a.2-where-does-cdpms-magnitude-come-from">A.2 Where does CDPM’s magnitude come from?</a></li>
+  <li><a href="#a.3-why-multiply-by-a-reach-factor" id="toc-a.3-why-multiply-by-a-reach-factor" class="nav-link" data-scroll-target="#a.3-why-multiply-by-a-reach-factor">A.3 Why multiply by a reach factor?</a></li>
+  <li><a href="#a.4-do-we-disagree-with-cdpm" id="toc-a.4-do-we-disagree-with-cdpm" class="nav-link" data-scroll-target="#a.4-do-we-disagree-with-cdpm">A.4 Do we disagree with CDPM?</a></li>
+  <li><a href="#a.5-are-the-factors-non-linearities" id="toc-a.5-are-the-factors-non-linearities" class="nav-link" data-scroll-target="#a.5-are-the-factors-non-linearities">A.5 Are the factors non-linearities?</a></li>
+  <li><a href="#a.6-how-does-cpat-ai-use-the-magnitude-differently-from-cdpm" id="toc-a.6-how-does-cpat-ai-use-the-magnitude-differently-from-cdpm" class="nav-link" data-scroll-target="#a.6-how-does-cpat-ai-use-the-magnitude-differently-from-cdpm">A.6 How does CPAT-AI use the magnitude differently from CDPM?</a></li>
+  <li><a href="#a.7-how-do-the-factors-produce-bugs-m33m35" id="toc-a.7-how-do-the-factors-produce-bugs-m33m35" class="nav-link" data-scroll-target="#a.7-how-do-the-factors-produce-bugs-m33m35">A.7 How do the factors produce bugs M33–M35?</a></li>
+  <li><a href="#a.8-what-would-fix-it" id="toc-a.8-what-would-fix-it" class="nav-link" data-scroll-target="#a.8-what-would-fix-it">A.8 What would fix it?</a></li>
+  </ul></li>
+  <li><a href="#appendix-b.-the-built-model-2.2.6-and-the-proposal" id="toc-appendix-b.-the-built-model-2.2.6-and-the-proposal" class="nav-link" data-scroll-target="#appendix-b.-the-built-model-2.2.6-and-the-proposal">Appendix B. The built model (2.2.6) and the proposal</a></li>
+  <li><a href="#appendix-c.-spending-to-emissions-metric-tornado-plot" id="toc-appendix-c.-spending-to-emissions-metric-tornado-plot" class="nav-link" data-scroll-target="#appendix-c.-spending-to-emissions-metric-tornado-plot">Appendix C. Spending-to-emissions metric (tornado plot)</a></li>
+  <li><a href="#appendix-d.-default-parameters" id="toc-appendix-d.-default-parameters" class="nav-link" data-scroll-target="#appendix-d.-default-parameters">Appendix D. Default parameters</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6.html">Plans and methods</a></li><li class="breadcrumb-item"><a href="./excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6.html">Spending measures: methodology (v6)</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Spending measures: methodology (v6)</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Source: <code>excel_ai/core/plans/spending_measures/CPAT_measures_methodology_v6.docx</code> in the repository; this page is generated from it by <code>docs/site/build_site.py</code>.</em></p>
+<section id="version-6-what-is-built-excel-ai-2.2.8-and-coded-cpat-build-plan-phase-5" class="level1">
+<h1>0. Version 6: what is built (Excel-AI 2.2.8 and Coded CPAT, build plan phase 5)</h1>
+<p>Version 6 records the model as built from this note (v5) and the wireframe v5. Sections 1 onwards are v5 unchanged except where this section says otherwise; where they differ, this section holds.</p>
+<section id="the-page" class="level2">
+<h2 class="anchored" data-anchor-id="the-page">0.1 The page</h2>
+<p>Page F3 Green spending replaces the old F3 (six items) and F5 (one row per transformation): one place per transformation. 16 items, the 32 costed transformations as indented rows under them.</p>
+<p>Per item: a tick (Apply), a Method (Target or Annual spend; power items auto), the Net Zero year, the Target share, the Annual spend (USD m) and the financing (Budget or PPP). The input the Method does not use is struck out in red by a live conditional format.</p>
+<p>Results per item: Transformation in start year (0) and in Net Zero year, Annual spend, potential and abatement in the Net Zero year; below the table the totals: Annual spend, % of GDP, % of usual public investment, abatement.</p>
+<p>Settings, Spending and measures: the start of spending t0 (MsmStart, 2027) is new; the other measures settings are as before.</p>
+<p>Clean cooking stays a budget item (no transformation): its spend enters the fiscal block from t0 to its Net Zero year. Power grids, storage and PPAs are auto (the power module) and take no spending here.</p>
+</section>
+<section id="the-equations-as-built" class="level2">
+<h2 class="anchored" data-anchor-id="the-equations-as-built">0.2 The equations as built</h2>
+<p>Each transformation of an item gets its own need at the item’s share lambda_i (“own path” split, 1.3): capex K U’ lambda_i / (1e6 eta N) in each year t0 to Y_i, N = max(1, Y_i - t0 + 1); eta = MsmS (no surge penalty in the sizing).</p>
+<p>Capital does not wear in the measures layer (as in 2.2.6): effective capital is permanent, so l_pub reaches lambda_i in Y_i and stays.</p>
+<p>Transformations without capex and with a positive net cost get the subsidy c U’ lambda_i / 1e6 from t0 on, with no end year (a flow); l_sub = min(1, S / (c U’ / 1e6)).</p>
+<p>Uptake: l_sp = min(1, l_pub + l_sub); l = min(1, l_sp + (1 - l_sp) l_price); CPAT’s own transformations (road, power) l = l_sp.</p>
+<p>The subsidy per tonne and the rule of F5 are removed (v5 recommendation); old scenario files are mapped on load: an old amount or F5 public investment becomes the item’s Annual spend, its end year the Net Zero year; a subsidy per tonne or rule set in an old file is logged and ignored.</p>
+<p>Transformations that save money (K = 0, c &lt;= 0) take no spending (n/a); only the carbon price takes them up.</p>
+</section>
+<section id="data-changes" class="level2">
+<h2 class="anchored" data-anchor-id="data-changes">0.3 Data changes</h2>
+<p>Mode shift now has capex: passenger mode shift 2.0 and freight mode shift 2.5 (2019 USD per car-vkm or truck-vkm shifted a year), annualised over 30 and 40 years into the net cost. Sources: ITDP BRT Planning Guide (2017) and The High Shift Cycling scenario (ITDP 2015) for urban transit and cycling; World Bank Railway Reform Toolkit (2017) for rail; the per-vkm figures are assumptions built from them and should be reviewed. Occupancy keeps no capex.</p>
+<p>M33 fixed: the waste potentials are built on waste CH4 (the row they cut). M34 fixed: the fugitive potentials on fugitive CH4. The non-energy scalar is floored at 0 except land use.</p>
+<p>M35 not fixed: the land-use row may become a net sink, so the share form gives about the absolute tonnes while the row keeps its sign; a fix needs an absolute (tonnes) form for land use. Logged as open.</p>
+</section>
+<section id="mexico-net-zero-2050-wireframe-inputs" class="level2">
+<h2 class="anchored" data-anchor-id="mexico-net-zero-2050-wireframe-inputs">0.4 Mexico, net zero 2050 (wireframe inputs)</h2>
+<p>As built: Annual spend USD 11.5 bn (clean cooking 0.1 bn included), 0.63% of GDP, about 14% of usual public investment; abatement 199 MtCO2e in 2050. v5: USD 11.9 bn, 0.65%, 14%.</p>
+<p>The differences: rail and public transport now buy a share (0.047 for USD 1 bn; n/a in v5), and the fugitive (12.5 against 25.1 Mt) and waste (52.6 against 59.9 Mt) potentials are smaller after M33 and M34. The same method on the v5 data gives USD 10.9 bn plus the USD 1 bn rail input, v5’s 11.9 bn.</p>
+</section>
+</section>
+<section id="simple-method-page-f3-green-spending" class="level1">
+<h1>1. Simple method: page F3 Green spending</h1>
+<p><img src="media/excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6/media/rId20.png" style="width:6.52778in;height:5.71961in" alt="Figure 1. Page F3 Green spending, simple version (wireframe). Example: Mexico, illustrative inputs."></p>
+<p><strong>Figure 1. Page F3 Green spending, simple version</strong> (wireframe; Mexico, illustrative inputs, net zero in 2050). The image is also supplied on its own (<code>F3_simple_UI.png</code>). Other settings are on sheet “Settings - spending”; one row per transformation is on sheet “Transformations (detail)” (section 2).</p>
+<p>Each <strong>item</strong> <span class="math inline">\(i\)</span> (a row of Figure 1) groups transformations <span class="math inline">\(k \in i\)</span>. The indented rows under each item list all 32 costed transformations, with their depth <span class="math inline">\(d_{k}\)</span> and potential. Bold marks the important ones: 3% or more of the total potential in the example country (10 transformations, 74% of the total for Mexico). Rows follow the models first (power, road), then CPAT’s sectors, then non-energy emissions in CPAT’s IPCC order. Each item has one of two <strong>Methods</strong>, with the same words as the columns:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 49%">
+<col style="width: 38%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Input</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Target</strong></td>
+<td>Net Zero year <span class="math inline">\(Y_{i}\)</span>; Transformation in Net Zero year <span class="math inline">\({\bar{\lambda}}_{i}\)</span></td>
+<td>Annual spend <span class="math inline">\(A_{i}\)</span> (1.2)</td>
+</tr>
+<tr class="even">
+<td><strong>Annual spend</strong></td>
+<td>Net Zero year <span class="math inline">\(Y_{i}\)</span>; Annual spend <span class="math inline">\(A_{i}\)</span></td>
+<td>Transformation in Net Zero year <span class="math inline">\({\bar{\lambda}}_{i}\)</span> (1.3)</td>
+</tr>
+<tr class="odd">
+<td>auto (power only)</td>
+<td>none</td>
+<td>Cost already in the power module</td>
+</tr>
+</tbody>
+</table>
+<p>The page has two input columns, one for each Method. The input the Method does not use is struck out in red, and the item’s result columns are calculated from the other:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 39%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apply?</td>
+<td></td>
+<td>Whether the item is spent on</td>
+</tr>
+<tr class="even">
+<td>Method</td>
+<td></td>
+<td>Target or Annual spend (power: auto)</td>
+</tr>
+<tr class="odd">
+<td>Net Zero year</td>
+<td><span class="math inline">\(Y_{i}\)</span></td>
+<td>Year by which the item reaches its Transformation in Net Zero year</td>
+</tr>
+<tr class="even">
+<td>Input: Transformation in Net Zero year (Target)</td>
+<td><span class="math inline">\({\bar{\lambda}}_{i}\)</span></td>
+<td>Used under Target; struck out under Annual spend</td>
+</tr>
+<tr class="odd">
+<td>Input: Annual spend (Annual spend)</td>
+<td><span class="math inline">\(A_{i}\)</span></td>
+<td>USD m a year; used under Annual spend; struck out under Target</td>
+</tr>
+<tr class="even">
+<td>Capex financing</td>
+<td><span class="math inline">\(B\)</span> or <span class="math inline">\(P\)</span></td>
+<td>Budget pays when built; PPP pays an annual availability charge</td>
+</tr>
+<tr class="odd">
+<td>Result: Transformation in start year</td>
+<td><span class="math inline">\(\lambda_{i}^{0}\)</span></td>
+<td>Share of the potential in place at the start (from the model)</td>
+</tr>
+<tr class="even">
+<td>Result: Transformation in Net Zero year</td>
+<td><span class="math inline">\({\bar{\lambda}}_{i}\)</span></td>
+<td>The input (Target) or what the Annual spend reaches (1.3)</td>
+</tr>
+<tr class="odd">
+<td>Result: Annual spend</td>
+<td><span class="math inline">\(A_{i}\)</span></td>
+<td>What the Target needs (1.2) or the input (Annual spend)</td>
+</tr>
+<tr class="even">
+<td>Result: Potential; Abatement in Net Zero year</td>
+<td><span class="math inline">\(\sum_{k \in i}^{}U\prime_{k}q_{k}/10^{6}\)</span>; <span class="math inline">\({\bar{\lambda}}_{i}\)</span> times it</td>
+<td>MtCO₂e a year</td>
+</tr>
+</tbody>
+</table>
+<p>Below the table: the total Annual spend of ticked items, as a share of GDP and of usual public investment, and the net-zero check (1.5). In the example, the total is USD 11.9 bn a year: 0.65% of GDP, 14% of usual public investment.</p>
+<section id="path" class="level2">
+<h2 class="anchored" data-anchor-id="path">1.1 Path</h2>
+<p><span class="math display">\[\lambda_{k,t}^{*} = \lambda_{i}^{0} + \left( {\bar{\lambda}}_{i} - \lambda_{i}^{0} \right)\min\left( 1,\ \max\left( 0,\ \frac{t - t^{0} + 1}{Y_{i} - t^{0} + 1} \right) \right),\quad k \in i\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(\lambda_{k,t}^{*}\)</span> is the <strong>share of transformation</strong> <span class="math inline">\(k\)</span>’s potential in place in year <span class="math inline">\(t\)</span>.</li>
+<li><span class="math inline">\(\lambda_{i}^{0}\)</span> is the item’s <strong>Transformation in start year</strong>: the share already in the baseline, <span class="math inline">\(b_{k}\)</span> (0 until set).</li>
+<li><span class="math inline">\({\bar{\lambda}}_{i}\)</span> is the <strong>Transformation in Net Zero year</strong>; <span class="math inline">\(Y_{i}\)</span> the <strong>Net Zero year</strong>; <span class="math inline">\(t^{0}\)</span> the <strong>start year</strong> (2027, settings).</li>
+</ul>
+</section>
+<section id="target-the-annual-spend-it-needs" class="level2">
+<h2 class="anchored" data-anchor-id="target-the-annual-spend-it-needs">1.2 Target: the Annual spend it needs</h2>
+<p><span class="math display">\[A_{i} = \sum_{k \in i,\ K_{k} &gt; 0}^{}\frac{K_{k}U\prime_{k}\left( {\bar{\lambda}}_{i} - \lambda_{i}^{0} \right)}{10^{6}\,\overline{\eta}\left( Y_{i} - t^{0} + 1 \right)} + \sum_{k \in i,\ K_{k} = 0,\ c_{k} &gt; 0}^{}\frac{c_{k}U\prime_{k}{\bar{\lambda}}_{i}}{10^{6}}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(A_{i}\)</span> is the item’s <strong>Annual spend</strong> (USD m a year): capex spread evenly from <span class="math inline">\(t^{0}\)</span> to <span class="math inline">\(Y_{i}\)</span>, plus the subsidy that transformations without capex need at the target share.</li>
+<li><span class="math inline">\(K_{k}\)</span> is <strong>capex per unit</strong> (USD); <span class="math inline">\(U\prime_{k}\)</span> the <strong>potential</strong> (units a year at full uptake); <span class="math inline">\(10^{6}\)</span> converts USD to USD m.</li>
+<li><span class="math inline">\(\overline{\eta}\)</span> is <strong>public investment efficiency</strong>: the share of a dollar that becomes capital (1 − IMF 2015 efficiency gap of the income group; Mexico 0.73).</li>
+<li><span class="math inline">\(c_{k}\)</span> is the <strong>annualised net cost</strong> per unit (USD a year): levelised capex plus O&amp;M, less energy saved.</li>
+<li><span class="math inline">\({\bar{\lambda}}_{i}\)</span>, <span class="math inline">\(\lambda_{i}^{0}\)</span>, <span class="math inline">\(Y_{i}\)</span>, <span class="math inline">\(t^{0}\)</span>: Transformation in Net Zero year and in start year, Net Zero year, start year (1.1).</li>
+<li>Transformations with <span class="math inline">\(K_{k} = 0\)</span> and <span class="math inline">\(c_{k} \leq 0\)</span> save money and need no spending; only the carbon price takes them up.</li>
+</ul>
+<p>The exact year-by-year Annual spend, with wear and the surge penalty, is in section 2.8.</p>
+</section>
+<section id="annual-spend-the-transformation-it-reaches" class="level2">
+<h2 class="anchored" data-anchor-id="annual-spend-the-transformation-it-reaches">1.3 Annual spend: the Transformation it reaches</h2>
+<p><span class="math display">\[{\bar{\lambda}}_{i} = \min\left( 1,\ \lambda_{i}^{0} + \frac{A_{i} - \Sigma_{i}^{c}\,\lambda_{i}^{0}}{\Sigma_{i}^{K}/\left( \overline{\eta}\left( Y_{i} - t^{0} + 1 \right) \right) + \Sigma_{i}^{c}} \right),\quad\quad G_{k,t} = A_{i}\,\frac{n_{k}}{\sum_{k\prime \in i}^{}n_{k\prime}}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\({\bar{\lambda}}_{i}\)</span> is the <strong>Transformation in Net Zero year</strong> that the Annual spend <span class="math inline">\(A_{i}\)</span> reaches (1.2 solved for <span class="math inline">\({\bar{\lambda}}_{i}\)</span>).</li>
+<li><span class="math inline">\(\Sigma_{i}^{K} = \sum_{k \in i,\ K_{k} &gt; 0}^{}K_{k}U\prime_{k}/10^{6}\)</span> is the item’s <strong>capex of the full potential</strong> (USD m); <span class="math inline">\(\Sigma_{i}^{c} = \sum_{k \in i,\ K_{k} = 0,\ c_{k} &gt; 0}^{}c_{k}U\prime_{k}/10^{6}\)</span> its <strong>yearly subsidy at full potential</strong> (USD m).</li>
+<li><span class="math inline">\(\overline{\eta}\)</span>, <span class="math inline">\(\lambda_{i}^{0}\)</span>, <span class="math inline">\(Y_{i}\)</span>, <span class="math inline">\(t^{0}\)</span>: as in 1.2.</li>
+<li><span class="math inline">\(G_{k,t}\)</span> is the part of <span class="math inline">\(A_{i}\)</span> that goes to <strong>transformation</strong> <span class="math inline">\(k\)</span> (USD m a year); <span class="math inline">\(n_{k}\)</span> its <strong>need</strong>: <span class="math inline">\(K_{k}U\prime_{k}\)</span> (investment) or <span class="math inline">\(c_{k}U\prime_{k}\)</span> (subsidy). Other splits (merit order) are a setting.</li>
+<li>If the item has neither capex nor a positive cost (rail and public transport in the source data), the result is n/a: spending buys no transformation yet.</li>
+</ul>
+</section>
+<section id="effect-on-emissions" class="level2">
+<h2 class="anchored" data-anchor-id="effect-on-emissions">1.4 Effect on emissions</h2>
+<p><span class="math display">\[\Delta\Gamma_{t} \approx \sum_{k}^{}\frac{\lambda_{k,t}\, U\prime_{k}\, q_{k}\left( 1 - \rho_{k} \right)}{10^{6}}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(\Delta\Gamma_{t}\)</span> is the <strong>cut in emissions</strong> in year <span class="math inline">\(t\)</span> (MtCO₂e); in <span class="math inline">\(Y_{i}\)</span> it is the column <strong>Abatement in Net Zero year</strong>.</li>
+<li><span class="math inline">\(\lambda_{k,t}\)</span> is <strong>uptake</strong>: the share of the potential in place (section 2.5; <span class="math inline">\(\lambda_{k,t}^{*}\)</span> of 1.1 on the path).</li>
+<li><span class="math inline">\(U\prime_{k}\)</span> is the <strong>potential</strong>; <span class="math inline">\(q_{k}\)</span> <strong>abatement per unit</strong> (tCO₂e a year); <span class="math inline">\(\rho_{k}\)</span> the <strong>rebound</strong> of efficiency measures (CPAT’s price elasticity, else 0).</li>
+<li>The exact form scales CPAT’s own fuel-use and emission rows (section 2.6).</li>
+</ul>
+</section>
+<section id="net-zero-check" class="level2">
+<h2 class="anchored" data-anchor-id="net-zero-check">1.5 Net-zero check</h2>
+<p><span class="math display">\[\Gamma_{Y}\left( \lambda = \bar{\lambda} \right) \leq 0\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(\Gamma_{Y}\)</span> is <strong>net emissions</strong> in the Net Zero year <span class="math inline">\(Y\)</span> with every ticked item at its Transformation in Net Zero year <span class="math inline">\(\bar{\lambda}\)</span>, after CPAT’s own price response.</li>
+<li>If it is above 0, the page shows the <strong>residual</strong>. The earliest net-zero year is the first <span class="math inline">\(Y\)</span> that passes.</li>
+</ul>
+</section>
+<section id="which-model-an-item-uses" class="level2">
+<h2 class="anchored" data-anchor-id="which-model-an-item-uses">1.6 Which model an item uses</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 10%">
+<col style="width: 54%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Model</th>
+<th>Spending enters as</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Power grids, storage, renewable PPAs and guarantees</td>
+<td>Power module</td>
+<td>auto: left as now; to be updated (grids and storage already in the levelised cost)</td>
+</tr>
+<tr class="even">
+<td>Electric vehicles and charging</td>
+<td>Road model</td>
+<td>Purchase subsidy per vehicle (proposed) and charging subsidy share (section 2.3)</td>
+</tr>
+<tr class="odd">
+<td>All other items</td>
+<td>Measures model</td>
+<td>Effective capital (investment) or subsidy on the running cost (sections 2.4–2.5)</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="full-method-one-row-per-transformation" class="level1">
+<h1>2. Full method: one row per transformation</h1>
+<p><img src="media/excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6/media/rId30.png" style="width:6.52778in;height:2.25744in" alt="Figure 2. Sheet Transformations (detail), top (wireframe; without the notes column)."></p>
+<p><strong>Figure 2. Sheet “Transformations (detail)”</strong>, top (wireframe; Mexico; notes column not shown). Its Methods are Annual spend, Target and Budget (section 2.8).</p>
+<section id="potential" class="level2">
+<h2 class="anchored" data-anchor-id="potential">2.1 Potential</h2>
+<p><span class="math display">\[U_{k} = \frac{d_{k}\, X_{k}}{e_{k}},\quad\quad d_{k} = M_{k}\,\pi_{k},\quad\quad U\prime_{k} = U_{k}\left( 1 - b_{k} \right)\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(U_{k}\)</span> is the <strong>potential</strong>: units a year at full depth (vehicle-km, GJ, MWh or tCO₂e a year).</li>
+<li><span class="math inline">\(d_{k}\)</span> is the <strong>depth</strong>: the share of the CPAT base cut at full uptake; the same in every country (Appendix A).</li>
+<li><span class="math inline">\(M_{k}\)</span> is <strong>CDPM’s default magnitude</strong>; <span class="math inline">\(\pi_{k}\)</span> the <strong>reach factor</strong>, set by CPAT-AI.</li>
+<li><span class="math inline">\(X_{k}\)</span> is the country’s <strong>CPAT base</strong>: fuel use (GJ, 2022) or inventory emissions (tCO₂e).</li>
+<li><span class="math inline">\(e_{k}\)</span> is the <strong>base used per unit</strong> of the measure (for example GJ of gasoline per vehicle-km; 1 for tonnes).</li>
+<li><span class="math inline">\(b_{k}\)</span> is the <strong>share already in the baseline</strong> (default 0); <span class="math inline">\(U\prime_{k}\)</span> the <strong>potential still available</strong>.</li>
+</ul>
+</section>
+<section id="unit-cost" class="level2">
+<h2 class="anchored" data-anchor-id="unit-cost">2.2 Unit cost</h2>
+<p><span class="math display">\[c_{k} = K_{k}\,\text{CRF}\left( r,T_{k} \right) + o_{k} + \sum_{s,f}^{}a_{k}(s,f)\, p_{f},\quad\quad\text{CRF}(r,T) = \frac{r}{1 - (1 + r)^{- T}},\quad\quad m_{k} = \frac{c_{k}}{q_{k}}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(c_{k}\)</span> is the <strong>annualised net cost</strong> per unit (USD a year): the levelised cost difference against the incumbent technology.</li>
+<li><span class="math inline">\(K_{k}\)</span> is <strong>capex per unit</strong> (USD 2024); <span class="math inline">\(T_{k}\)</span> the <strong>asset life</strong> (years); <span class="math inline">\(r\)</span> the <strong>discount rate</strong> (6%).</li>
+<li><span class="math inline">\(\text{CRF}(r,T)\)</span> is the <strong>capital recovery factor</strong>: the yearly payment that repays 1 dollar over <span class="math inline">\(T\)</span> years at <span class="math inline">\(r\)</span>.</li>
+<li><span class="math inline">\(o_{k}\)</span> is the change in <strong>O&amp;M cost</strong> per unit and year.</li>
+<li><span class="math inline">\(a_{k}(s,f)\)</span> is the <strong>energy effect</strong> per unit on CPAT row <span class="math inline">\((s,f)\)</span>, sector <span class="math inline">\(s\)</span> and fuel <span class="math inline">\(f\)</span> (GJ a year; negative for fuel saved, positive for electricity added); <span class="math inline">\(p_{f}\)</span> the <strong>CPAT 2024 supply price</strong> (USD/GJ).</li>
+<li><span class="math inline">\(q_{k}\)</span> is <strong>abatement per unit</strong> (tCO₂e a year); <span class="math inline">\(m_{k}\)</span> the <strong>cost per tonne</strong> (USD/tCO₂e).</li>
+</ul>
+</section>
+<section id="road-spending-into-the-road-model" class="level2">
+<h2 class="anchored" data-anchor-id="road-spending-into-the-road-model">2.3 Road: spending into the road model</h2>
+<p><span class="math display">\[s_{t} = \min\left( 1,\ \frac{10^{6}\, S_{t}^{\text{ch}}}{\Delta N_{t - 1}\, p_{t}^{\text{port}}} \right),\quad\quad v_{c,t} = \frac{10^{6}\, S_{c,t}^{\text{EV}}}{\text{BEV}_{c,t - 1}}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(s_{t}\)</span> is the <strong>charging subsidy</strong>, as a share of the cost per port (the road model’s input, formerly F4); <span class="math inline">\(S_{t}^{\text{ch}}\)</span> the spending on <strong>charging</strong> (USD m); <span class="math inline">\(\Delta N_{t - 1}\)</span> last year’s <strong>new ports</strong>; <span class="math inline">\(p_{t}^{\text{port}}\)</span> the <strong>cost per port</strong> (USD).</li>
+<li><span class="math inline">\(v_{c,t}\)</span> is the <strong>EV purchase subsidy</strong> per vehicle of class <span class="math inline">\(c\)</span> (USD; proposed); <span class="math inline">\(S_{c,t}^{\text{EV}}\)</span> the spending on <strong>EVs</strong> of that class (USD m); <span class="math inline">\(\text{BEV}_{c,t - 1}\)</span> last year’s <strong>battery-electric sales</strong>.</li>
+<li>Last year’s quantities are used, so nothing is circular.</li>
+</ul>
+</section>
+<section id="effective-capital" class="level2">
+<h2 class="anchored" data-anchor-id="effective-capital">2.4 Effective capital</h2>
+<p><span class="math display">\[\varphi_{t} = \frac{\iota\,\text{GDP}_{t} + \sum_{k}^{}G_{k,t}}{\iota\,\text{GDP}_{t}},\quad\quad\eta_{t} = \overline{\eta} \cdot \left\{ \begin{matrix}
+\psi &amp; \varphi_{t} &gt; \theta \\
+1 &amp; \text{otherwise}
+\end{matrix} \right.\ \ ,\quad\quad E_{k,t} = \left( 1 - \frac{1}{T_{k}} \right)E_{k,t - 1} + \eta_{t}\, G_{k,t}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(G_{k,t}\)</span> is <strong>public capex</strong> on transformation <span class="math inline">\(k\)</span> (USD m).</li>
+<li><span class="math inline">\(\iota\)</span> is <strong>average public investment</strong> as a share of GDP (income group); <span class="math inline">\(\text{GDP}_{t}\)</span> real GDP (USD m).</li>
+<li><span class="math inline">\(\varphi_{t}\)</span> is the <strong>surge ratio</strong>: public investment with the measures over its usual level.</li>
+<li><span class="math inline">\(\theta\)</span> is the <strong>absorptive-capacity threshold</strong> (1.6); <span class="math inline">\(\psi\)</span> the <strong>efficiency multiplier</strong> above it (0.7).</li>
+<li><span class="math inline">\(\overline{\eta}\)</span> is <strong>public investment efficiency</strong> (as in 1.2); <span class="math inline">\(\eta_{t}\)</span> the <strong>efficiency in year</strong> <span class="math inline">\(t\)</span>.</li>
+<li><span class="math inline">\(E_{k,t}\)</span> is <strong>effective capital</strong> (USD m). It starts at 0 and <strong>wears out at</strong> <span class="math inline">\(1/T_{k}\)</span> a year.</li>
+</ul>
+</section>
+<section id="uptake" class="level2">
+<h2 class="anchored" data-anchor-id="uptake">2.5 Uptake</h2>
+<p><span class="math display">\[\lambda_{k,t}^{\text{inv}} = \min\left( 1,\frac{10^{6}E_{k,t}}{K_{k}U\prime_{k}} \right),\quad\quad\lambda_{k,t}^{\text{sub}} = \min\left( 1,\frac{10^{6}S_{k,t}}{c_{k}U\prime_{k}} \right),\quad\quad\lambda_{k,t}^{\text{price}} = \mathbb{1}_{k}\min\left( 1,\max\left( 0,\frac{\tau_{G,t} - \max\left( m_{k},\underline{m} \right)}{h} \right) \right)\]</span></p>
+<p><span class="math display">\[\lambda_{k,t} = 1 - \left( 1 - \lambda_{k,t}^{\text{spend}} \right)\left( 1 - \lambda_{k,t}^{\text{price}} \right),\quad\quad\lambda_{k,t}^{\text{spend}} = \left\{ \begin{matrix}
+\lambda_{k,t}^{\text{inv}} &amp; K_{k} &gt; 0 \\
+\lambda_{k,t}^{\text{sub}} &amp; K_{k} = 0,\ c_{k} &gt; 0 \\
+0 &amp; K_{k} = 0,\ c_{k} \leq 0
+\end{matrix} \right.\ \]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(\lambda_{k,t}\)</span> is <strong>uptake</strong>: the share of <span class="math inline">\(U\prime_{k}\)</span> in place in year <span class="math inline">\(t\)</span> (0 to 1).</li>
+<li><span class="math inline">\(\lambda_{k,t}^{\text{inv}}\)</span> is the <strong>uptake capital buys</strong>: effective capital <span class="math inline">\(E_{k,t}\)</span> over the capex of the whole potential, <span class="math inline">\(K_{k}U\prime_{k}\)</span> (a stock).</li>
+<li><span class="math inline">\(\lambda_{k,t}^{\text{sub}}\)</span> is the <strong>uptake a subsidy buys</strong>: spending <span class="math inline">\(S_{k,t}\)</span> (USD m) over the yearly net cost of the whole potential, <span class="math inline">\(c_{k}U\prime_{k}\)</span> (a flow).</li>
+<li><span class="math inline">\(\lambda_{k,t}^{\text{price}}\)</span> is the <strong>uptake the carbon price pays for</strong>: 0 until the price covers the cost per tonne <span class="math inline">\(m_{k}\)</span>, then linear to 1 over <span class="math inline">\(h\)</span> (50 USD/tCO₂e).</li>
+<li><span class="math inline">\(\tau_{G,t}\)</span> is the <strong>carbon price reaching</strong> the transformation’s group <span class="math inline">\(G\)</span> (energy reach 1, others 0, plus E1’s non-energy price for agriculture, waste and land use); <span class="math inline">\(\underline{m}\)</span> a <strong>cost floor</strong> (0).</li>
+<li><span class="math inline">\(\mathbb{1}_{k}\)</span> is the <strong>price gate</strong>: 0 for energy measures (CPAT’s price response already carries the price), else 1.</li>
+<li>There is no rule.</li>
+</ul>
+</section>
+<section id="scalars-and-emissions" class="level2">
+<h2 class="anchored" data-anchor-id="scalars-and-emissions">2.6 Scalars and emissions</h2>
+<p><span class="math display">\[S_{sf,t} = \max\left( 0,\ 1 + \sum_{k}^{}\lambda_{k,t}\frac{a_{k}(s,f)\, U\prime_{k}}{41,868\, F_{sf,2022}}\left( 1 - \rho_{k} \right) \right),\quad\quad S_{ng,t} = 1 - \sum_{k}^{}\lambda_{k,t}\frac{q_{k}\, U\prime_{k}\,\kappa_{n}\, w_{kg}}{10^{6}\,\text{GHG}_{ng,y_{0}}}\]</span></p>
+<p><span class="math display">\[\Gamma_{t} = \sum_{s,f}^{}\text{EF}_{sf}\, S_{sf,t}\,\text{ener}_{sf,t}^{\text{CPAT}} + \sum_{n,g}^{}S_{ng,t}\,\text{GHG}_{ng,t}^{\text{CPAT}}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(S_{sf,t}\)</span> is the <strong>energy scalar</strong> of CPAT row <span class="math inline">\((s,f)\)</span>; <span class="math inline">\(S_{ng,t}\)</span> the <strong>non-energy scalar</strong> of category <span class="math inline">\(n\)</span>, gas <span class="math inline">\(g\)</span>. Both are 1 when uptake is 0.</li>
+<li><span class="math inline">\(\lambda_{k,t}\)</span> is <strong>uptake</strong>; <span class="math inline">\(a_{k}(s,f)\)</span> the <strong>energy effect</strong> per unit (GJ a year); <span class="math inline">\(U\prime_{k}\)</span> the <strong>potential</strong>; <span class="math inline">\(q_{k}\)</span> <strong>abatement per unit</strong>.</li>
+<li><span class="math inline">\(F_{sf,2022}\)</span> is CPAT’s <strong>2022 fuel use</strong> in the row (ktoe); 41,868 converts ktoe to GJ.</li>
+<li><span class="math inline">\(\rho_{k}\)</span> is the <strong>rebound</strong>: <span class="math inline">\(\min\left( 1,\left| \text{pel} \right| \right)\)</span> for efficiency measures, pel CPAT’s price elasticity of the row; else 0.</li>
+<li><span class="math inline">\(\kappa_{n}\)</span> is the <strong>potential scale</strong> (1; or the IPCC AR6 share); <span class="math inline">\(w_{kg}\)</span> the <strong>gas share</strong> of a measure acting on agriculture as a whole (else 1).</li>
+<li><span class="math inline">\(\text{GHG}_{ng,y_{0}}\)</span> is the <strong>inventory</strong> emission in year <span class="math inline">\(y_{0}\)</span> (2024); <span class="math inline">\(\text{GHG}_{ng,t}^{\text{CPAT}}\)</span> CPAT’s projection.</li>
+<li><span class="math inline">\(\text{ener}_{sf,t}^{\text{CPAT}}\)</span> is CPAT’s <strong>fuel use after its price response</strong> (ktoe); <span class="math inline">\(\text{EF}_{sf}\)</span> its <strong>emission factor</strong>. Electricity rows feed the power dispatch.</li>
+<li><span class="math inline">\(\Gamma_{t}\)</span> is <strong>net emissions</strong> with the measures.</li>
+</ul>
+</section>
+<section id="costs-financing-and-gdp" class="level2">
+<h2 class="anchored" data-anchor-id="costs-financing-and-gdp">2.7 Costs, financing and GDP</h2>
+<p><span class="math display">\[C_{k,t} = \frac{\lambda_{k,t}U\prime_{k}c_{k}\kappa}{10^{6}},\quad\quad Z_{k,t} = \min\left( S_{k,t},\frac{c_{k}U\prime_{k}}{10^{6}} \right)\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(C_{k,t}\)</span> is the <strong>running cost</strong> (USD m): levelised, on the stock in use, whoever pays; a <strong>welfare cost</strong>.</li>
+<li><span class="math inline">\(Z_{k,t}\)</span> is the <strong>subsidy paid</strong> from the budget (USD m; current spending): spending <span class="math inline">\(S_{k,t}\)</span>, up to the cost of the whole potential.</li>
+<li><span class="math inline">\(\lambda_{k,t}\)</span>, <span class="math inline">\(U\prime_{k}\)</span>, <span class="math inline">\(c_{k}\)</span>, <span class="math inline">\(\kappa\)</span>: uptake, potential, net cost per unit, potential scale (as above).</li>
+</ul>
+<p><span class="math display">\[B_{t} = G_{t} - P_{t},\quad\text{AP}_{t} = \alpha\sum_{v = t - N}^{t - 1}P_{v},\quad\alpha = \text{CRF}(i + \chi,N),\quad\text{cash}_{t} = B_{t} + \text{AP}_{t},\quad H_{t} = (1 - \delta)H_{t - 1} + \eta_{t}G_{t}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(G_{t} = \sum_{k}^{}G_{k,t}\)</span> is <strong>total public capex</strong>; <span class="math inline">\(P_{t}\)</span> its <strong>PPP part</strong>; <span class="math inline">\(B_{t}\)</span> its <strong>budget part</strong>, paid when built.</li>
+<li><span class="math inline">\(\text{AP}_{t}\)</span> are <strong>availability payments</strong> on PPP capex of the last <span class="math inline">\(N\)</span> years (<span class="math inline">\(v\)</span> the year built).</li>
+<li><span class="math inline">\(\alpha\)</span> is the <strong>annuity</strong> per PPP dollar at the <strong>borrowing rate</strong> <span class="math inline">\(i\)</span> (6%) plus the <strong>PPP premium</strong> <span class="math inline">\(\chi\)</span> (3%), over <strong>contract length</strong> <span class="math inline">\(N\)</span> (20 years).</li>
+<li><span class="math inline">\(\text{cash}_{t}\)</span> is the <strong>budget’s cash outlay</strong>; <span class="math inline">\(H_{t}\)</span> the <strong>reported public capital</strong> (memo), depreciating at <span class="math inline">\(\delta\)</span> (4%).</li>
+<li>Welfare annualises capex through <span class="math inline">\(c_{k}\)</span>; the budget records it when paid. The two are never added.</li>
+</ul>
+<p><span class="math display">\[\varepsilon_{t} = \sum_{l}^{}\left( \mu_{l}^{\text{inv}}\, x_{t - l}^{\text{inv}} + \mu_{l}^{\text{cur}}\, x_{t - l}^{\text{sub}} \right),\quad\quad\text{GDP level}_{t + 1} = 1 + \varepsilon_{t}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(\varepsilon_{t}\)</span> is the <strong>GDP effect</strong> of all spending, paid from carbon revenue before recycling (when CPAT’s GDP feedback is on).</li>
+<li><span class="math inline">\(x_{t}^{\text{inv}}\)</span>, <span class="math inline">\(x_{t}^{\text{sub}}\)</span> are the <strong>fiscal impulses</strong>: the year’s change in green investment and green subsidies, as a share of GDP.</li>
+<li><span class="math inline">\(\mu_{l}^{\text{inv}}\)</span>, <span class="math inline">\(\mu_{l}^{\text{cur}}\)</span> are CPAT’s <strong>multipliers</strong> of public investment and current spending at lag <span class="math inline">\(l\)</span>.</li>
+</ul>
+</section>
+<section id="annual-spend-from-a-target-or-from-a-budget" class="level2">
+<h2 class="anchored" data-anchor-id="annual-spend-from-a-target-or-from-a-budget">2.8 Annual spend from a Target, or from a Budget</h2>
+<p><strong>Target</strong> (the exact form of 1.2):</p>
+<p><span class="math display">\[E_{k,t}^{*} = \frac{\lambda_{k,t}^{*}K_{k}U\prime_{k}}{10^{6}},\quad\quad G_{k,t}^{*} = \frac{E_{k,t}^{*} - \left( 1 - 1/T_{k} \right)E_{k,t - 1}^{*}}{\eta_{t}},\quad\quad S_{k,t}^{*} = \frac{\lambda_{k,t}^{*}c_{k}U\prime_{k}}{10^{6}}\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(\lambda_{k,t}^{*}\)</span> is the <strong>target path</strong> (1.1); <span class="math inline">\(E_{k,t}^{*}\)</span> the <strong>effective capital</strong> it needs (USD m).</li>
+<li><span class="math inline">\(G_{k,t}^{*}\)</span> is the <strong>capex needed</strong> in year <span class="math inline">\(t\)</span>: the capital added plus the wear on last year’s, over efficiency <span class="math inline">\(\eta_{t}\)</span>. After <span class="math inline">\(Y_{i}\)</span> it falls to upkeep, <span class="math inline">\(E^{*}/\left( T_{k}\eta \right)\)</span>.</li>
+<li><span class="math inline">\(S_{k,t}^{*}\)</span> is the <strong>subsidy needed</strong> by rows without capex (<span class="math inline">\(K_{k} = 0\)</span>, <span class="math inline">\(c_{k} &gt; 0\)</span>).</li>
+<li>Where the total pushes the surge ratio <span class="math inline">\(\varphi_{t}\)</span> above <span class="math inline">\(\theta\)</span>, <span class="math inline">\(\eta_{t} = \overline{\eta}\psi\)</span> and that year is recomputed.</li>
+</ul>
+<p><strong>Budget</strong> (detail sheet only):</p>
+<p><span class="math display">\[\nu_{k} = \frac{\overline{\eta}\, q_{k}\, T_{k}}{K_{k}}\ \ \left( K_{k} &gt; 0 \right),\quad\quad\nu_{k} = \frac{q_{k}}{c_{k}}\ \ \left( K_{k} = 0,\ c_{k} &gt; 0 \right)\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(\nu_{k}\)</span> is <strong>lifetime abatement per dollar</strong> (tCO₂e/USD): capex delivers <span class="math inline">\(\overline{\eta}q_{k}/K_{k}\)</span> tonnes a year for about <span class="math inline">\(T_{k}\)</span> years; a subsidy pays for <span class="math inline">\(q_{k}/c_{k}\)</span> tonnes once.</li>
+<li>Each year’s budget funds transformations in decreasing <span class="math inline">\(\nu_{k}\)</span>, each up to full uptake. The model is linear in uptake, so this order is optimal (a fractional knapsack), using only a rank and cumulative sums. Ranking by <span class="math inline">\(m_{k}\)</span> instead minimises welfare cost, not public cost.</li>
+</ul>
+</section>
+<section id="how-long-capital-lasts" class="level2">
+<h2 class="anchored" data-anchor-id="how-long-capital-lasts">2.9 How long capital lasts</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 65%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Object</th>
+<th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Effective capital <span class="math inline">\(E_{k,t}\)</span></td>
+<td>Wears out at <span class="math inline">\(1/T_{k}\)</span> a year</td>
+</tr>
+<tr class="even">
+<td>Reported public capital <span class="math inline">\(H_{t}\)</span></td>
+<td>Depreciates at 4% a year (memo)</td>
+</tr>
+<tr class="odd">
+<td>PPP finance</td>
+<td>Annuity over 20 years at 9%</td>
+</tr>
+<tr class="even">
+<td>Unit cost <span class="math inline">\(c_{k}\)</span></td>
+<td>Levelised; charged yearly on the units in use</td>
+</tr>
+<tr class="odd">
+<td>Subsidy and price uptake</td>
+<td>No capital: re-evaluated yearly, reversible</td>
+</tr>
+<tr class="even">
+<td>Power plants, storage, grids</td>
+<td>Levelised in the power module; amortised by vintage in tariffs</td>
+</tr>
+<tr class="odd">
+<td>Charging stations, EVs</td>
+<td>Stocks of the road model</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="notes" class="level1">
+<h1>3. Notes</h1>
+<p><strong>Status.</strong> Version 5, 18 December 2026: a proposed design that goes with the wireframe <code>Spending_UI_wireframe_v5.xlsx</code>. It is not built; Appendix B gives the differences from the built model (Excel-AI 2.2.6). Changes from the built model: F3, F4 and F5 on one spending basis; the rule dropped; potentials shown; rows ordered by model, sector and IPCC category; power and road kept in their own models; wear at <span class="math inline">\(1/T\)</span>; Methods Target and Annual spend (and Budget on the detail sheet); a simple page in front.</p>
+<p><strong>Where the method comes from.</strong> Note 6.8 “Investment and abatement costs” (draft v0.4, November 2026): capital and running costs, annualisation at 6%, payer types, PPPs and subsidies. The measures scaffold (v0.1–v0.2, November 2026): DIGNAR-style delivery efficiency (only a share of public spending becomes capital), absorptive capacity, uptake and the public-investment ledger. The Excel-AI integration (plan 000AZ; defaults of 14–15 December 2026, issue I249). User feedback of 18 December 2026.</p>
+<p><strong>Taken from CDPM</strong> (the sector pathways model formerly called SISEPUEDE):</p>
+<ul>
+<li>The transformations: 32 of CDPM’s 74 codes, those with a unit cost.</li>
+<li>The magnitudes <span class="math inline">\(M_{k}\)</span>, CDPM’s defaults, times CPAT-AI’s reach factors <span class="math inline">\(\pi_{k}\)</span> (Appendix A).</li>
+<li>The unit costs: CDPM’s cost-benefit factors (<code>costs_benefits_ssp</code>), in 2024 dollars, with CPAT’s 2024 fuel prices and power capex. Where CDPM spreads capex over activity at 0%, it is turned back into capex and re-annualised at 6%.</li>
+</ul>
+<p><strong>Where it differs from CDPM.</strong></p>
+<ul>
+<li>CDPM imposes each transformation on a ramp; it has no money input or price response. CPAT-AI derives uptake from spending and the carbon price, or (Method Target) the Annual spend from a CDPM-like ramp.</li>
+<li>CDPM’s costs are undiscounted flows at 2019 Latin American factors; CPAT-AI annualises capex at 6% with country prices.</li>
+<li>Outside power, CDPM has no capital stock, delivery efficiency, financing or payer record; CPAT-AI has them.</li>
+<li>CDPM’s transformations compound inside its model; CPAT-AI adds them and nets overlaps only in part (Appendix A.5).</li>
+<li>CDPM plans power with NemoMod; CPAT-AI uses CPAT’s power module.</li>
+</ul>
+<p><strong>Checks.</strong> Excel-AI matches the scaffold (Mexico) within 1e-9; it is not checked against CDPM. The bridge (<code>cpat_ai_cdpm</code>) compares only CPAT’s price response with CDPM.</p>
+<p><strong>Open points and limits.</strong></p>
+<ul>
+<li><strong>8 transformations save money and have no capex</strong> (mode shift, occupancy, freight to rail, clinker, rice, fertiliser, food losses, consumer food waste). Spending cannot buy them; without the rule only the carbon price takes them up. Options: a programme cost per tonne, or a rule for these rows only.</li>
+<li><strong>Rail and public transport</strong> have no capex in the source data, so spending buys no transformation (n/a).</li>
+<li><strong>Clean cooking</strong> has no transformation: budget and GDP effect only.</li>
+<li><strong>Power</strong> (grids, storage, PPAs and guarantees) is to be designed with the power update; <strong>the EV subsidy translation</strong> needs the road model’s sales by class.</li>
+<li><strong>Overlaps</strong> are only partly netted; <strong>reach factors</strong> are one number for every country; three non-energy potentials are built on wider bases than the rows they cut (bugs M33–M35, logged).</li>
+<li><span class="math inline">\(\overline{\eta}\)</span> and <span class="math inline">\(\iota\)</span> are income-group values; the measures’ energy changes do not feed back into prices.</li>
+</ul>
+</section>
+<section id="appendix-a.-faqs-depths-reach-factors-and-cdpm" class="level1">
+<h1>Appendix A. FAQs: depths, reach factors and CDPM</h1>
+<p>The potential <span class="math inline">\(U_{k}\)</span> (section 2.1) is built as</p>
+<p><span class="math display">\[U_{k} = \frac{d_{k}\, X_{k}}{e_{k}},\quad\quad d_{k} = M_{k}\,\pi_{k}\]</span></p>
+<p>where <span class="math inline">\(d_{k}\)</span> is the <strong>depth</strong>: the share of the CPAT base that the measure cuts at full uptake; <span class="math inline">\(M_{k}\)</span> is <strong>CDPM’s default magnitude</strong> for the transformation; <span class="math inline">\(\pi_{k}\)</span> is the <strong>reach factor</strong>, set by CPAT-AI; <span class="math inline">\(X_{k}\)</span> is the country’s <strong>CPAT base</strong>: fuel use (GJ, 2022) or inventory emissions (tCO₂e); and <span class="math inline">\(e_{k}\)</span> is the <strong>base used per unit</strong> of the measure (for example, GJ of gasoline per vehicle-km; 1 when the unit is a tonne). Table A1 gives every factor. Source: <code>specs()</code> in <code>data/inputs/measures/build_measures_model.py</code>, and the CPAT–CDPM mapping table <code>SISEPUEDE_transformations_to_CPAT.csv</code>.</p>
+<section id="a.1-are-the-depths-the-same-in-every-country" class="level2">
+<h2 class="anchored" data-anchor-id="a.1-are-the-depths-the-same-in-every-country">A.1 Are the depths the same in every country?</h2>
+<p>Yes. <span class="math inline">\(d_{k}\)</span> is a fixed number; only <span class="math inline">\(X_{k}\)</span> (and <span class="math inline">\(e_{k}\)</span>, through fuel economy) is the country’s own. So the potential <span class="math inline">\(U_{k}\)</span> differs by country, but the share of the base, <span class="math inline">\(U_{k}e_{k}/X_{k} = d_{k}\)</span>, does not. The checks on Egypt, Morocco and Mexico give exactly the same shares in all three. There are three exceptions. (i) A measure is absent where its base or price is missing: the building and industry measures need a CPAT fuel price, carbon capture needs heavy industry, and renewables need fossil generation. (ii) The livestock and rice shares of agricultural methane are the country’s own (defaults 0.9 and 0.1). (iii) Reforestation’s base falls back to 5% of energy emissions (A.7). The cost and abatement per unit (<span class="math inline">\(c_{k}\)</span>, <span class="math inline">\(q_{k}\)</span>) do vary by country; the depth does not. The depth also ignores what a country has already done: <span class="math inline">\(b_{k}\)</span> is 0 everywhere.</p>
+</section>
+<section id="a.2-where-does-cdpms-magnitude-come-from" class="level2">
+<h2 class="anchored" data-anchor-id="a.2-where-does-cdpms-magnitude-come-from">A.2 Where does CDPM’s magnitude come from?</h2>
+<p>From the default arguments of CDPM’s transformer functions (SISEPUEDE <code>transformers.py</code>, repository jcsyme/sisepuede, commit 9bf976c), as read into the mapping table’s column “Default magnitude”. They are the modellers’ settings for an ambitious “default maximum” strategy, not values estimated for each country. No source is cited in the files examined: the bridge’s pathway files carry <code>citations: null</code>. Country strategies override them: Morocco’s LEDS scales them by 1.4 (light-duty electrification 1.0), and the LEP pathway cuts leaks by 0.95, not 0.8. CPAT-AI uses the defaults everywhere. <code>transformers.py</code> itself and the SISEPUEDE documentation were not examined.</p>
+</section>
+<section id="a.3-why-multiply-by-a-reach-factor" class="level2">
+<h2 class="anchored" data-anchor-id="a.3-why-multiply-by-a-reach-factor">A.3 Why multiply by a reach factor?</h2>
+<p>CDPM’s magnitude applies to its own category, which is usually narrower than the CPAT row. “Electrify medium duty, 0.7” means 70% of road freight; “reduce leaks, 0.8” means 80% of leak emissions. CPAT has only road diesel or total fugitive emissions. The reach factor is the assumed share of the CPAT row that is the CDPM category, <span class="math inline">\(X_{k}^{\text{CDPM}} \approx \pi_{k}X_{k}\)</span>. It translates the base; it is not a view on ambition. In CDPM these shares come from the country’s own data; here each is one number for every country, and several have no recorded reason (Table A1).</p>
+</section>
+<section id="a.4-do-we-disagree-with-cdpm" class="level2">
+<h2 class="anchored" data-anchor-id="a.4-do-we-disagree-with-cdpm">A.4 Do we disagree with CDPM?</h2>
+<p>Only once, and by default rather than argument. Table A1 sorts the 32 depths into five kinds:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 6%">
+<col style="width: 80%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kind</th>
+<th>Count</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Same</td>
+<td>11</td>
+<td><span class="math inline">\(d_{k} = M_{k}\)</span>: the CDPM magnitude on the matching CPAT row</td>
+</tr>
+<tr class="even">
+<td>Translation</td>
+<td>15</td>
+<td><span class="math inline">\(\pi_{k}\)</span> maps CDPM’s category to a share of CPAT’s row</td>
+</tr>
+<tr class="odd">
+<td>Overlap</td>
+<td>2</td>
+<td><span class="math inline">\(\pi_{k}\)</span> nets the overlap with another measure on the same base</td>
+</tr>
+<tr class="even">
+<td>Judgement</td>
+<td>1</td>
+<td>Halting deforestation: 0.9 against CDPM’s 0.99999, with no reason recorded</td>
+</tr>
+<tr class="odd">
+<td>Unconfirmed</td>
+<td>3</td>
+<td>The mapping table did not parse CDPM’s default, so the factor cannot be checked</td>
+</tr>
+</tbody>
+</table>
+<p>The translation factors are where the trouble lies (A.7), not the magnitudes.</p>
+</section>
+<section id="a.5-are-the-factors-non-linearities" class="level2">
+<h2 class="anchored" data-anchor-id="a.5-are-the-factors-non-linearities">A.5 Are the factors non-linearities?</h2>
+<p>No.&nbsp;Each is a constant multiplier, and the layer is linear in uptake: at full uptake the cut in a row is the sum of the depths on it (section 2.6). The non-linearity is the <em>interaction</em> between measures on one base. In CDPM, transformations compound inside the model:</p>
+<p><span class="math display">\[\prod_{k}^{}\left( 1 - \lambda_{k}d_{k} \right)\quad\text{rather than}\quad 1 - \sum_{k}^{}\lambda_{k}d_{k}.\]</span></p>
+<p>The two overlap factors are a static stand-in for this. They are right only when both measures are fully taken up. At partial uptake they over-net, and with one measure alone it loses potential for nothing (car occupancy loses half). Other pairs on one base are not netted at all: industrial efficiency (0.3) and industrial heat electrification (0.9) together claim 1.2 of industry’s fossil fuel; electric light-duty vehicles, mode shift and occupancy claim 1.125 of road gasoline before vehicle efficiency adds 0.25. The energy scalar’s floor at 0 is the only guard.</p>
+</section>
+<section id="a.6-how-does-cpat-ai-use-the-magnitude-differently-from-cdpm" class="level2">
+<h2 class="anchored" data-anchor-id="a.6-how-does-cpat-ai-use-the-magnitude-differently-from-cdpm">A.6 How does CPAT-AI use the magnitude differently from CDPM?</h2>
+<p>In CDPM the magnitude is a <strong>target</strong>: phased in over the transformation’s ramp and applied to the <em>projected</em> category each year, often as a share of a mix (such as the electric share of light-duty travel). In CPAT-AI, <span class="math inline">\(d_{k}X_{k}\)</span> is a <strong>ceiling</strong> fixed at the base year. How much of it is reached is decided by uptake <span class="math inline">\(\lambda_{k,t}\)</span>, bought by capital or the price (section 2.5). The share is then applied to CPAT’s <em>projected</em> row through the scalar (section 2.6). So abatement grows with the baseline, while the cost and capex, sized on <span class="math inline">\(U\prime_{k}\)</span>, stay at base-year size.</p>
+</section>
+<section id="a.7-how-do-the-factors-produce-bugs-m33m35" class="level2">
+<h2 class="anchored" data-anchor-id="a.7-how-do-the-factors-produce-bugs-m33m35">A.7 How do the factors produce bugs M33–M35?</h2>
+<p>The reach factors are shares of an all-gas total, but the scalar divides by a single-gas row.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 43%">
+<col style="width: 11%">
+<col style="width: 12%">
+<col style="width: 27%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bug</th>
+<th>Potentials built on</th>
+<th>Row cut</th>
+<th>Sum of depths</th>
+<th>Rows above 100% at full uptake</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M33</td>
+<td>All waste emissions</td>
+<td>Waste CH₄</td>
+<td>0.89</td>
+<td>53 countries (Japan 4.38)</td>
+</tr>
+<tr class="even">
+<td>M34</td>
+<td>All fugitive emissions (CO₂ and CH₄)</td>
+<td>Energy CH₄</td>
+<td>0.56</td>
+<td>11 countries (Egypt 2.29)</td>
+</tr>
+<tr class="odd">
+<td>M35</td>
+<td>Larger of land-use CO₂ and 5% of energy emissions</td>
+<td>Land-use CO₂</td>
+<td>0.2</td>
+<td>78 countries (Malta 49)</td>
+</tr>
+</tbody>
+</table>
+<p>The full-uptake share of the row is the sum of depths times (all-gas base / single-gas row). For waste, that exceeds 1 wherever methane is under 89% of waste emissions (Japan: <span class="math inline">\(0.89 \times 15.88/3.22 = 4.38\)</span>). The non-energy scalar has no floor, so these rows would turn negative at full uptake. At the defaults the layer is idle, so no result changes. The three are logged in the bug register, not fixed.</p>
+</section>
+<section id="a.8-what-would-fix-it" class="level2">
+<h2 class="anchored" data-anchor-id="a.8-what-would-fix-it">A.8 What would fix it?</h2>
+<ol type="1">
+<li>Reach factors by country, from the inventory’s subcategories (landfill or wastewater, leaks or venting, freight or passenger diesel), with today’s numbers as the fallback; and each potential built on the same gas as the row it cuts. (ii) Measures on one row compounded multiplicatively, which also makes the two overlap factors unnecessary. (iii) A recorded reason for deforestation’s 0.9, or CDPM’s value. (iv) The non-energy scalar floored at 0. The base and floor fixes are written into M33–M35; (i)–(iii) are proposals, not yet logged.</li>
+</ol>
+<p><strong>Table A1. Depth of each transformation: CDPM magnitude, reach factor and kind</strong>, in the order of the F5 table (power, road, other transport, buildings, industry, then the IPCC categories). Livestock CH₄ is the country’s livestock share of agricultural CH₄; rice CH₄ its rice share.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 26%">
+<col style="width: 10%">
+<col style="width: 19%">
+<col style="width: 5%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Transformation</th>
+<th>CPAT base <span class="math inline">\(X_{k}\)</span></th>
+<th><span class="math inline">\(M_{k}\)</span> (CDPM)</th>
+<th><span class="math inline">\(\pi_{k}\)</span> (CPAT-AI)</th>
+<th><span class="math inline">\(d_{k}\)</span></th>
+<th>Kind</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Renewables replace fossil generation</td>
+<td>Fossil generation</td>
+<td>0.95</td>
+<td>1</td>
+<td>0.95</td>
+<td>Same</td>
+</tr>
+<tr class="even">
+<td>Electrify light-duty vehicles</td>
+<td>Road gasoline</td>
+<td>0.7</td>
+<td>1</td>
+<td>0.7</td>
+<td>Same</td>
+</tr>
+<tr class="odd">
+<td>Electrify medium and heavy duty</td>
+<td>Road diesel</td>
+<td>0.7</td>
+<td>0.5: freight share</td>
+<td>0.35</td>
+<td>Translation</td>
+</tr>
+<tr class="even">
+<td>Vehicle fuel efficiency</td>
+<td>Road gasoline and diesel</td>
+<td>0.25</td>
+<td>1</td>
+<td>0.25</td>
+<td>Same</td>
+</tr>
+<tr class="odd">
+<td>Mode shift: walking, cycling</td>
+<td>Road gasoline</td>
+<td>0.3</td>
+<td>1</td>
+<td>0.3</td>
+<td>Same</td>
+</tr>
+<tr class="even">
+<td>Higher car occupancy</td>
+<td>Road gasoline</td>
+<td>0.25</td>
+<td>0.5: overlap with mode shift</td>
+<td>0.125</td>
+<td>Overlap</td>
+</tr>
+<tr class="odd">
+<td>Freight from road to rail</td>
+<td>Road diesel</td>
+<td>0.2</td>
+<td>0.5: freight share</td>
+<td>0.1</td>
+<td>Translation</td>
+</tr>
+<tr class="even">
+<td>Efficient appliances and lighting</td>
+<td>Buildings’ electricity</td>
+<td>0.5</td>
+<td>1</td>
+<td>0.5</td>
+<td>Same</td>
+</tr>
+<tr class="odd">
+<td>Building shell and heat efficiency</td>
+<td>Buildings’ fossil fuel</td>
+<td>0.5</td>
+<td>0.5: heat share</td>
+<td>0.25</td>
+<td>Translation</td>
+</tr>
+<tr class="even">
+<td>Heat pumps and electric heat</td>
+<td>Buildings’ fossil fuel</td>
+<td>0.95</td>
+<td>0.75: left after the shell</td>
+<td>0.71</td>
+<td>Overlap</td>
+</tr>
+<tr class="odd">
+<td>Industrial energy efficiency</td>
+<td>Industry’s fossil fuel</td>
+<td>0.3</td>
+<td>1</td>
+<td>0.3</td>
+<td>Same</td>
+</tr>
+<tr class="even">
+<td>Electrify industrial heat</td>
+<td>Industry’s fossil fuel</td>
+<td>0.9</td>
+<td>1</td>
+<td>0.9</td>
+<td>Same</td>
+</tr>
+<tr class="odd">
+<td>Carbon capture in heavy industry</td>
+<td>Heavy-industry CO₂</td>
+<td>0.9</td>
+<td>0.5: capturable share</td>
+<td>0.45</td>
+<td>Translation</td>
+</tr>
+<tr class="even">
+<td>Fix fugitive leaks</td>
+<td>Fugitive, all gases</td>
+<td>0.8</td>
+<td>0.5: leaks</td>
+<td>0.4</td>
+<td>Translation (M34)</td>
+</tr>
+<tr class="odd">
+<td>Flare vented gas</td>
+<td>Fugitive, all gases</td>
+<td>0.8</td>
+<td>0.2: venting</td>
+<td>0.16</td>
+<td>Translation (M34)</td>
+</tr>
+<tr class="even">
+<td>Less clinker in cement</td>
+<td>Process CO₂</td>
+<td>0.5</td>
+<td>0.4: no reason recorded</td>
+<td>0.2</td>
+<td>Translation</td>
+</tr>
+<tr class="odd">
+<td>HFC phase-down</td>
+<td>F-gases</td>
+<td>0.1</td>
+<td>0.7: no reason recorded</td>
+<td>0.07</td>
+<td>Translation</td>
+</tr>
+<tr class="even">
+<td>N₂O in nitric and adipic acid</td>
+<td>Process N₂O</td>
+<td>0.1</td>
+<td>1</td>
+<td>0.1</td>
+<td>Same</td>
+</tr>
+<tr class="odd">
+<td>Feed additives for cattle</td>
+<td>Livestock CH₄</td>
+<td>not parsed</td>
+<td>0.8 × 0.225</td>
+<td>0.18</td>
+<td>Unconfirmed</td>
+</tr>
+<tr class="even">
+<td>Manure management</td>
+<td>Livestock CH₄</td>
+<td>not parsed</td>
+<td>0.95 × 0.05</td>
+<td>0.05</td>
+<td>Unconfirmed</td>
+</tr>
+<tr class="odd">
+<td>Biogas capture from manure</td>
+<td>Livestock CH₄</td>
+<td>0.9</td>
+<td>0.05: manure share</td>
+<td>0.045</td>
+<td>Translation</td>
+</tr>
+<tr class="even">
+<td>Rice water management</td>
+<td>Rice CH₄</td>
+<td>0.45</td>
+<td>1</td>
+<td>0.45</td>
+<td>Same</td>
+</tr>
+<tr class="odd">
+<td>Precise fertilizer use</td>
+<td>Agricultural N₂O</td>
+<td>0.2</td>
+<td>1</td>
+<td>0.2</td>
+<td>Same</td>
+</tr>
+<tr class="even">
+<td>Cut supply-chain food losses</td>
+<td>Agricultural emissions</td>
+<td>0.3</td>
+<td>0.1: no reason recorded</td>
+<td>0.03</td>
+<td>Translation</td>
+</tr>
+<tr class="odd">
+<td>Halt deforestation</td>
+<td>Land-use CO₂ (net source)</td>
+<td>0.99999</td>
+<td>none</td>
+<td>0.9</td>
+<td>Judgement</td>
+</tr>
+<tr class="even">
+<td>Reforestation</td>
+<td>Land-use CO₂, or 5% of energy emissions</td>
+<td>0.2</td>
+<td>1</td>
+<td>0.2</td>
+<td>Same (M35)</td>
+</tr>
+<tr class="odd">
+<td>Landfill gas capture</td>
+<td>Waste, all gases</td>
+<td>0.85</td>
+<td>0.4: landfill share</td>
+<td>0.34</td>
+<td>Translation (M33)</td>
+</tr>
+<tr class="even">
+<td>Recycling</td>
+<td>Waste, all gases</td>
+<td>0.95</td>
+<td>0.1: no reason recorded</td>
+<td>0.095</td>
+<td>Translation (M33)</td>
+</tr>
+<tr class="odd">
+<td>Composting and digestion</td>
+<td>Waste, all gases</td>
+<td>0.475</td>
+<td>0.3: no reason recorded</td>
+<td>0.14</td>
+<td>Translation (M33)</td>
+</tr>
+<tr class="even">
+<td>Cut consumer food waste</td>
+<td>Waste, all gases</td>
+<td>0.3</td>
+<td>0.3: no reason recorded</td>
+<td>0.09</td>
+<td>Translation (M33)</td>
+</tr>
+<tr class="odd">
+<td>Wastewater biogas capture</td>
+<td>Waste, all gases</td>
+<td>0.85</td>
+<td>0.2: no reason recorded</td>
+<td>0.17</td>
+<td>Translation (M33)</td>
+</tr>
+<tr class="even">
+<td>Safe sanitation and treatment</td>
+<td>Waste, all gases</td>
+<td>not parsed</td>
+<td>0.5 × 0.1</td>
+<td>0.05</td>
+<td>Unconfirmed (M33)</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="appendix-b.-the-built-model-2.2.6-and-the-proposal" class="level1">
+<h1>Appendix B. The built model (2.2.6) and the proposal</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 71%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Built model</th>
+<th>Proposal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>F3 Green spending: 6 items, Apply?, amount, years, Budget or PPP</td>
+<td>Simple page F3 (Figure 1): 16 items; Method Target or Annual spend; one input column per Method, the unused one struck out; results: Transformation in start and Net Zero year, Annual spend</td>
+</tr>
+<tr class="even">
+<td>F4 Charging-station subsidy: share of the cost</td>
+<td>Part of “Electric vehicles and charging”; spending translated to the share (2.3)</td>
+</tr>
+<tr class="odd">
+<td>F5 Measures: subsidy per tonne, rule, public investment, years, financing</td>
+<td>Sheet “Transformations (detail)”: one spending column; no rule, no subsidy per tonne</td>
+</tr>
+<tr class="even">
+<td>F3 items buy F5 capital through fixed shares</td>
+<td>Each item groups its transformations; split by need (1.3)</td>
+</tr>
+<tr class="odd">
+<td>Effective capital permanent</td>
+<td>Wears out at <span class="math inline">\(1/T_{k}\)</span></td>
+</tr>
+<tr class="even">
+<td>Measures in no fixed order</td>
+<td>Models first, then CPAT’s sectors, then IPCC categories</td>
+</tr>
+</tbody>
+</table>
+<p><img src="media/excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6/media/rId53.png" style="width:6.4in;height:1.408in" alt="Figure 3. Built model, panel F3 Green spending."></p>
+<p><strong>Figure 3. Built model, panel F3 Green spending</strong> (defaults: every item unticked; grids and storage “auto”).</p>
+<p><img src="media/excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6/media/rId56.png" style="width:6.4in;height:4.79086in" alt="Figure 4. Built model, panel F5 Measures."></p>
+<p><strong>Figure 4. Built model, panel F5 Measures</strong> (defaults: all 0).</p>
+<p><strong>On in the main CPAT today?</strong> Built and wired in, but idle at the defaults. The measures layer (MsmModule) is On, but every F5 input is 0, so every scalar is 1, except where a non-energy price on page E1 acts through the agriculture, waste and land-use transformations. Price-driven uptake of energy measures (MsmPriceEnergy) is Off. Every F3 item is unticked. E2, E3 and D1 act through CPAT’s own responses.</p>
+</section>
+<section id="appendix-c.-spending-to-emissions-metric-tornado-plot" class="level1">
+<h1>Appendix C. Spending-to-emissions metric (tornado plot)</h1>
+<p><span class="math display">\[\frac{\partial A_{k,t}}{\partial G_{k,v}} = 10^{6}\,\eta_{v}\,\frac{q_{k}}{K_{k}}\left( 1 - \frac{1}{T_{k}} \right)^{t - v}\left( 1 - \lambda_{k,t}^{\text{price}} \right)\ \ \text{tCO₂e a year},\quad t \geq v\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(A_{k,t} = \lambda_{k,t}U\prime_{k}q_{k}\)</span> is <strong>abatement</strong> of transformation <span class="math inline">\(k\)</span> in year <span class="math inline">\(t\)</span> (tCO₂e); <span class="math inline">\(G_{k,v}\)</span> capex in year <span class="math inline">\(v\)</span> (USD m).</li>
+<li><span class="math inline">\(\eta_{v}\)</span> is <strong>efficiency</strong> in year <span class="math inline">\(v\)</span>; <span class="math inline">\(q_{k}\)</span> <strong>abatement per unit</strong>; <span class="math inline">\(K_{k}\)</span> <strong>capex per unit</strong>; <span class="math inline">\(\left( 1 - 1/T_{k} \right)^{t - v}\)</span> the <strong>wear</strong> since <span class="math inline">\(v\)</span>.</li>
+<li><span class="math inline">\(1 - \lambda_{k,t}^{\text{price}}\)</span> is the share not already taken up through the price. Valid below saturation (<span class="math inline">\(\lambda_{k,t} &lt; 1\)</span>).</li>
+<li>For energy measures, <span class="math inline">\(q_{k}\)</span> is <span class="math inline">\(- \sum_{s,f}^{}\text{EF}_{sf}\, a_{k}(s,f)\left( 1 - \rho_{k} \right)\)</span>.</li>
+</ul>
+<p>Summed over the years, 1 USD m abates about <span class="math inline">\(10^{6}\nu_{k}\)</span> tonnes (<span class="math inline">\(\nu_{k}\)</span> of 2.8). Ranking by <span class="math inline">\(\nu_{k}\)</span>, or running each row at <span class="math inline">\(\pm \Delta G\)</span> and plotting <span class="math inline">\(\Delta\sum_{t}^{}\Gamma_{t}\)</span>, gives the tornado. Derived from the equations; not a built output.</p>
+</section>
+<section id="appendix-d.-default-parameters" class="level1">
+<h1>Appendix D. Default parameters</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 64%">
+<col style="width: 18%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Symbol</th>
+<th>Setting (workbook name)</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math display">\[r\]</span></td>
+<td>Discount rate of <span class="math inline">\(c_{k}\)</span></td>
+<td>6%</td>
+</tr>
+<tr class="even">
+<td><span class="math display">\[b_{k}\]</span></td>
+<td>Share already in the baseline (Inputs_msm)</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td><span class="math display">\[\overline{\eta}\]</span></td>
+<td>1 − IMF (2015) efficiency gap: low, lower-middle, upper-middle, high income (MsmS)</td>
+<td>0.60, 0.73, 0.73, 0.87</td>
+</tr>
+<tr class="even">
+<td><span class="math display">\[\iota\]</span></td>
+<td>Average public investment, % of GDP, same groups (MsmPiShare)</td>
+<td>6, 5, 4.5, 3.5</td>
+</tr>
+<tr class="odd">
+<td><span class="math display">\[\theta,\ \psi\]</span></td>
+<td>Surge threshold; efficiency multiplier above it (MsmThr, MsmMult)</td>
+<td>1.6; 0.7</td>
+</tr>
+<tr class="even">
+<td><span class="math display">\[h,\ \underline{m}\]</span></td>
+<td>Price ramp; cost floor, USD/tCO₂e (MsmRamp, MsmFloor)</td>
+<td>50; 0</td>
+</tr>
+<tr class="odd">
+<td><span class="math display">\[\mathbb{1}_{k}\]</span></td>
+<td>Price gate for energy measures (MsmPriceEnergy)</td>
+<td>Off (0)</td>
+</tr>
+<tr class="even">
+<td><span class="math display">\[\kappa_{n}\]</span></td>
+<td>Non-energy potential (MsmNePot)</td>
+<td>Model (1)</td>
+</tr>
+<tr class="odd">
+<td><span class="math display">\[y_{0}\]</span></td>
+<td>Inventory year of the non-energy shares (MsmNeBase)</td>
+<td>2024</td>
+</tr>
+<tr class="even">
+<td><span class="math display">\[\delta\]</span></td>
+<td>Depreciation of reported public capital (MsmDep)</td>
+<td>4%</td>
+</tr>
+<tr class="odd">
+<td><span class="math display">\[i,\ \chi,\ N\]</span></td>
+<td>Borrowing rate; PPP premium; contract length (MsmRate, MsmRisk, MsmPppYears)</td>
+<td>6%; 3%; 20 years</td>
+</tr>
+<tr class="even">
+<td>reach</td>
+<td>Carbon price reach: energy; other groups (MsmReach…)</td>
+<td>1; 0</td>
+</tr>
+<tr class="odd">
+<td>P1–P5</td>
+<td>Public share of capex, government to households (MsmPubP1–P5)</td>
+<td>1, 0.5, 0.3, 0.1, 0</td>
+</tr>
+<tr class="even">
+<td><span class="math display">\[T_{k}\]</span></td>
+<td>Asset life of each row; wear of effective capital <span class="math inline">\(1/T_{k}\)</span> (unit-cost table)</td>
+<td>12–40 years</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(Y\)</span>; mode</td>
+<td>How spending is set; target year of mode B (proposed)</td>
+<td>A; 2050</td>
+</tr>
+</tbody>
+</table>
+<p><em>Sources (repository cpat_ai):</em> excel_ai/mitigation/docs/methods/Measures.md; coded/cpat_model/mitigation/measures/; excel_ai/mitigation/policy_ui/ui_spec.py (F3, F4, F5, Settings); excel_ai/mitigation/build/build.py (road model: charging stations, EV purchase subsidy); excel_ai/mitigation/build/build.py (tab Inputs_msm); data/inputs/measures/build_measures_model.py (unit costs, depths); data/Default/tidy/msm_unit_costs.csv (Figures 1–2). <em>CDPM comparison:</em> cpat_other/research/sisepuede_semi_elasticity_model/ (note 6.8); CPAT-CDPM, 0b. MethodologyReview/Public spending efficiency and CBA; cpat_ai_cdpm/cpat_cdpm_bridge/.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

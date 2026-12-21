@@ -1,0 +1,2720 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>CPAT-AI against legacy: summary (2.2.0) – CPAT-AI: guides and records</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-d4d76bf8491c20bad77d141916dc28e1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c2b13731c17a94a9f2a0611b5709ac85.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Bugs_v2_2_6.html">Legacy CPAT: bugs and differences</a></li><li class="breadcrumb-item"><a href="./excel_ai_bugs_and_legacy_CPAT_AI_vs_Legacy_Summary_v2_2_0.html">CPAT-AI against legacy: summary (2.2.0)</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">CPAT-AI: guides and records</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Guides and records</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Guides</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_QuickStart.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quick Start for people</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_SetupGuide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Setup guide</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_1_Latest_Cpat_README.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Using the release files (1. Latest Cpat)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_CPAT_Excel365_checks_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Checks in Excel 365 (2.2.5)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./docs_guides_Documentation_Styling_Guide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Documentation styling guide</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Release notes</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_CHANGELOG.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CPAT-AI (Excel-AI) changelog</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_CHANGELOG.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coded CPAT changelog</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Equations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_equations_Equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Equations (Excel-AI)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_equations_Equations_codes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Equations with their codes (Coded CPAT)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_mitigation_docs_CPAT_AI_Mitigation_Methods.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mitigation methods (Excel-AI)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coded_cpat_documentation_project_Spec.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coded CPAT specification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Legacy CPAT: bugs and differences</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Bugs_v2_2_6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Legacy CPAT bugs (2.2.6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Differences_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Legacy CPAT differences (2.2.5)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_CPAT_AI_vs_Legacy_Summary_v2_2_0.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">CPAT-AI against legacy: summary (2.2.0)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_reviews_CPAT_AI_Bugs_and_Issues_status_2026_11_24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bugs and issues: status (2026-11-24)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Cell plans (2.2.5)</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_Overview_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Overview</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_0_MajorIssues_WholeModel_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">0 Major issues, whole model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_1_Mitigation_DemandFeebatesInputs_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 Mitigation: demand, feebates, inputs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_2_Mitigation_PricesTaxesSubsidies_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 Mitigation: prices, taxes, subsidies</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_3_Mitigation_EmissionsCoBenefits_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 Mitigation: emissions, co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_4_Mitigation_RevenueMacroDistributional_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 Mitigation: revenue, macro, distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_5_Mitigation_PowerETS_CBAM_GreenInvestment_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 Mitigation: power, ETS, CBAM, green investment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_6_AirPollution_Pigouvian_ResidentialExemption_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 Air pollution, Pigouvian, residential exemption</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_7_RoadTransportEngineer_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 Road transport engineer</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_8_RoadPrices_TransportCoBenefits_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 Road prices, transport co-benefits</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_bugs_and_legacy_cell_plans_CellPlans_9_Distribution_v2_2_5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 Distribution</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Plans and methods</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_plans_spending_measures_CPAT_measures_methodology_v6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Spending measures: methodology (v6)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./excel_ai_core_plans_Lighter_build_plan.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lighter build plan</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./data_public_sources_activity_Datastep_downloads.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Activity data: the downloads</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./excel_ai_bugs_and_legacy_Legacy_CPAT_Bugs_v2_2_6.html">Legacy CPAT: bugs and differences</a></li><li class="breadcrumb-item"><a href="./excel_ai_bugs_and_legacy_CPAT_AI_vs_Legacy_Summary_v2_2_0.html">CPAT-AI against legacy: summary (2.2.0)</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">CPAT-AI against legacy: summary (2.2.0)</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Source: <code>excel_ai/bugs_and_legacy/CPAT-AI_vs_Legacy_Summary_v2.2.0.docx</code> in the repository; this page is generated from it by <code>docs/site/build_site.py</code>.</em></p>
+<p>CPAT-AI vs Legacy CPAT</p>
+<p><em>Differences, major issues and unresolved bugs. Status as of CPAT-AI 2.2.0 and legacy 468b; register updated 1 December 2026.</em></p>
+<p><strong>The rule.</strong> CPAT-AI never replicates a legacy bug (legacy does not compute what it means to) and always replicates a legacy issue (legacy does what it means to, but the choice is open to question). Any other difference is kept only by decision. This document replaces the Differences, Major Issues (cell plans 0) and Cell Plans Overview documents: the summary comes first and their full detail, updated to v2.2.0 and without repeats, is in Appendices A to D.</p>
+<p>1. At a glance</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 45%">
+<col style="width: 11%">
+<col style="width: 42%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Item</strong></th>
+<th><strong>Number</strong></th>
+<th><strong>Status</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Major differences (deliberate, look like bugs)</td>
+<td>8</td>
+<td>Accepted</td>
+</tr>
+<tr class="even">
+<td>Other departures from legacy</td>
+<td>13</td>
+<td>Accepted</td>
+</tr>
+<tr class="odd">
+<td>Major issues (data and method)</td>
+<td>11</td>
+<td>Replicated; 3 data issues open</td>
+</tr>
+<tr class="even">
+<td>Legacy bugs found</td>
+<td>261</td>
+<td>All fixed in CPAT-AI, or in parts not built</td>
+</tr>
+<tr class="odd">
+<td>of which still open in legacy 468b</td>
+<td>173</td>
+<td>Includes 12 fixed with caveats</td>
+</tr>
+<tr class="even">
+<td>of which high priority still open</td>
+<td>21</td>
+<td>20 open, 1 fixed with caveats</td>
+</tr>
+</tbody>
+</table>
+<p>2. Deliberate differences</p>
+<p>Major: results differ by design</p>
+<ul>
+<li><p><strong>Data:</strong> the shipped Default edition uses open data, so every result differs from a legacy run. Running on the real-data edition compares like with like.</p></li>
+<li><p><strong>Air pollution:</strong> costs are marginal damages, not legacy’s average damages. This changes efficient prices, implicit subsidies and co-benefits.</p></li>
+<li><p><strong>Electricity:</strong> carries the climate and air-pollution costs of the fuels burnt to make it, so efficient prices and implicit subsidies are much higher.</p></li>
+<li><p><strong>Regulated prices:</strong> a consumer subsidy reform now raises a price-controlled line’s price (legacy leaves it unchanged). A setting can hold regulated prices fixed instead, turning the change into an implicit subsidy.</p></li>
+<li><p><strong>Conventions:</strong> the model runs to 2041 instead of 2050. Subsidies are negative, so magnitudes match but the sign flips.</p></li>
+<li><p><strong>Coverage:</strong> countries the WEO doesn’t cover now run, using World Bank data. VAT rates above 40% are capped, with the retail price unchanged.</p></li>
+</ul>
+<p>Model scope</p>
+<ul>
+<li><p><strong>Power:</strong> elasticity-based demand and the carbon price on power use are dropped; feebates come only from the output-based rebate. Every power input can vary by scenario.</p></li>
+<li><p><strong>Road transport:</strong> the engineer model is the default, as in legacy, with 17 legacy bugs fixed. Policies are on the policy page.</p></li>
+<li><p><strong>ETS:</strong> the goal seek is off by default; the fast price estimate is used.</p></li>
+<li><p><strong>Smaller decisions:</strong> other oil products take pass-through and margin from IMF data; biomass is never taxed; constants are named lookups.</p></li>
+</ul>
+<p>Now built or matching legacy</p>
+<ul>
+<li>CBAM and process emissions, green investment, transport externalities and the health burden are built. Population now matches legacy.</li>
+</ul>
+<p>3. Major issues (replicated, not bugs)</p>
+<p>Legacy does what it means to, but with a large effect on results. CPAT-AI does the same and tracks them.</p>
+<p>Data</p>
+<ul>
+<li><p><strong>VAT:</strong> blank VAT cells in the IMF price data (CPAT-AI applies the general rate; see bug L170).</p></li>
+<li><p><strong>Emission factors:</strong> combustion factors come only from GAINS (an air-pollution model), base and final factors only.</p></li>
+<li><p><strong>Egypt:</strong> a break in the energy methane series after 2021, and the 2023–2024 fuel-use shock (both accepted).</p></li>
+<li><p><strong>Pigouvian charges:</strong> 43 countries have no air-pollution value and 19 no road costs, so their charges are 0.</p></li>
+</ul>
+<p>Methodology (all accepted)</p>
+<ul>
+<li><p>Fuel use grows with total GDP rather than per-capita income, with no partial adjustment.</p></li>
+<li><p>Average prices mix price and composition changes.</p></li>
+<li><p>The GDP impulse is the change in revenue over this year’s GDP.</p></li>
+<li><p>Pigouvian charges top up existing taxes, and the climate cost is counted twice.</p></li>
+<li><p>The value of a statistical life is transferred with an income elasticity by income group (0.8 to 1.5).</p></li>
+</ul>
+<p>4. Unresolved legacy bugs</p>
+<p>Open in legacy 468b and fixed in CPAT-AI unless noted. <strong>H</strong>, <strong>M</strong>, <strong>L</strong> = high, medium, low priority.</p>
+<p>Revenue and fiscal</p>
+<ul>
+<li><p><strong>H:</strong> subsidies as % of GDP divide by the previous year’s GDP; LPG’s household share of subsidy VAT is 0.</p></li>
+<li><p><strong>M:</strong> blank VAT cells are read as 0% (VAT revenue lost); the baseline renewable subsidy is counted twice.</p></li>
+<li><p><strong>L:</strong> several revenue lines use the wrong rate, coverage share, unit or year (industry gas excise, oil-product VAT, biomass).</p></li>
+</ul>
+<p>Prices that drive revenue</p>
+<ul>
+<li><p><strong>H:</strong> nominal margins and production costs are added to real prices.</p></li>
+<li><p><strong>M:</strong> the residential coal price reads the industry gas price; LNG and Europe gas prices read each other’s rows; the fuel price reform drops to 0 after its target year.</p></li>
+<li><p><strong>M:</strong> efficient prices use the 2022 VAT rate in every year.</p></li>
+</ul>
+<p>Omissions</p>
+<ul>
+<li><p><strong>H:</strong> non-energy methane never changes under policy.</p></li>
+<li><p><strong>M:</strong> combustion methane factors are blank; navigation is missing from the pollutant totals; the methane fee’s deadweight cost is always 0.</p></li>
+<li><p><strong>Not built in CPAT-AI:</strong> the cooking-fuel exemption never reaches Mitigation, and the existing carbon price on electricity is never seen.</p></li>
+</ul>
+<p>Other</p>
+<ul>
+<li><p><strong>H:</strong> flaring CO2 is counted as methane.</p></li>
+<li><p><strong>Design choices rather than bugs:</strong> average vs marginal air-pollution damages, and health incidence by age group.</p></li>
+</ul>
+<p>5. Where the detail is</p>
+<ul>
+<li><p>Master list: Tracking_Legacy_Bugs_v2.2.0.xlsx; bugs in full with cell plans: Legacy_CPAT_Bugs_v2.2.0.docx and the cell-plan documents by owner.</p></li>
+<li><p>Repository: excel_ai/core/BUGS.md, ISSUES.md and Legacy_differences.md, generated from the register.</p></li>
+<li><p>Bugs by owner and by priority: Appendix A.4 and A.5.</p></li>
+</ul>
+<p>Appendix A. Register overview</p>
+<p>From the Cell Plans Overview (v2.2.0). The rule and the definitions are in A.3.</p>
+<p>A.1 Once every legacy bug is fixed</p>
+<p>Once every open legacy bug is fixed in legacy 468b as its cell plan says (or closed by the CPAT team’s review), legacy CPAT and CPAT-AI (the Excel workbooks and Coded CPAT, equal to each other) compute the same in the whole model, except for the differences below, each kept by user decision. Issues are not differences: CPAT-AI replicates them (NORMS 0), unless the issue is marked “Departs” (listed below). The full record is Appendix B.</p>
+<ul>
+<li><p>Bugs: 261 legacy bugs; 173 still to fix in legacy 468b with the cell plans; 66 already fixed in legacy; 22 closed by the CPAT team’s review. CPAT-AI already has every fix, so once legacy has them none of these bugs is a difference.</p></li>
+<li><p>Bugs the CPAT team rejected as bugs (18): CPAT-AI replicates legacy for them (the CPAT alignment section of document 9): 15 done; 3 pending the CPAT team’s answer (L140, L143, L163), which stay differences until then.</p></li>
+<li><p>Differences that go once legacy is fixed (they come from a legacy bug): MD4 GDP effect raises the GDP level, not the growth rate; MD7 Non-energy methane grows with income and population.</p></li>
+<li><p>Differences that remain: 44 (8 major differences, 13 departures, 22 issues, 1 major assumption).</p></li>
+</ul>
+<p>A.2 Differences by document and owner</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 38%">
+<col style="width: 12%">
+<col style="width: 8%">
+<col style="width: 18%">
+<col style="width: 12%">
+<col style="width: 5%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Document (owner)</strong></th>
+<th><strong>Major differences</strong></th>
+<th><strong>Departures</strong></th>
+<th><strong>Issues where CPAT-AI departs</strong></th>
+<th><strong>Major assumptions</strong></th>
+<th><strong>Total</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0</td>
+<td>Major issues and whole-model issues</td>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>7</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>Mitigation: energy demand, feebates and inputs (Kacper)</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>Mitigation: prices, taxes and subsidies (TBD/IMF)</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>0</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>Mitigation: emissions and co-benefits (Weronika)</td>
+<td>0</td>
+<td>0</td>
+<td>7</td>
+<td>0</td>
+<td>7</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>Mitigation: revenue, macro and distributional (Faustyna)</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>Mitigation: power sector, ETS, CBAM and green investment (Stephen)</td>
+<td>0</td>
+<td>4</td>
+<td>2</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>Air pollution, Pigouvian taxation and residential exemption (Paulina)</td>
+<td>2</td>
+<td>0</td>
+<td>5</td>
+<td>1</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>Road transport: engineer model (Nate)</td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>Road prices, feebates and transport co-benefits (Alexandra)</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>Distribution module (Victor)</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Total</td>
+<td>8</td>
+<td>13</td>
+<td>22</td>
+<td>1</td>
+<td>44</td>
+</tr>
+</tbody>
+</table>
+<p>A.3 Every item of the register by type</p>
+<p>The rule: never replicate a legacy bug; always replicate a legacy issue, and track it. A bug: legacy does not compute what it means to; the new model fixes it, and the cell plans say how to fix legacy. An issue: legacy does what it means to, but the choice is open to question; the new model does the same and tracks it.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 8%">
+<col style="width: 3%">
+<col style="width: 62%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Code</strong></th>
+<th><strong>Kind</strong></th>
+<th><strong>Number</strong></th>
+<th><strong>Status</strong></th>
+<th><strong>Kept in</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>L</td>
+<td>Legacy bugs</td>
+<td>261</td>
+<td>Open in legacy 173; Closed in legacy 465 52; Closed: rejected as a bug by the CPAT team 18; Closed in legacy 468 8; Closed in legacy 468b 6; Closed: fixed by the CPAT team, subject to confirmation 4</td>
+<td>Legacy CPAT bugs document</td>
+</tr>
+<tr class="even">
+<td>M</td>
+<td>Prototype bugs</td>
+<td>28</td>
+<td>Closed 27; Withdrawn 1</td>
+<td>core/BUGS.md</td>
+</tr>
+<tr class="odd">
+<td>CB</td>
+<td>Coded CPAT bugs</td>
+<td>4</td>
+<td>Fixed 4</td>
+<td>Register; coded/TODO.md (Code quality)</td>
+</tr>
+<tr class="even">
+<td>DOC</td>
+<td>Documentation bugs</td>
+<td>21</td>
+<td>Fixed in the methodology documentation 14; Partly fixed 5; Fixed for prices 1; Open: correct in the methodology documentation 1</td>
+<td>Register; methodology documentation (docs/CPAT_full_documentation_qmd)</td>
+</tr>
+<tr class="odd">
+<td>MId</td>
+<td>Major issues (data)</td>
+<td>6</td>
+<td>Open 3; Accepted 2; Resolved 1</td>
+<td>core/ISSUES.md</td>
+</tr>
+<tr class="even">
+<td>MIm</td>
+<td>Major issues (methodology)</td>
+<td>6</td>
+<td>Accepted 6</td>
+<td>core/ISSUES.md</td>
+</tr>
+<tr class="odd">
+<td>I</td>
+<td>Issues</td>
+<td>171</td>
+<td>Accepted 116; Resolved 23; Dropped 12; Open 11; Closed 9</td>
+<td>core/ISSUES.md</td>
+</tr>
+<tr class="even">
+<td>MD</td>
+<td>Major differences</td>
+<td>10</td>
+<td>Accepted 10</td>
+<td>core/ISSUES.md</td>
+</tr>
+<tr class="odd">
+<td>LD</td>
+<td>Departures (LegacyDiff)</td>
+<td>35</td>
+<td>Accepted 35</td>
+<td>core/ISSUES.md</td>
+</tr>
+<tr class="even">
+<td>U</td>
+<td>Upgrades</td>
+<td>15</td>
+<td>Potential 15</td>
+<td>core/ISSUES.md</td>
+</tr>
+</tbody>
+</table>
+<p>Definitions</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 2%">
+<col style="width: 97%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Code</strong></td>
+<td>Definition</td>
+</tr>
+<tr class="even">
+<td><strong>L</strong></td>
+<td>Legacy bug: legacy CPAT does not compute what it means to (a wrong row, a double application, a dead reference, a blank read as 0 where a value is meant); the fix is a change of formulas, with a cell plan.</td>
+</tr>
+<tr class="odd">
+<td><strong>M</strong></td>
+<td>Prototype bug: a defect of the prototype itself, found during development or by Coded CPAT’s replication (user 2026-10-29).</td>
+</tr>
+<tr class="even">
+<td><strong>CB</strong></td>
+<td>Coded CPAT bug: a defect of Coded CPAT’s own code (Python): the method is right, the program is wrong (a shape, an order, a value read from the wrong country). Not a model discrepancy: Excel-AI and legacy are not affected (user 2026-11-16).</td>
+</tr>
+<tr class="odd">
+<td><strong>DOC</strong></td>
+<td>Documentation bug: the CPAT methodology documentation is wrong, missing or contradicts itself (an equation, a sign, a symbol, a unit, a reference); the models are not affected (user 2026-10-29).</td>
+</tr>
+<tr class="even">
+<td><strong>MId</strong></td>
+<td>Major issue, data (user 2026-11-01): an issue of the input data with a large effect on the results (data missing for other countries, gaps or breaks in a source, values to trace); the five most important data issues, renamed from I codes (former codes kept).</td>
+</tr>
+<tr class="odd">
+<td><strong>MIm</strong></td>
+<td>Major issue, methodology (user 2026-11-01): a method of legacy CPAT that is open to question with a large effect on the results (a driver, a functional form, an index); the five most important method issues, renamed from I codes (former codes kept).</td>
+</tr>
+<tr class="even">
+<td><strong>I</strong></td>
+<td>Issue: legacy does what it means to, but the choice is open to question (a method, a default, a convention, the input data: area Data), or a limitation of the prototype. Priority: Major or Minor; data problems Very high (a bug fix covers them) or Extremely high (no cell plan possible; the prototype does exactly what legacy does).</td>
+</tr>
+<tr class="odd">
+<td><strong>MD</strong></td>
+<td>Major difference (user 2026-11-11): a deliberate difference from legacy CPAT with a large effect that a user comparing the two would take for a bug (bug-like): new data rules, bug fixes and decisions that change results a lot.</td>
+</tr>
+<tr class="even">
+<td><strong>LD</strong></td>
+<td>Departure: a row of the prototype’s LegacyDiff sheet that is not “Same” (a decision, a simplification, a part not built yet).</td>
+</tr>
+<tr class="odd">
+<td><strong>U</strong></td>
+<td>Upgrade: a possible improvement beyond legacy.</td>
+</tr>
+</tbody>
+</table>
+<p>A.4 Legacy bugs by priority and status in legacy</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 8%">
+<col style="width: 15%">
+<col style="width: 9%">
+<col style="width: 30%">
+<col style="width: 23%">
+<col style="width: 5%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Priority</strong></th>
+<th><strong>Open in 468b</strong></th>
+<th><strong>Fixed with caveats in 468b</strong></th>
+<th><strong>Fixed in 468b</strong></th>
+<th><strong>Closed by the CPAT team (fixed, subject to confirmation)</strong></th>
+<th><strong>Closed by the CPAT team (rejected as a bug)</strong></th>
+<th><strong>Total</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>High</td>
+<td>20</td>
+<td>1</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+<td>27</td>
+</tr>
+<tr class="even">
+<td>Medium</td>
+<td>45</td>
+<td>5</td>
+<td>17</td>
+<td>0</td>
+<td>0</td>
+<td>67</td>
+</tr>
+<tr class="odd">
+<td>Low</td>
+<td>96</td>
+<td>6</td>
+<td>43</td>
+<td>4</td>
+<td>18</td>
+<td>167</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td>161</td>
+<td>12</td>
+<td>66</td>
+<td>4</td>
+<td>18</td>
+<td>261</td>
+</tr>
+</tbody>
+</table>
+<p>Closed by the CPAT team: its review of 2026-11-18 (distribution bugs L138-L168): fixed in legacy or the MT, or rejected as a bug (legacy does what it means to). Items it marked “Still open” stay open.</p>
+<p>A.5 Legacy bugs by document and owner</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 35%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 4%">
+<col style="width: 5%">
+<col style="width: 4%">
+<col style="width: 10%">
+<col style="width: 8%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Document (owner)</strong></th>
+<th><strong>Legacy bugs</strong></th>
+<th><strong>Open in 468b</strong></th>
+<th><strong>High</strong></th>
+<th><strong>Medium</strong></th>
+<th><strong>Low</strong></th>
+<th><strong>Fixed in legacy</strong></th>
+<th><strong>Major issues</strong></th>
+<th><strong>Other issues</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0</td>
+<td>Major issues and whole-model issues</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>12</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>Mitigation: energy demand, feebates and inputs (Kacper)</td>
+<td>26</td>
+<td>17</td>
+<td>1</td>
+<td>3</td>
+<td>13</td>
+<td>9</td>
+<td>3</td>
+<td>11</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>Mitigation: prices, taxes and subsidies (TBD/IMF)</td>
+<td>25</td>
+<td>19</td>
+<td>2</td>
+<td>9</td>
+<td>8</td>
+<td>6</td>
+<td>2</td>
+<td>22</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>Mitigation: emissions and co-benefits (Weronika)</td>
+<td>33</td>
+<td>33</td>
+<td>5</td>
+<td>17</td>
+<td>11</td>
+<td>0</td>
+<td>2</td>
+<td>21</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>Mitigation: revenue, macro and distributional (Faustyna)</td>
+<td>25</td>
+<td>22</td>
+<td>2</td>
+<td>4</td>
+<td>16</td>
+<td>3</td>
+<td>1</td>
+<td>14</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>Mitigation: power sector, ETS, CBAM and green investment (Stephen)</td>
+<td>63</td>
+<td>25</td>
+<td>8</td>
+<td>5</td>
+<td>12</td>
+<td>38</td>
+<td>0</td>
+<td>17</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>Air pollution, Pigouvian taxation and residential exemption (Paulina)</td>
+<td>29</td>
+<td>26</td>
+<td>1</td>
+<td>2</td>
+<td>23</td>
+<td>3</td>
+<td>3</td>
+<td>37</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>Road transport: engineer model (Nate)</td>
+<td>19</td>
+<td>19</td>
+<td>0</td>
+<td>9</td>
+<td>10</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>Road prices, feebates and transport co-benefits (Alexandra)</td>
+<td>10</td>
+<td>9</td>
+<td>2</td>
+<td>1</td>
+<td>6</td>
+<td>1</td>
+<td>0</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>Distribution module (Victor)</td>
+<td>31</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>28</td>
+<td>0</td>
+<td>22</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Total (documents 1-9)</td>
+<td>261</td>
+<td>173</td>
+<td>21</td>
+<td>50</td>
+<td>102</td>
+<td>88</td>
+<td>12</td>
+<td>171</td>
+</tr>
+</tbody>
+</table>
+<p>Open in 468b: still to fix in legacy 468b (the legacy reference since 2026-11-17), including fixed with caveats. Document 0 lists all major issues; each is counted once in the total, in the document of its area.</p>
+<p>Appendix B. Differences from legacy in detail</p>
+<p>From the Differences document (v2.2.0). The new model (CPAT-AI: the Excel workbooks and Coded CPAT, equal to each other) replicates legacy CPAT except: the legacy bugs, which it fixes; and the differences below, each kept by user decision. The bug fixes are in the bug book and the cell-plan documents.</p>
+<p>B.1 Major differences (8)</p>
+<p>Deliberate differences with a large effect that look like bugs when the two models are compared.</p>
+<p>MD1 GDP of countries the WEO does not cover: World Development Indicators</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 94%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Legacy</strong></td>
+<td>Countries without WEO series (15 territories, Cuba, North Korea; Venezuela without real GDP) have no GDP, so nothing runs (#N/A from the macro rows on)</td>
+</tr>
+<tr class="even">
+<td><strong>New model</strong></td>
+<td>The missing WEO series (NGDP, NGDPD, NGDP_R, NGDP_RPCH, LP) are filled from the World Development Indicators (GDP current and constant USD, growth, population; data/scripts/weo_wdi_fill.py), in USD (exchange rate 1); past the last WDI year the WEO extension rule applies.</td>
+</tr>
+<tr class="odd">
+<td><strong>Why</strong></td>
+<td>User 2026-11-11: run every CPAT country rather than stop</td>
+</tr>
+<tr class="even">
+<td><strong>Effect</strong></td>
+<td>Those countries run; WEO countries unchanged</td>
+</tr>
+<tr class="odd">
+<td><strong>See also</strong></td>
+<td>I14, MId1</td>
+</tr>
+</tbody>
+</table>
+<p>MD2 VAT rates above 40% capped at 40% (public Prices_dom)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 94%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Legacy</strong></td>
+<td>Prices_dom VAT rates as they are</td>
+</tr>
+<tr class="even">
+<td><strong>New model</strong></td>
+<td>In the public Prices_dom (data/scripts/public_prices_dom.py) a VAT rate above 40% is set to 40% and the other taxes (txo) recomputed so the retail price is unchanged: the IMF data hold 100% for other oil products in Guinea-Bissau, Grenada, Liberia and Macao.</td>
+</tr>
+<tr class="odd">
+<td><strong>Why</strong></td>
+<td>User 2026-11-11: a VAT of 100% is a data error; no country levies more than about 27%</td>
+</tr>
+<tr class="even">
+<td><strong>Effect</strong></td>
+<td>Retail prices unchanged; the VAT part of tax revenue smaller and the other taxes larger in those countries</td>
+</tr>
+<tr class="odd">
+<td><strong>See also</strong></td>
+<td>MId2, L170</td>
+</tr>
+</tbody>
+</table>
+<p>MD3 Data: the Default edition is open data, not the proprietary data legacy runs on</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 94%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Legacy</strong></td>
+<td>Legacy runs on the proprietary Balances, EnergyCons, Prices_dom (IEA, Enerdata, IMF and World Bank questionnaires, country-team corrections)</td>
+</tr>
+<tr class="even">
+<td><strong>New model</strong></td>
+<td>Default (the shipped data): energy balances and consumption derived from originally proprietary sources (EIA supply), prices from the public IMF fossil fuel subsidies data and Eurostat; the real data stay outside the repository (editions in ../Prop_Data).</td>
+</tr>
+<tr class="odd">
+<td><strong>Why</strong></td>
+<td>User 2026-11-09/10: the shipped data must be shareable</td>
+</tr>
+<tr class="even">
+<td><strong>Effect</strong></td>
+<td>Prices, energy use and every result differ from a legacy run on the real data; a run on the real edition compares like with like</td>
+</tr>
+<tr class="odd">
+<td><strong>See also</strong></td>
+<td>I14</td>
+</tr>
+</tbody>
+</table>
+<p>MD5 Air-pollution costs are marginal, not average, damages</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 10%">
+<col style="width: 89%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Legacy</strong></td>
+<td>Average damages per fuel (attributed deaths per ktoe x VSL) in the Pigouvian taxes, efficient prices, implicit subsidies and FFS</td>
+</tr>
+<tr class="even">
+<td><strong>New model</strong></td>
+<td>Marginal damages: value of averted PM2.5 x concentration response (LD91, issue I104).</td>
+</tr>
+<tr class="odd">
+<td><strong>Why</strong></td>
+<td>The tax that corrects an externality is the marginal damage</td>
+</tr>
+<tr class="even">
+<td><strong>Effect</strong></td>
+<td>Efficient prices, implicit subsidies and the air-pollution co-benefits differ from legacy, by fuel and country</td>
+</tr>
+<tr class="odd">
+<td><strong>See also</strong></td>
+<td>LD91, I104, I105</td>
+</tr>
+</tbody>
+</table>
+<p>MD6 Electricity carries the climate and air-pollution costs of its fuels</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 87%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Legacy</strong></td>
+<td>Electricity has no climate externality and an air-pollution cost from a fixed 31% thermal efficiency</td>
+</tr>
+<tr class="even">
+<td><strong>New model</strong></td>
+<td>Per kWh delivered, the climate and air-pollution costs of the fuels burnt in power (issue I164, 1.9.30).</td>
+</tr>
+<tr class="odd">
+<td><strong>Why</strong></td>
+<td>User 2026-11-11 (colleague’s review C1)</td>
+</tr>
+<tr class="even">
+<td><strong>Effect</strong></td>
+<td>Efficient electricity prices and implicit electricity subsidies much higher than legacy’s</td>
+</tr>
+<tr class="odd">
+<td><strong>See also</strong></td>
+<td>I164, I108, I121</td>
+</tr>
+</tbody>
+</table>
+<p>MD8 Subsidies are negative numbers</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 86%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Legacy</strong></td>
+<td>Subsidy costs reported as positive numbers</td>
+</tr>
+<tr class="even">
+<td><strong>New model</strong></td>
+<td>Subsidies negative (esub, rsub, sgap, …); net existing revenue = taxes + subsidies (LD14).</td>
+</tr>
+<tr class="odd">
+<td><strong>Why</strong></td>
+<td>One sign convention for revenue</td>
+</tr>
+<tr class="even">
+<td><strong>Effect</strong></td>
+<td>Same magnitudes, opposite sign: a comparison row by row shows a sign flip</td>
+</tr>
+<tr class="odd">
+<td><strong>See also</strong></td>
+<td>LD14, I6</td>
+</tr>
+</tbody>
+</table>
+<p>MD9 Horizon to 2041</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 82%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Legacy</strong></td>
+<td>To 2050 (power block to 2041)</td>
+</tr>
+<tr class="even">
+<td><strong>New model</strong></td>
+<td>To 2041 (the last LAMBDA year; LD40).</td>
+</tr>
+<tr class="odd">
+<td><strong>Why</strong></td>
+<td>The power block, the binding constraint, stops at 2041 in legacy too</td>
+</tr>
+<tr class="even">
+<td><strong>Effect</strong></td>
+<td>No values after 2041; legacy’s 2042-2050 have no counterpart</td>
+</tr>
+<tr class="odd">
+<td><strong>See also</strong></td>
+<td>LD40</td>
+</tr>
+</tbody>
+</table>
+<p>MD10 Regulated (price-controlled) prices under policy: the consumer subsidy reform also removes the price-controlled part of a subsidy; option to hold regulated prices</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 1%">
+<col style="width: 98%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Legacy</strong></td>
+<td>A price line is split into a fixed part (pass-through x the existing tax or subsidy of the last price year) and a floating part (the rest: it absorbs the supply-cost changes a price control does not pass on; rows 2597-2599). The consumer subsidy reform removes only the fixed part of a subsidy; the price-control phase-out removes the floating part; new taxes (carbon tax, ETS cost, excise) are added in full to every price, regulated or not, with VAT. With pass-through 0 (every subsidised line of Egypt) the subsidy reform alone moves no price</td>
+</tr>
+<tr class="even">
+<td><strong>New model</strong></td>
+<td>Setting “Taxes and subsidy reforms change regulated (fixed) prices?” (PricePassReg, top of the policy page; 2.0.2). Yes (default): new taxes added in full, as legacy; the price-control phase-out as legacy; the consumer subsidy reform of a line also removes the price-controlled (floating) part of its subsidy (kept share = price-control factor x subsidy-reform factor, row pcfx), so a subsidy reform on a fully regulated line raises its price. No: in policy scenarios a regulated line keeps its price while its control holds: the share (1 - pass-through) x price-control factor of the new taxes and of the reform is not passed on and becomes an implicit subsidy (rows pph, pphb; revenue rsr). Supply-cost changes and the producer subsidy reform: pass-through as legacy.</td>
+</tr>
+<tr class="odd">
+<td><strong>Why</strong></td>
+<td>User 2026-11-17 (wireframe v22, TODO 000AL.17): a subsidy reform should change the price it reforms; and a choice to model governments that hold regulated prices</td>
+</tr>
+<tr class="even">
+<td><strong>Effect</strong></td>
+<td>Default (Yes): identical to legacy unless a consumer subsidy reform is applied to a price-controlled line; then the price rises by the removed subsidy (legacy: unchanged). No: regulated prices do not rise with a carbon tax (legacy: they do), less demand response, an implicit subsidy instead of revenue (check_policies T4n, T5b)</td>
+</tr>
+<tr class="odd">
+<td><strong>See also</strong></td>
+<td>I48, LD18, L14</td>
+</tr>
+</tbody>
+</table>
+<p>B.2 Departures that are not bug fixes (13)</p>
+<p>Departures from legacy by type: Decision (the user’s), Simplification, Assumption, Not yet (not built), To check.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 0%">
+<col style="width: 2%">
+<col style="width: 8%">
+<col style="width: 58%">
+<col style="width: 16%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Code</strong></th>
+<th><strong>Type</strong></th>
+<th><strong>Area</strong></th>
+<th><strong>Departure</strong></th>
+<th><strong>Why</strong></th>
+<th><strong>Effect</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>LD2</td>
+<td>Decision</td>
+<td>Other oil products: pass-through and margin</td>
+<td>Legacy: Hardcoded 1 and 0. Prototype: From the IMF dataset like the other oil products (Egypt 0 and 7.95 $/bbl).</td>
+<td>User decision v0.0.10: the legacy rule drove the retail price to the 0.01 floor and fuel use 10x by 2030</td>
+<td>Large: other oil products, total fuel use</td>
+</tr>
+<tr class="even">
+<td>LD13</td>
+<td>Decision</td>
+<td>Biomass carbon-tax coverage</td>
+<td>Legacy: No switch. Prototype: Biomass never taxed: no biomass column in the coverage table (emission factor 0; the switch CTaxCoversBiomass removed with the policy page, 1.9.4x).</td>
+<td>User decision v0.0.8</td>
+<td>None</td>
+</tr>
+<tr class="odd">
+<td>LD14</td>
+<td>Decision</td>
+<td>Sign of subsidies</td>
+<td>Legacy: Subsidy cost reported as a positive number. Prototype: Subsidies negative: esub, esubpu, rsub, prsub, sgap, rgap; net existing revenue rnet = rtx + rsub.</td>
+<td>User rule v0.2.4</td>
+<td>Sign of the subsidy rows only</td>
+</tr>
+<tr class="even">
+<td>LD15</td>
+<td>Decision</td>
+<td>Constants and row pointers</td>
+<td>Legacy: Typed in cells and formulas (e.g.&nbsp;8760, 8.76, 1000, 0.01, MTInputs row numbers, baseline values). Prototype: Looked up: named constants and policy assumptions on sheet Constants, settings on the settings list (tab Settings, with its Derived settings block, 1.9.60), lookup tables on Mappings, baseline CO2 on sheet BaselineCO2.</td>
+<td>User rule v0.2.4</td>
+<td>None</td>
+</tr>
+<tr class="odd">
+<td>LD28</td>
+<td>Simplification</td>
+<td>Power: features not built</td>
+<td>Legacy: Power demand from the elasticity model, carbon price on power use (feebate on demand). Prototype: Dropped (user decisions 4 and 5 of the power plan; the rebate covers the demand-side feebate). Built: v0.5.4 PPAs, deficit to gas, renewable subsidies, rebate, electricity excise, every power input by scenario; v0.5.6 manual capacity and investment (P3: rows mancap, mani, needm; Manual inputs 349-357 scenario 1, 363-371 other scenarios; legacy bug L118 fixed: logit investment sized on the need net of manual investment).</td>
+<td>Scope (power plan)</td>
+<td>None for Egypt</td>
+</tr>
+<tr class="even">
+<td>LD40</td>
+<td>Decision</td>
+<td>Horizon and indices</td>
+<td>Legacy: To 2050 (power block to 2041); CPI held flat after 2031. Prototype: To 2041 (v0.2.3; the last year is the LAMBDA year); same indices; values after 2030 not a legacy target.</td>
+<td>User decisions v0.0.9 / v0.0.11 / v0.2.3</td>
+<td>Post-2030</td>
+</tr>
+<tr class="odd">
+<td>LD59</td>
+<td>Decision</td>
+<td>Road transport: engineer model (v0.3.5)</td>
+<td>Legacy: Key inputs 15 and section 5 (rows 2017-5378), switch TrModel (MTInputs F340; template default Engineer, Egypt run Elasticity). Prototype: Section 5b of every scenario group, every row live (Methods, chapter Transport); TrModel a global setting (1.9.34), default Engineer as the legacy template (policy page settings; was Elasticity to v0.3.5); the 17 legacy bugs of Methods, chapter Transport section 3 fixed (B1-B23).</td>
+<td>User rule 2026-10-14: match legacy except where legacy has a bug</td>
+<td>Road fuel use and EV shares as in Methods, chapter Transport section 4 (the legacy template default; Egypt’s legacy run used Elasticity)</td>
+</tr>
+<tr class="even">
+<td>LD60</td>
+<td>Decision</td>
+<td>Road transport: policy inputs (v0.3.5)</td>
+<td>Legacy: Dashboard rows 61-98 and 540-559 (outside MTInputs). Prototype: Policies: section D (road transport) of the User-defined policy page (was MTInputs rows after the template to 1.9.x; scenario-specific, all off by default; the vehicle feebate in D, 2.0.6); parameters and hardcoded literals (Gompertz constant, gas liters per GJ, PHEV kWh per liter, insurance factor, BEV distance caps, price elasticities): sheets TransportParams, TransportPaths and named constants.</td>
+<td>Scenarios carry the transport policies; no literal in a formula (Methods, chapter Transport section 2)</td>
+<td>None</td>
+</tr>
+<tr class="odd">
+<td>LD61</td>
+<td>Assumption</td>
+<td>Road transport: inputs from the rest of the model (v0.3.5)</td>
+<td>Legacy: Legacy rows of the price, power and macro blocks. Prototype: Section 5 road after-tax prices x GJ per liter (gas $/GJ / gas liters per GJ); industrial gas: section 2 price + road new policies; power prices of section 3 G (last year); GDP growth of row 7 (last year); population and real GDP after the feedback; carbon price x road feebate coverage; 2-3 wheelers: the gasoline price incl.&nbsp;new policies (legacy row 4438: before new policies); VAT on vehicles: VAT_WEO of the customs year (Egypt 0.14; legacy 0.1531).</td>
+<td>One source for each input in the prototype; carbon pricing reaches 2-3 wheelers</td>
+<td>Small: 2-3 wheeler fuel use under carbon pricing; vehicle prices after VAT</td>
+</tr>
+<tr class="even">
+<td>LD64</td>
+<td>To check (bucket 5)</td>
+<td>Road transport: kept as legacy (v0.3.5)</td>
+<td>Legacy: Freight distance (survey B14), data years of customs, VAT and import shares, the externality sheet Transport. Prototype: Kept (freight distance, data years: parameters); the externalities built in the transport co-benefits module (excel_ai/transport_cobenefits; I70) and in the Pigouvian road charges (2.0.1-2.0.3).</td>
+<td>Data decisions (Methods, chapter Transport section 6)</td>
+<td>None by default</td>
+</tr>
+<tr class="odd">
+<td>LD69</td>
+<td>Decision</td>
+<td>ETS goal-seek settings (v0.5.2)</td>
+<td>Legacy: Manual inputs E10:E12 (names ETSMaxIterations 30, ETSStartFreshContinue ‘Continue’, ETSErrorTolerance 0.001), read by the VBA goal seek (SolveFast). Prototype: The same names, read by the macro SolveETS and ets_goalseek.py (before v0.5.2: constants in the code; since 1.9.61 on the settings list, not Manual inputs); since 2.1.x the goal seek is a setting, No by default (the fast estimate is used); values 20, Continue, 0.005, the prototype error being the worst yearly /covered / cap - 1/; StartFresh starts from the fast estimate ets.est, Continue from the override row if it holds prices.</td>
+<td>User decision 2026-10-19: keep the values the prototype goal seek has always used, so that stored results do not change; the legacy defaults are noted on the sheet</td>
+<td>None (values unchanged)</td>
+</tr>
+<tr class="even">
+<td>LD74</td>
+<td>Decision</td>
+<td>Power: inputs by scenario (v0.5.4, P2)</td>
+<td>Legacy: Each MTInputs column runs with its own baseline and policy run, so every power input can differ by scenario. Prototype: Every MTInputs power input (rows 242, 262, 340-413, 482) read in the scenario’s own column (section-1 rows; section 3 sub-table A0 applies them to the power data); scenario 1 is the baseline of every scenario, so a technical input changed in a policy scenario changes that scenario only.</td>
+<td>User decisions 2 and 8 of the power plan (2026-10-18)</td>
+<td>None for the shipped scenarios (defaults)</td>
+</tr>
+<tr class="odd">
+<td>LD90</td>
+<td>Decision</td>
+<td>CBAM process emissions, green public investment, emissions intensity of industrial output</td>
+<td>Legacy: Rows 5867-6022 (CBAM), 6215-6267 (green investment), 18631-18771 (GVA and intensity): work in progress in legacy, no output read by the model. Prototype: The legacy WIP rows not ported; built as new designs: CBAM sectors with process emissions priced by switch and CBAM products as carve-outs with the EU border charge (2.1.x, plan 000AD.5); green spending G3 in the fiscal accounts and GDP multipliers (1.9.61); GVA by industrial sub-sector as an output (2.0.4).</td>
+<td>User decisions 2026-10-29 (legacy WIP not linked up) and 2026-11-16/21 (new designs)</td>
+<td>New results (CBAM paid to the EU, green spending); legacy reports rows only</td>
+</tr>
+</tbody>
+</table>
+<p>B.3 Issues where CPAT-AI departs from legacy by decision (23)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 2%">
+<col style="width: 8%">
+<col style="width: 4%">
+<col style="width: 3%">
+<col style="width: 28%">
+<col style="width: 51%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Code</strong></th>
+<th><strong>Area</strong></th>
+<th><strong>Priority</strong></th>
+<th><strong>Status</strong></th>
+<th><strong>Title</strong></th>
+<th><strong>In CPAT-AI</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I150</td>
+<td>Issue</td>
+<td>Minor</td>
+<td>Open</td>
+<td>Spot coal and gas prices of Egypt hold a year and 0 in legacy 465</td>
+<td>The CPAT data team fills the spot cells; the prototype keeps the module values (no effect unless the spot option is chosen).</td>
+</tr>
+<tr class="even">
+<td>I6</td>
+<td>Mitigation</td>
+<td>Minor</td>
+<td>Accepted</td>
+<td>Electricity subsidy gap is signed</td>
+<td>Exception by decision (v0.2.4): sign convention only, values as legacy.</td>
+</tr>
+<tr class="odd">
+<td>I14</td>
+<td>Mitigation</td>
+<td>Major</td>
+<td>Accepted</td>
+<td>Distance to the legacy cached baseline</td>
+<td>v0.5.7: I25 closed (v0.5.6); the remaining distance is the documented data and bug-fix differences (legacy_comparison, LegacyDiff).</td>
+</tr>
+<tr class="even">
+<td>I52</td>
+<td>Mitigation</td>
+<td>Minor</td>
+<td>Accepted</td>
+<td>ETS inclusion: construction, fuel transformation and other energy use follow the buildings flag</td>
+<td>Conditional: nothing to replicate now (the prototype types ETS coverage per sector). Decided (user 2026-10-19): replicate the legacy grouping when ETS coverage by…</td>
+</tr>
+<tr class="odd">
+<td>I58</td>
+<td>Mitigation</td>
+<td>Minor</td>
+<td>Resolved</td>
+<td>Power switches tested for the exact “Yes”</td>
+<td>Reclassified as legacy bug L113 (user 2026-10-19).</td>
+</tr>
+<tr class="even">
+<td>I69</td>
+<td>Mitigation</td>
+<td>Major</td>
+<td>Resolved</td>
+<td>Air-pollution co-benefits (health, mortality): dropped, then built</td>
+<td>Built: the air-pollution module (2.0.1; dropped 2026-10-20, then built). Its departures: I104, I166, I167, I170.</td>
+</tr>
+<tr class="odd">
+<td>I70</td>
+<td>Mitigation</td>
+<td>Major</td>
+<td>Resolved</td>
+<td>Transport externalities (congestion, accidents, road damage): dropped, then built</td>
+<td>Built: the transport co-benefits module and the Pigouvian road externalities (2.0.1-2.0.3; dropped 2026-10-20, then built). Its departures: I151, I165.</td>
+</tr>
+<tr class="even">
+<td>I75</td>
+<td>Mitigation</td>
+<td>Minor</td>
+<td>Resolved</td>
+<td>Legacy code inconsistencies (CPAT code protocol)</td>
+<td>v0.7.2 (codes R0-R9): the prototype codes follow the protocol; legacy codes that differ are aliases (crosswalk, LiveOutputs alias column). Open review rows:…</td>
+</tr>
+<tr class="odd">
+<td>I87</td>
+<td>Inputs (ScenarioDefinition)</td>
+<td>Minor</td>
+<td>Accepted</td>
+<td>Inputs without a name</td>
+<td>Departure by user decision (2026-10-28); names in the codes map.</td>
+</tr>
+<tr class="even">
+<td>I104</td>
+<td>Mitigation</td>
+<td>Major</td>
+<td>Closed</td>
+<td>Air-pollution unit costs are average, not marginal, damages</td>
+<td>A legacy bug (user 2026-10-29): L224, fixed with marginal damages.</td>
+</tr>
+<tr class="odd">
+<td>I105</td>
+<td>Mitigation</td>
+<td>Major</td>
+<td>Accepted</td>
+<td>wel.air linearised on one legacy policy run</td>
+<td>Prototype approximation; recompute v_PM from an AP module run for other policies.</td>
+</tr>
+<tr class="even">
+<td>I106</td>
+<td>Mitigation</td>
+<td>Minor</td>
+<td>Accepted</td>
+<td>Typed Egypt values freeze the AP and VSL options of the cached run</td>
+<td>Typed Egypt values on the module tabs FromAirPollution and FromTransportCB (other countries read 0) until the modules write them.</td>
+</tr>
+<tr class="odd">
+<td>I108</td>
+<td>Mitigation</td>
+<td>Minor</td>
+<td>Closed</td>
+<td>Electricity externalities blank in the subsidy block</td>
+<td>Superseded by I164 (1.9.30): the electricity lines of the subsidy block carry the climate (global SCC) and air-pollution costs of the power fuels.</td>
+</tr>
+<tr class="even">
+<td>I110</td>
+<td>Mitigation</td>
+<td>Minor</td>
+<td>Accepted</td>
+<td>Subsidies computed for scenario 1 only</td>
+<td>Departure: every scenario group computed; group 1 equals legacy.</td>
+</tr>
+<tr class="odd">
+<td>I121</td>
+<td>Mitigation</td>
+<td>Minor</td>
+<td>Closed</td>
+<td>Electricity AP cost per kWh assumes a fixed 31% thermal efficiency</td>
+<td>Superseded by I164 (1.9.30): the efficient price uses the fuel-use weighted cost (R2.2) per kWh delivered.</td>
+</tr>
+<tr class="even">
+<td>I150</td>
+<td>Data</td>
+<td>Minor</td>
+<td>Open</td>
+<td>Spot coal and gas prices of Egypt hold a year and 0 in legacy 465</td>
+<td>The CPAT data team fills the spot cells; the prototype keeps the module values (no effect unless the spot option is chosen).</td>
+</tr>
+<tr class="odd">
+<td>I151</td>
+<td>Mitigation</td>
+<td>Major</td>
+<td>Accepted</td>
+<td>Pigouvian road-transport component: base-year value x growth of the per-km costs</td>
+<td>Departure by user decision (2026-10-29: dynamic, copy-pastable, no stored scenario-1 values).</td>
+</tr>
+<tr class="even">
+<td>I164</td>
+<td>Mitigation</td>
+<td>Major</td>
+<td>Accepted</td>
+<td>Electricity externalities: none for climate, generation-share air pollution (legacy)</td>
+<td>Departs (user decision 2026-11-11). Coded CPAT to follow (it replicates Excel-AI).</td>
+</tr>
+<tr class="odd">
+<td>I165</td>
+<td>Transport co-benefits</td>
+<td>Minor</td>
+<td>Open</td>
+<td>Transport co-benefits: the value of congestion time, share of the after-tax wage (to revisit)</td>
+<td>Departs (user decision 2026-11-11): 0.8 for now, with bug L241; to be updated later (0.8, 1.0 or 0.5; with the tax wedge of the IMF spreadsheet).</td>
+</tr>
+<tr class="even">
+<td>I166</td>
+<td>Air pollution</td>
+<td>Major</td>
+<td>Resolved</td>
+<td>Air pollution: all-ages incidence applied to the population over 25 (decision)</td>
+<td>Reclassified as legacy bug L258 (user 2026-11-12): use the 25+ rates and drop “Adjust to GBD”.</td>
+</tr>
+<tr class="odd">
+<td>I167</td>
+<td>Air pollution</td>
+<td>Major</td>
+<td>Open</td>
+<td>Air pollution: VSL option “Transfer from OECD” has no calculation (decision)</td>
+<td>User 2026-11-12: build the OECD transfer (bug L259); the user is to check it against a new methodological development before it is accepted.</td>
+</tr>
+<tr class="even">
+<td>I170</td>
+<td>Air pollution</td>
+<td>Minor</td>
+<td>Resolved</td>
+<td>Air pollution: manual VSL grows with nominal PPP GDP per capita (decision)</td>
+<td>Reclassified as legacy bug L260 (user 2026-11-12): deflate the manual VSL.</td>
+</tr>
+<tr class="odd">
+<td>I188</td>
+<td>Air pollution</td>
+<td>Major</td>
+<td>Open</td>
+<td>Air pollution: Mitigation and Transport-CB read typed AP values</td>
+<td>1.9.57 (user 2026-11-15), partly fixed: in the unified workbook Mitigation and Transport-CB read AirPollution directly (unified/build/direct_links.py: air welfare, value…</td>
+</tr>
+</tbody>
+</table>
+<p>B.4 Functions CPAT-AI has that legacy has not (14)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 92%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Area</strong></td>
+<td>What</td>
+</tr>
+<tr class="even">
+<td><strong>Policy page</strong></td>
+<td>One User-defined page with every policy (sections A-G), a settings list (tab Settings) and the pre-defined scenarios as one policy vector (tab Pre-defined); settings scenarios (DEF, USR, HPR, LPR) and settings runs (1.9.60).</td>
+</tr>
+<tr class="odd">
+<td><strong>Carbon tax</strong></td>
+<td>Coverage by sector x fuel cell; an enhancement factor and an output-based rebate (feebate) per sub-sector (1.9.61).</td>
+</tr>
+<tr class="even">
+<td><strong>Timing</strong></td>
+<td>Every phase-in or phase-out by start year and target year (the first year fully in place), and a continuation flag (Linear or Constant; Linear by default) on every path: carbon tax, excises, methane fee, distance tax, charging-station subsidy, capacity targets (2.0.2).</td>
+</tr>
+<tr class="odd">
+<td><strong>Subsidy reform</strong></td>
+<td>A share and timing per price line; with “Taxes and subsidy reforms change regulated prices?” Yes (default) the reform also removes the price-controlled part of a line’s subsidy; No keeps regulated prices while their control holds, the new taxes and the reform an implicit subsidy (2.0.2-2.0.3; MD10).</td>
+</tr>
+<tr class="even">
+<td><strong>VAT</strong></td>
+<td>VAT normalisation by fuel, phased in to a target year (1.9.44, 2.0.2).</td>
+</tr>
+<tr class="odd">
+<td><strong>Power</strong></td>
+<td>Capacity targets per technology (total GW by a target year, then Linear or Constant) and a phase-out tick with the year it begins (no new investment from that year; a target wins) (1.9.61, 2.0.2).</td>
+</tr>
+<tr class="even">
+<td><strong>Non-energy</strong></td>
+<td>Taxes and subsidies per tonne by GHG category with an abatement curve (IPCC AR6 shares) (1.9.50).</td>
+</tr>
+<tr class="odd">
+<td><strong>Green spending</strong></td>
+<td>Public investment and subsidies in the fiscal accounts and the GDP multipliers (no physical effect yet) (1.9.61).</td>
+</tr>
+<tr class="even">
+<td><strong>ETS</strong></td>
+<td>% auctioned as the main input, a continuation setting, the goal-seek settings in the settings list (1.9.61).</td>
+</tr>
+<tr class="odd">
+<td><strong>Pigouvian charges</strong></td>
+<td>Marginal air-pollution damages (not legacy’s averages) and the road externalities, for every country from a dataset computed by Coded CPAT (inputs/pigouvian_store.csv), read by the standalone and unified workbooks (2.0.1-2.0.3); the full Pigouvian tax option implemented in Coded CPAT too (2.0.2).</td>
+</tr>
+<tr class="even">
+<td><strong>Air pollution</strong></td>
+<td>The module runs for any country (its typed Egypt values replaced by the country’s data, I185-I187); a VSL income elasticity by income group (2.0.1-2.0.3).</td>
+</tr>
+<tr class="odd">
+<td><strong>Data</strong></td>
+<td>Data editions (Main: the real data; Default: public; EMM: Egypt, Morocco, Mexico) with a manifest; tidy tables and their legacy round trip (1.9.x-2.0.2).</td>
+</tr>
+<tr class="even">
+<td><strong>Dashboard</strong></td>
+<td>A current year for the current situation beside the year of interest for the scenario results (2.0.3); the price build-up by line on the policy page (2.0.3).</td>
+</tr>
+<tr class="odd">
+<td><strong>Coded CPAT</strong></td>
+<td>A Python model equal to Excel-AI to 1e-9 on every output code of the reference scenarios and the tests by policy, with a Shiny app on the same policy page (1.x-2.0.3).</td>
+</tr>
+</tbody>
+</table>
+<p>The one major assumption (MIm6, the VSL income elasticity) is in Appendix C.</p>
+<p>Appendix C. Major issues in detail</p>
+<p>The open questions of legacy CPAT with the largest effect on results (user 2026-11-01): data (MId) and methodology (MIm). The new model replicates them (or departs by user decision: column In the prototype). Each also sits in the document of its area (column Document). MId1 (data for other countries) is resolved by the data editions and left out.</p>
+<p>C.1 Data (5)</p>
+<p>MId2 Blank VAT cells in the IMF price dataset</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 93%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Very high; Open</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>2 Mitigation: prices, taxes and subsidies (TBD/IMF)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>Some VAT cells of the IMF price dataset are blank; legacy reads a blank as 0 (bug L170, with its cell plan). The prototype fixes the bug: a blank takes the general VAT rate (VAT_WEO) for residential coal and gas and the oil products, 0 for power, industry and biomass. The data problem stays: which blanks are missing values.</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>The prototype has the fix of bug L170 (a blank takes the general VAT rate)</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>Plan: the data team says which blank VAT cells of the IMF price dataset are missing values and which are true zeros, and fills the dataset. Legacy: apply the cell plan of bug L170 (a blank reads the general VAT rate for the household fuels); the prototype has that fix. No effect for Egypt.</td>
+</tr>
+<tr class="even">
+<td><strong>See also</strong></td>
+<td>L170, LD3</td>
+</tr>
+<tr class="odd">
+<td><strong>Former code</strong></td>
+<td>I97 &lt; DB2 &lt; I65</td>
+</tr>
+</tbody>
+</table>
+<p>MId3 Combustion emission factors: GAINS base and final factors only</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 96%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Extremely high; Open</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>3 Mitigation: emissions and co-benefits (Weronika)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>Legacy 465 builds every combustion emission factor (local pollutants; the prototype also combustion CH4) as a line from the GAINS base factor (sheet EF_PM, FE in) in the base year to the final factor of switch EFSel in 2039 (Constant: FE in; Variable: FE fin; Average, the default: their mean), extrapolated after 2039 (Mitigation rows 1052-1663, columns L, AC, AD-AE). The yearly GAINS paths are not used. Until v0.8.4 the prototype ended at FE fin and stayed flat (data bug DB1, which wrongly said legacy reads zero paths); v0.8.5 aligns it with legacy (EFFinShare, EFWEIGHT, NONCO2).</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>The prototype now does exactly what legacy 465 does (v0.8.5). Plan: get the GAINS factor paths by year (proprietary) or confirm that the base and final factors are the intended data; check the 2040-2041 extrapolation and the EFSel average with the CPAT team.</td>
+</tr>
+<tr class="even">
+<td><strong>See also</strong></td>
+<td>L58, L59</td>
+</tr>
+<tr class="odd">
+<td><strong>Former code</strong></td>
+<td>I98 &lt; DB1 &lt; I64</td>
+</tr>
+</tbody>
+</table>
+<p>MId4 Egypt GHG inventory: energy CH4 breaks after 2021</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 93%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>3 Mitigation: emissions and co-benefits (Weronika)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>Sheet GHGs (legacy data) gives energy CH4 of 21.9 Mt CO2e in 2021 and 1.9-2.0 in 2022-2024, while the fugitive-emissions memo alone is 20.3 in 2023: the years come from different sources. Section 14 calibrates to the last inventory year (2024, as legacy), so energy CH4 and the fuel-supply methane may be understated by about 19 Mt CO2e.</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>Decided 2026-10-15: calibrate to 2024 as legacy.</td>
+</tr>
+<tr class="even">
+<td><strong>Former code</strong></td>
+<td>I91 &lt; DI3 &lt; I17</td>
+</tr>
+</tbody>
+</table>
+<p>MId5 Fuel-use shock of 2023-2024 (replicated v0.3.11)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 94%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>1 Mitigation: energy demand, feebates and inputs (Kacper)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>Every legacy fuel row multiplies by (1 + shock), row 2439 = row 483 (“Covid factor”): -20.8% in 2023, +9.2% in 2024, so fuel use is 13.5% lower from 2024 on. Replicated in v0.3.11 for fuels (header row 11) and power demand, switch Settings C19 on. Open questions kept: the label “Covid factor” does not fit 2023, legacy documents the effect as “Small”, and the source of the two values is unknown.</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>Replicated v0.3.11; source of the values to trace.</td>
+</tr>
+<tr class="even">
+<td><strong>Former code</strong></td>
+<td>I92 &lt; DI4 &lt; I22</td>
+</tr>
+</tbody>
+</table>
+<p>MId6 Pigouvian charges: 43 countries without an air value and 19 without road costs (2.0.3)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 96%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Open</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>6 Air pollution, Pigouvian taxation and residential exemption (Paulina)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>The standalone and unified workbooks and Coded CPAT read the all-country Pigouvian dataset (inputs/pigouvian_store.csv); a country without a value has no air or road charge (0: Excel-AI IFERROR, the model’s default, followed by Coded CPAT; user 2026-11-17: “what does default do? Follow it and log it as a major issue”). The countries: small territories without GBD/IHME data, NZL (incomplete health data), SGP and TCD (no machine-learning coefficients); 19 without transport co-benefit data (data/Main/inputs/pigouvian_store_report.md)</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>The standalone and unified workbooks and Coded CPAT read the all-country Pigouvian dataset (inputs/pigouvian_store.csv); a country without a value has no air or road charge (0: Excel-AI IFERROR, the model’s default, followed by Coded CPAT; user 2026-11-17: “what does default do? Follow it and log it as a major issue”). The countries: small territories without GBD/IHME data, NZL (incomplete health data), SGP and TCD (no machine-learning coefficients); 19 without transport co-benefit data (data/Main/inputs/pigouvian_store_report.md)</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>Data for those countries (regional proxies or the module’s own data), then the store rebuilt.</td>
+</tr>
+</tbody>
+</table>
+<p>C.2 Methodology (6)</p>
+<p>MIm1 Fuel use grows with total GDP: population gets the income elasticity</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 95%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>1 Mitigation: energy demand, feebates and inputs (Kacper)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>Legacy updates fuel use each year with GDP growth raised to the income elasticity (x the income factor), next to the price and efficiency terms (CPAT equation 3.3.3; legacy row 2433). Total GDP growth mixes per-capita income growth with population growth, so population growth acts through the income elasticity (typically below 1) instead of an exponent of about 1, and its effect is entangled with the price elasticities in the same multiplicative update. Replicated as legacy. High priority (user 2026-10-20).</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>Legacy issue, not a bug: high priority for the CPAT team, not for the prototype (user 2026-10-20); replicated as legacy. Recommendation: split the driver: fuel use x (1 + population growth)^1 x (1 + per-capita income growth)^income elasticity, keeping the price and efficiency terms separate; switch off = legacy.</td>
+</tr>
+<tr class="even">
+<td><strong>Former code</strong></td>
+<td>I71</td>
+</tr>
+</tbody>
+</table>
+<p>MIm2 Fuel use: no partial-adjustment model</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 93%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>1 Mitigation: energy demand, feebates and inputs (Kacper)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>Fuel use responds to prices and income with constant long-run elasticities, as legacy, with no partial (lagged) adjustment, so the full response comes in the year of the price change. Parked by the user (2026-10-09); was upgrade U12.</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>Legacy issue, not a bug: high priority for the CPAT team, not for the prototype (user 2026-10-20); replicated as legacy. Recommendation: add a partial-adjustment option: fuel use moves a share of the way to its long-run level each year (short-run and long-run elasticities), as an upgrade over legacy, switch off = legacy.</td>
+</tr>
+<tr class="even">
+<td><strong>Former code</strong></td>
+<td>I62</td>
+</tr>
+</tbody>
+</table>
+<p>MIm3 Average prices mix price and composition changes</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 2%">
+<col style="width: 97%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>2 Mitigation: prices, taxes and subsidies (TBD/IMF)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>Legacy F5b-c averages the after-tax price of each fuel over sectors with each scenario’s own consumption of the year (a unit value) and reports the policy / baseline ratio and an index 2022 = 100 as price changes (Egypt 2030: gas +71%, oil +104%). A shift of consumption between sectors with different prices moves the “price change” with no price moving. Survey v0.4.15: coal and gas are averaged over power generation, residential and the 8 industry subsectors with baseline quantities (a Laspeyres index), electricity with each scenario’s own consumption, oil products are single prices. v0.4.15 replicates legacy as the default (Settings C54 Legacy*; pav.leg, pav.lidx, pav.idx), the prototype’s Laspeyres index over all final uses as the option.</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>v0.4.15 (user 2026-10-18): legacy averages are the default (pav.leg, pav.lidx, pav.idx; Settings C54 Legacy*), the Laspeyres index kept as an option.</td>
+</tr>
+<tr class="even">
+<td><strong>Former code</strong></td>
+<td>I31</td>
+</tr>
+</tbody>
+</table>
+<p>MIm4 GDP effects: the impulse is the change in revenue over this year’s GDP (replicated v0.4.15)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 94%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>4 Mitigation: revenue, macro and distributional (Faustyna)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>Legacy row 14341 takes the yearly change of the revenue gain in USD over the current GDP, not the change of the gain as a share of GDP: with GDP growing, a constant share of GDP keeps giving impulses (Egypt: impulses sum to 4.9% of GDP against a final fiscal space of 3.5%). Replicated in v0.4.15 (user 2026-10-18: replicate legacy, note issues).</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>Replicated v0.4.15 (user 2026-10-18); the prototype form (change of the GDP share) is one line.</td>
+</tr>
+<tr class="even">
+<td><strong>Former code</strong></td>
+<td>I41</td>
+</tr>
+</tbody>
+</table>
+<p>MIm5 Pigouvian netting: top-up over existing taxes; climate charged twice</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 95%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>6 Air pollution, Pigouvian taxation and residential exemption (Paulina)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>With AddEfficientTaxes on, the whole new excise of the block (reform + manual excise + Pigouvian) becomes MIN(R, MAX(0, R - SUM(existing fixed tax, fixed subsidy, floating part, existing carbon tax, existing ETS))) (rows 8782-9012 O:AE): never below 0, never above R. The new carbon tax and ETS are not netted, so with ClimateEffTax = Yes* and a carbon tax the climate damage is charged twice. No effect for Egypt by default (AddEfficientTaxes No*). Replicated.</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>Replicated (Equations_addendum R3.9).</td>
+</tr>
+<tr class="even">
+<td><strong>Former code</strong></td>
+<td>I113</td>
+</tr>
+</tbody>
+</table>
+<p>MIm6 VSL income elasticity by income group (2.0.3): 0.8 high income, 1.0 upper middle, 1.2 lower middle, 1.5 low income</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 95%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Priority, status</strong></td>
+<td>Major; Accepted (user 2026-11-17)</td>
+</tr>
+<tr class="even">
+<td><strong>Document</strong></td>
+<td>6 Air pollution, Pigouvian taxation and residential exemption (Paulina)</td>
+</tr>
+<tr class="odd">
+<td><strong>What legacy does</strong></td>
+<td>The VSL of the country’s group is transferred with (GDP per capita PPP ratio)^elasticity; default source Income group (Manual: VSLElasticityManual). Sources proposed: OECD (2012) 0.8 central for high income; World Bank and IHME (2016, The cost of air pollution) 1.2 for transfers to low- and middle-income countries; Robinson, Hammitt and O’Keeffe (2019) 1.5 for low income. Changes air pollution welfare and the Pigouvian air charge against legacy (elasticity 1)</td>
+</tr>
+<tr class="even">
+<td><strong>In the prototype</strong></td>
+<td>The VSL of the country’s group is transferred with (GDP per capita PPP ratio)^elasticity; default source Income group (Manual: VSLElasticityManual). Sources proposed: OECD (2012) 0.8 central for high income; World Bank and IHME (2016, The cost of air pollution) 1.2 for transfers to low- and middle-income countries; Robinson, Hammitt and O’Keeffe (2019) 1.5 for low income. Changes air pollution welfare and the Pigouvian air charge against legacy (elasticity 1)</td>
+</tr>
+<tr class="odd">
+<td><strong>Next step</strong></td>
+<td>User: “You are ok to go with those VSLs as assumption. Log it as a major assumption”. To review with the CPAT team.</td>
+</tr>
+</tbody>
+</table>
+<p>Appendix D. Whole-model issues</p>
+<p>Issues are not bugs: legacy does what it means to, but the choice is open to question. The prototype does what legacy does and tracks the issue (unless the user decided otherwise: column In the prototype), so there is no cell plan; each needs a decision, data or a check with the CPAT team. Major issues (MId data, MIm methodology) first. The master list is the tracker (tab Issues).</p>
+<p>I1 Not yet run in Excel</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 87%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Major; Open</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>The workbook and its VBA project were generated and tested without Excel (LibreOffice). Open it, enable macros and run CheckBatchRun once; if Excel rejects the VBA project, import CPATScenarios.bas.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+<tr class="even">
+<td><strong>Next step</strong></td>
+<td>Review in Excel 365 (TODO).</td>
+</tr>
+</tbody>
+</table>
+<p>I2 Excel versions</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 80%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Minor; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>2022-2040 need Excel 2019 or later (MINIFS, AGGREGATE); the last year 2041 is the LAMBDA year and needs Excel 365.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+</tbody>
+</table>
+<p>I3 New sector | fuel pairs need a label</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 83%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Minor; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>A new pair on Mitigation needs a row in the member-label table on Mapping, or its description shows #N/A (20 spare rows in the defined name).</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+</tbody>
+</table>
+<p>I9 The LAMBDA year 2041 needs LAMBDA support</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 85%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Minor; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>Every calculated cell of 2041 calls its named LAMBDA. Without LAMBDA support (Excel before 365, LibreOffice) 2041 shows errors, and so does its column in MTOutputs.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+</tbody>
+</table>
+<p>I10 Without LAMBDA support the power model looks ahead without 2041</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 90%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Minor; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>The levelised variable cost (D9) uses last year’s cost for 2041 (tvcx), and the moving average of fuel prices for power leaves 2041 out of 2039-2040. Power results 2022-2040 then differ slightly from Excel 365 (the check reports the size); stored results are the Excel 365 values.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+</tbody>
+</table>
+<p>I12 Values after 2030</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 68%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Minor; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>Not a legacy target; the legacy CPI is held flat after 2031.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+</tbody>
+</table>
+<p>I14 Distance to the legacy cached baseline</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 86%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Major; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>The prototype baseline differs from the cached legacy run, mainly through the fuel-use shock (MId5), jet fuel (I19), the electricity price data (I99) and the fixed legacy bugs.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Departs (user decision)</td>
+</tr>
+<tr class="even">
+<td><strong>Next step</strong></td>
+<td>v0.5.7: I25 closed (v0.5.6); the remaining distance is the documented data and bug-fix differences (legacy_comparison, LegacyDiff).</td>
+</tr>
+</tbody>
+</table>
+<p>I16 A new block needs its label row</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 86%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Minor; Accepted</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>Every block of rows on Mitigation has a label row above it (D:G parameter names from Variables G:J). Copy the label row with the block; a new variable needs its labels in Variables G:J.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+</tbody>
+</table>
+<p>I29 Excel repair prompt (resolved v0.3.7)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 88%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Minor; Resolved</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>Excel 365 removed the cell formulas calling the LAMBDAs SCALE and SHARE (found by bisection with the repair log); renamed SCALEBY and SHAREOF in v0.3.7. The quick check opens the file in Excel where Excel is installed.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+<tr class="even">
+<td><strong>Next step</strong></td>
+<td>v0.3.7: LAMBDAs renamed; confirm in Excel (quick check on Windows).</td>
+</tr>
+</tbody>
+</table>
+<p>I72 GDP feedback timing: same-year effects must never reach same-year demand</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 94%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Major; Resolved</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>Legacy and the prototype let revenue of year t move GDP only from year t+1 (legacy row 8761 reads the previous column; prototype gdp.lvl = 1 + last year’s gdp.eff), and the fiscal space reads revenue of year t only. This lag is what keeps the model free of circular references whatever the revenue lines read; it is not stated anywhere. Recommendation to the CPAT team: make it an explicit rule of the method and keep it when the GDP block changes. Replicated.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Replicated</td>
+</tr>
+<tr class="even">
+<td><strong>Next step</strong></td>
+<td>Stated as a rule (user 2026-10-20): Methods, chapter Macro and results section Timing rule and NORMS (circular references): revenue of year t moves GDP only from year t+1, the fiscal space reads revenue of year t only, and no same-year GDP effect reaches same-year demand. Recommendation to the CPAT team: state it in the legacy method too.</td>
+</tr>
+</tbody>
+</table>
+<p>I73 Scenario-1 lookups must end at the current column</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 94%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Major; Resolved</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>Lookups of the scenario-1 value of the same year (INDEX over a row, MATCH on the year) must not range over later columns: in a recalculation that evaluates the range, a lookup over the whole row reads its own scenario’s later years and closes a circular reference (the prototype had one such row, ener.ref, fixed in v0.6.2; all others end at the current column). Recommendation to the CPAT team: check the legacy lookups the same way.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Prototype limitation</td>
+</tr>
+<tr class="even">
+<td><strong>Next step</strong></td>
+<td>Legacy checked (v0.6.2 scan of every Mitigation formula for reads of later years): no scenario-1 lookup over whole rows (the policy block reads the baseline block in the same column); the cost breakdown (rows 3509-3517) reads the user’s CostBreakdownYear, a report only; the net revenue report rows read the next year: legacy bug L128. prototype: every lookup ends at the current column (ener.ref fixed in v0.6.2); the quick check tests reads of later years.</td>
+</tr>
+</tbody>
+</table>
+<p>I75 Legacy code inconsistencies (CPAT code protocol)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 93%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Kind, priority, status</strong></td>
+<td>Issue; Minor; Resolved</td>
+</tr>
+<tr class="even">
+<td><strong>What legacy does</strong></td>
+<td>Legacy codes do not follow one protocol: variable names differ by module (trevst vs stockcalc), slots differ in order (fuel.sector and sector.fuel), totals are written all or tot, model letters (.e, .a, .t) end some codes. The prototype follows the protocol from v0.7.2 (codes R0-R9: legacy variable names, sector before fuel, tot for totals, no model letters); legacy codes that differ are aliases in the crosswalk.</td>
+</tr>
+<tr class="odd">
+<td><strong>In the prototype</strong></td>
+<td>Departs (user decision)</td>
+</tr>
+<tr class="even">
+<td><strong>Next step</strong></td>
+<td>v0.7.2 (codes R0-R9): the prototype codes follow the protocol; legacy codes that differ are aliases (crosswalk, LiveOutputs alias column). Open review rows: excel_ai/core/plans/TODO_Codes.md.</td>
+</tr>
+</tbody>
+</table>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
